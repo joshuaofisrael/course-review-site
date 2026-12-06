@@ -1,14 +1,15 @@
 # News posts: at most one a day, only real relevant news, own words, cited. Newest first.
 NEWS=[
 {"slug":"edx-fall-2026-discount-verified-certificates","date":"2026-10-25","nice":"October 25, 2026",
- "modified":"2026-11-21","modified_nice":"November 21, 2026",
- "title":"edX's certificate code is now CYBERMONTH2026",
- "desc":"On 21 Nov 2026 edX's promo page showed CYBERMONTH2026 for 15% off select certificates until Nov 26. FALL2026 was gone.",
+ "modified":"2026-12-06","modified_nice":"6 December 2026",
+ "title":"edX's November certificate offer has ended",
+ "desc":"edX dated CYBERMONTH2026 through 26 November 2026. On 6 December 2026 that promo URL returned not found. This note keeps the November record.",
  "next":[("../reviews/edx.html","edX review","cat-general"),
          ("../compare/coursera-vs-edx.html","Coursera vs edX","cat-general"),
          ("../compare/best-online-course-platforms-for-certificates.html","Best platforms for certificates","cat-general"),
          ("../compare/best-free-online-course-platforms.html","Best free course platforms","cat-general")],
- "body":"""<p><strong>Updated November 21, 2026.</strong> The promo URL we cited in October no longer mentions FALL2026. On 21 Nov the same page, <a href="https://www.edx.org/courses-and-programs-promo" rel="nofollow noopener">edx.org/courses-and-programs-promo</a>, was headlined as Cyber Month. Its body says to take 15% off selected verified courses, Professional Certificates, MicroBachelors programs and MicroMasters programs with the code <strong>CYBERMONTH2026</strong>, until November 26. A banner on that page also says "save up to 20%" and names the same code. The FAQ and the asterisk disclaimer both say the offer runs until 11:59 p.m. US Eastern Time on November 26, 2026, does not apply to degree programs, cannot be combined with other discounts, and can be changed or cancelled by edX. We have not put the code through a checkout, so the percentage a given course actually drops is whatever that checkout shows.</p>
+ "body":"""<p><strong>This offer has ended.</strong> On 21 November 2026 the edX promo page said the code CYBERMONTH2026 ran until 26 November 2026. On 6 December 2026 that URL returned not found. We do not have a replacement code. The sections below are the record of what the page said in November, not a live offer.</p>
+<p><strong>Updated November 21, 2026.</strong> The promo URL we cited in October no longer mentions FALL2026. On 21 Nov the same page, <a href="https://www.edx.org/courses-and-programs-promo" rel="nofollow noopener">edx.org/courses-and-programs-promo</a>, was headlined as Cyber Month. Its body says to take 15% off selected verified courses, Professional Certificates, MicroBachelors programs and MicroMasters programs with the code <strong>CYBERMONTH2026</strong>, until November 26. A banner on that page also says "save up to 20%" and names the same code. The FAQ and the asterisk disclaimer both say the offer runs until 11:59 p.m. US Eastern Time on November 26, 2026, does not apply to degree programs, cannot be combined with other discounts, and can be changed or cancelled by edX. We have not put the code through a checkout, so the percentage a given course actually drops is whatever that checkout shows.</p>
 <h2>What the October note said</h2>
 <p>On October 25 the same URL advertised FALL2026, 15% off select verified courses and those same program types, ending at 11:59 p.m. Eastern on November 4. That wording is no longer on the page. If a cart still accepts FALL2026, that is edX's checkout, not something this page can promise.</p>
 <h2>Whether the discount is worth using</h2>
@@ -52,6 +53,6 @@ li="".join(f'<li><a href="{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]}
 page("news/index.html","Online Learning News","Short, sourced news on online course platforms: launches, price changes and what they mean for learners.",f"<h1>Online learning news</h1><p>Short, sourced updates on course platforms, written in our own words with links to the original announcements. We only post when something genuinely matters to learners.</p><ul>{li}</ul><h2>Evergreen guides</h2><p>News moves fast; these pages are kept up to date: <a href='../pricing-tracker/'>price and free-trial tracker</a> · <a href='../subscription-calculator/'>monthly vs annual calculator</a> · <a href='../reviews/'>platform reviews</a> · <a href='../compare/'>comparisons</a>.</p>",crumbs=[("News",None)])
 LASTMOD[f"{BASE}/news/"]=max(NEWS[0]["date"],"2026-10-18")  # Oct 18: evergreen links added
 LASTMOD[f"{BASE}/reviews/alison.html"]="2026-10-16"
-LASTMOD[f"{BASE}/"]="2026-11-21"  # Nov 21: homepage news line updated after the edX promo page changed
-LASTMOD[f"{BASE}/about.html"]="2026-10-18"  # Oct 18: method section expanded
+LASTMOD[f"{BASE}/"]="2026-12-06"  # Dec 6: homepage price check; edX promo marked ended
+LASTMOD[f"{BASE}/about.html"]="2026-12-06"  # Dec 6: 30 day price rule
 LASTMOD[f"{BASE}/pricing-tracker/"]=max(["2026-10-18"]+[r[8]["checked"] for r in json.load(open("data/pricing.json")) if len(r)>8])  # Oct 18 FAQ; later = dated row re-checks

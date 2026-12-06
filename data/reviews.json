@@ -23,7 +23,7 @@
       ],
       [
         "Certificates",
-        "Main membership: not credential-focused. MasterClass Certificates are a separate paid product: 15\u201320-hour courses with a capstone project and shareable certificate, from $299 per course or a Certificates Annual Pass"
+        "Main membership: not credential-focused. MasterClass Certificates are a separate paid product: 15–20-hour courses with a capstone project and shareable certificate, from $299 per course or a Certificates Annual Pass"
       ],
       [
         "Renewal",
@@ -81,7 +81,7 @@
     "facts": [
       [
         "Pricing model",
-        "Coursera Plus $59/month or $399/year; single courses and programs $49\u2013$79/month"
+        "Coursera Plus $59/month or $399/year; single courses and programs $49–$79/month"
       ],
       [
         "Monthly option",
@@ -114,7 +114,7 @@
     ],
     "good": "Career changers and upskillers who want structured programs, graded assignments and recognisable certificates.",
     "bad": "Hobbyists who want short creative classes, and anyone who will study for only a few weeks at a time and forget to cancel.",
-    "take": "At list prices, seven months of monthly Plus ($413) cost more than one year of annual Plus ($399), so choose annual only if you'll study most of the year. Annual Plus has a 14-day money-back guarantee.",
+    "take": "On 6 December 2026 the Plus page showed $59 a month and did not print an annual dollar total. Choose a year only if the checkout shows a total you will actually use. An annual payment still has up to 14 days to request a refund.",
     "sources": [
       [
         "Coursera Plus page",
@@ -134,9 +134,9 @@
       ]
     ],
     "updated": {
-      "date": "2026-10-19",
-      "nice": "October 19, 2026",
-      "note": "free audit replaced by a free first-module preview (per Coursera's Aug 2025 announcement); added the May 2026 Udemy combination; re-checked Plus price, trial and refund terms on the Coursera Plus page."
+      "date": "2026-12-06",
+      "nice": "6 December 2026",
+      "note": "Read the Plus page again. It showed $59 a month, single programs at $49 to $79 a month, a 7 day trial, and up to 14 days to request a refund on an annual payment. It did not print an annual dollar total. The earlier annual total is archived."
     }
   },
   "skillshare": {
@@ -314,7 +314,12 @@
         "PCMag: LinkedIn Learning review (pricing)",
         "https://www.pcmag.com/reviews/linkedin-learning"
       ]
-    ]
+    ],
+    "updated": {
+      "date": "2026-12-06",
+      "nice": "6 December 2026",
+      "note": "Read the help page again. It still says there is no individual LinkedIn Learning subscription and no single course purchase, and it printed no dollar price."
+    }
   },
   "edx": {
     "name": "edX",
@@ -623,9 +628,9 @@
       ]
     ],
     "updated": {
-      "date": "2026-10-28",
-      "nice": "October 28, 2026",
-      "note": "free-trial details re-checked (a selection of labs is now included; converts to paid on day 11); refund policy re-checked and its help-center link updated after the old article moved."
+      "date": "2026-12-06",
+      "nice": "6 December 2026",
+      "note": "Read the pricing page again. The schema still lists the monthly and annual amounts in the price box. The visible cards showed a 60 percent offer the page says ends at 11:59 p.m. ET that day, and those amounts did not match the schema. The refund help page refused the read, so the refund line is archived."
     }
   },
   "udacity": {
@@ -660,7 +665,7 @@
       ]
     ],
     "good": "Someone who can put real weeks into one Nanodegree and wants project reviews, not just videos. At the FAQ's four-month price, $846 is the bill for a program the FAQ itself says often takes two to six months. Four months of $249 would be $996, and $846 is $150 less, which is the 15% the FAQ claims (150 divided by 996).",
-    "bad": "Casual learners, and anyone comparing it with a broad catalog subscription. <a href=\"coursera.html\">Coursera Plus</a> was $399 for a year at our last full read of that plan. Udacity's four-month FAQ price is already more than twice that, and it does not become a cheap second year: the plans page says the 4-month deal converts to month-to-month. If you only need one Python course, look at <a href=\"codecademy.html\">Codecademy</a> or a single <a href=\"udemy.html\">Udemy</a> course instead.",
+    "bad": "Casual learners, and anyone comparing it with a broad catalog subscription. <a href=\"coursera.html\">Coursera Plus</a> showed $59 a month on 6 December 2026 and did not print an annual dollar total, so this review does not compare Udacity with an annual Coursera bill. Udacity's four month FAQ price is a different product. It does not become a cheap second year. The plans page says the four month deal converts to a month to month charge. If you only need one Python course, look at <a href=\"codecademy.html\">Codecademy</a> or a single <a href=\"udemy.html\">Udemy</a> course instead.",
     "take": "Treat $249 and $846 as the prices Udacity's own support FAQ still publishes, not as a number we saw painted on the plans page on 20 Nov. Open <a href=\"https://www.udacity.com/plans\" rel=\"nofollow noopener\">udacity.com/plans</a> and read the checkout, because the FAQ also mentions personalised offers. If the four-month bundle is what you want, finish inside those four months. The footnote on the plans page says the discount applies to the first 4 months and then the membership goes month-to-month.",
     "sources": [
       [
@@ -706,7 +711,7 @@
         "A printable digital Certificate of Achievement on included short courses, once you are eligible. If you cancel, you keep those certificates and you keep access to the courses where you earned one. Other courses go back to a free-learner experience. The Unlimited page does not say the certificate is university credit."
       ]
     ],
-    "good": "Someone who wants a stack of short university courses for a year and cares about keeping the certificate afterwards. At $349.99, Unlimited is $49.01 less than the $399 Coursera Plus annual price from our October read of Coursera. The catalogs are not the same product. FutureLearn's own page puts the count at 1,400+ short courses and names what is left out.",
+    "good": "Someone who wants a stack of short university courses for a year and cares about keeping the certificate afterwards. Unlimited is $349.99 a year on FutureLearn's own page. Coursera's Plus page on 6 December 2026 did not print an annual dollar total, so this review does not subtract one price from the other. The catalogs are not the same product. FutureLearn's own page puts the count at 1,400+ short courses and names what is left out.",
     "bad": "Learners who need a microcredential, a degree, or an ExpertTrack. Those are outside Unlimited, and buying Unlimited will not unlock them. It is also a weak choice if you wanted the October discount: $244.99 was not on the page on 20 Nov, so budget $349.99 unless the checkout shows something lower that day.",
     "take": "Ignore old screenshots of a 30% Unlimited offer unless the live page shows it. The number on 20 Nov was $349.99 for the year. Before you pay, filter the short-course list to \"Included in Unlimited\" and see whether the courses you want are in that set. After you earn a Certificate of Achievement, cancelling does not take that course away. That is the useful part of the renewal terms, and it is spelled out on the <a href=\"https://www.futurelearn.com/unlimited\" rel=\"nofollow noopener\">Unlimited page</a>. The wider comparison is <a href=\"../compare/futurelearn-vs-coursera.html\">FutureLearn vs Coursera</a>.",
     "sources": [
@@ -719,7 +724,7 @@
         "https://futurelearn.zendesk.com/hc/en-us/articles/360020402379-Renewing-Unlimited"
       ]
     ],
-    "extra": "\n<h2>The October discount was not on the page</h2>\n<p>On 15 Oct and again on 28 Oct, FutureLearn's Unlimited page showed a $349.99 list price and a $244.99 offer. On 20 Nov 2026 the same URL showed one figure: $29.17 a month, $349.99 billed annually. There was no struck-through price and no \"30% off\" line. We are retiring $244.99 as a current price. If a sale returns, it will be on that page, not in this paragraph.</p>\n<p>$29.17 times 12 is $350.04, a few cents over the $349.99 billed total. The page is showing a rounded monthly equivalent of the annual charge, not a $29.17 bill you can pay twelve separate times. We did not see a distinct monthly Unlimited price.</p>\n<h2>What the $349.99 does not buy</h2>\n<p>The <a href=\"https://www.futurelearn.com/unlimited\" rel=\"nofollow noopener\">Unlimited page</a> is explicit about the holes. You get stand-alone short courses that offer a Certificate of Achievement. You do not get Paid Upfront courses, and the page names microcredentials and degrees in that group. You do not get Subscription Access courses that sit inside an ExpertTrack. You do not get program assessments. Degree taster courses that are open to anyone are included. The practical test is the filter labelled Included in Unlimited. A course card without that label is a separate purchase.</p>\n<p>The page also says the subscription covers 1,400+ courses and more than 200 institutions. That is FutureLearn's count, from the page, not a catalog we inventoried.</p>\n<h2>What you keep if you cancel</h2>\n<p>Renewal is automatic, with an email three days before. Cancel before the period ends and access runs to the end of the period you paid for. Then three things happen, in the page's own split:</p>\n<ul>\n<li>You keep every Certificate of Achievement you have earned.</li>\n<li>You keep Unlimited-style access to each course where you earned one.</li>\n<li>Courses where you did not earn a certificate go back to the free-learner experience.</li>\n</ul>\n<p>If you resubscribe later, the page says you regain the courses from the last subscription. That makes Unlimited less of a cliff than a rental that locks the door on every file. It still is not a reason to pay for a year of courses you have not looked at. <a href=\"coursera.html\">Coursera Plus</a> at $399 a year is the nearest wide subscription, and <a href=\"../compare/futurelearn-vs-coursera.html\">FutureLearn vs Coursera</a> puts the certificate rules next to each other. Both prices are in the <a href=\"../pricing-tracker/\">price tracker</a>.</p>\n",
+    "extra": "\n<h2>The October discount was not on the page</h2>\n<p>On 15 Oct and again on 28 Oct, FutureLearn's Unlimited page showed a $349.99 list price and a $244.99 offer. On 20 Nov 2026 the same URL showed one figure: $29.17 a month, $349.99 billed annually. There was no struck-through price and no \"30% off\" line. We are retiring $244.99 as a current price. If a sale returns, it will be on that page, not in this paragraph.</p>\n<p>$29.17 times 12 is $350.04, a few cents over the $349.99 billed total. The page is showing a rounded monthly equivalent of the annual charge, not a $29.17 bill you can pay twelve separate times. We did not see a distinct monthly Unlimited price.</p>\n<h2>What the $349.99 does not buy</h2>\n<p>The <a href=\"https://www.futurelearn.com/unlimited\" rel=\"nofollow noopener\">Unlimited page</a> is explicit about the holes. You get stand-alone short courses that offer a Certificate of Achievement. You do not get Paid Upfront courses, and the page names microcredentials and degrees in that group. You do not get Subscription Access courses that sit inside an ExpertTrack. You do not get program assessments. Degree taster courses that are open to anyone are included. The practical test is the filter labelled Included in Unlimited. A course card without that label is a separate purchase.</p>\n<p>The page also says the subscription covers 1,400+ courses and more than 200 institutions. That is FutureLearn's count, from the page, not a catalog we inventoried.</p>\n<h2>What you keep if you cancel</h2>\n<p>Renewal is automatic, with an email three days before. Cancel before the period ends and access runs to the end of the period you paid for. Then three things happen, in the page's own split:</p>\n<ul>\n<li>You keep every Certificate of Achievement you have earned.</li>\n<li>You keep Unlimited-style access to each course where you earned one.</li>\n<li>Courses where you did not earn a certificate go back to the free-learner experience.</li>\n</ul>\n<p>If you resubscribe later, the page says you regain the courses from the last subscription. That makes Unlimited less of a cliff than a rental that locks the door on every file. It still is not a reason to pay for a year of courses you have not looked at. <a href=\"coursera.html\">Coursera Plus</a> is the nearest wide subscription. Its annual total was not printed on 6 December 2026, and <a href=\"../compare/futurelearn-vs-coursera.html\">FutureLearn vs Coursera</a> puts the certificate rules next to each other. Both prices are in the <a href=\"../pricing-tracker/\">price tracker</a>.</p>\n",
     "updated": {
       "date": "2026-11-20",
       "nice": "November 20, 2026",
@@ -771,57 +776,53 @@
   },
   "great-courses-plus": {
     "name": "The Great Courses Plus",
-    "tagline": "$4.99 for 2 months, then $15.99",
+    "tagline": "Long lectures, with US plans dated 6 December 2026",
     "url": "https://www.thegreatcoursesplus.com/",
-    "verdict": "On 21 Nov 2026 the plan data behind The Great Courses Plus checkout returned one US membership: $4.99 a month for the first two months, then $15.99. The plans page banner said that offer ends 30 Nov 2026. The same plan says there is no refund if you cancel early. No annual US price was in that data, so this review does not repeat the euro figures from October.",
+    "verdict": "On 6 December 2026 the plan data for The Great Courses Plus listed three US prices. Monthly is $20 after a 7 day trial. Quarterly is $45 for three months. Annual is $150 a year, described as $12.50 a month. The November intro price was not in this data. It is in the archive line on this page, not shown as the current price. Benefits say cancel anytime. The data does not state a refund window.",
     "facts": [
       [
         "Pricing model",
-        "One US monthly membership was in the plan data on 21 Nov 2026. It is a special offer: $4.99 a month for two months, then $15.99. The plans page banner dated the offer through 30 Nov 2026. Annual and quarterly US prices were not in the response."
+        "Replaced at build time from the price tracker."
       ],
       [
         "Price",
-        "US: $4.99 for each of the first two months ($9.98), then $15.99 a month. The plan's own discount figure is $11.00, which is 15.99 minus 4.99. A first year on these rates is $169.88 (9.98 plus ten months at 15.99). A later year at $15.99 is $191.88. Those yearly totals are our arithmetic, not a price the page printed as an annual plan."
+        "Replaced at build time from the price tracker."
       ],
       [
         "What you get",
-        "The plan benefits say the library covers history, science and math, philosophy and religion, literature and language, health, hobbies, professional growth and travel, with over 20,000 lectures, unlimited streaming, and no ads. The homepage FAQ says new courses are added every month, and that individual Great Courses can be bought outright and kept."
+        "The US monthly plan benefits list history, science and math, philosophy and religion, literature and language, health and wellness, hobby and leisure, personal and professional growth, and travel. They also list over 20,000 lectures, cancel anytime, unlimited streaming, and no ads."
       ],
       [
         "Certificates",
-        "Not mentioned in the plan benefits or the homepage FAQ we read."
+        "Not mentioned in the plan benefits read on 6 December 2026."
       ],
       [
         "Free trial",
-        "The homepage button says Start Your FREE Trial. The only US plan in the data was the $4.99 intro, and it did not state a number of free days. We are not repeating an earlier 7-day figure."
+        "Replaced at build time from the price tracker."
       ],
       [
         "Refunds",
-        "The plan disclaimer: no refund for early termination. Access ends when the paid billing period ends. The benefits list also says Cancel Anytime. Read together, you can stop the renewal, and you do not get the current month back."
+        "Replaced at build time from the price tracker."
       ]
     ],
-    "good": "Someone who wants long professor-led lectures and will still be watching in month three, when the price becomes $15.99. Two months at $4.99 is $9.98, which is a cheap way to find out whether the lecture style suits you. At our last read of MasterClass, Standard was $120 for a year. A first year of this Plus offer, on the arithmetic above, is $169.88. The catalogs are different products. The head-to-head list is <a href=\"../compare/masterclass-alternatives.html\">MasterClass alternatives</a>.",
-    "bad": "Anyone who needs a certificate, a short creative class, or a price that is still $4.99 in month six. It is also a weak fit if you wanted an annual bill: that option was not in the US plan data on 21 Nov. Career courses belong on <a href=\"coursera.html\">Coursera</a> or <a href=\"edx.html\">edX</a>.",
-    "take": "Open <a href=\"https://plus.thegreatcourses.com/customer/plans\" rel=\"nofollow noopener\">the plans page</a> before 30 Nov 2026 if the $4.99 intro is the reason you would join. After the two months, the plan you are agreeing to is $15.99, and the disclaimer says an early cancellation is not refunded. If you only want one course on your shelf, the homepage FAQ points at buying that course from The Great Courses instead of renting the library. Prices for the wider set are in the <a href=\"../pricing-tracker/\">price tracker</a>.",
+    "good": "Someone who wants long lectures and can use the 7 day trial to see if the style fits. Monthly is the plan to compare with a single month of watching. Annual is the smaller monthly rate if you will keep the library for the year. This catalog is not the same product as MasterClass. The list of alternatives is <a href=\"../compare/masterclass-alternatives.html\">MasterClass alternatives</a>.",
+    "bad": "Anyone who needs a certificate or a short creative class. The plan benefits read on 6 December 2026 do not mention a certificate. Career courses belong on <a href=\"coursera.html\">Coursera</a> or <a href=\"edx.html\">edX</a>.",
+    "take": "Open <a href=\"https://plus.thegreatcourses.com/customer/plans\" rel=\"nofollow noopener\">the plans page</a> and read the US row before you pay. The price box on this page is the 6 December 2026 plan data. We did not open the homepage FAQ again that day, so this update does not repeat the November note about buying a single course to keep.",
     "sources": [
       [
-        "The Great Courses Plus plans page (banner: $4.99 for 2 months through 30 Nov 2026)",
-        "https://plus.thegreatcourses.com/customer/plans"
-      ],
-      [
-        "The Great Courses Plus plans data (US offer, read 21 Nov 2026)",
+        "The Great Courses Plus plans data (US rows, read 6 December 2026)",
         "https://plus.thegreatcourses.com/rest/V1/plans"
       ],
       [
-        "The Great Courses Plus homepage FAQ",
-        "https://plus.thegreatcourses.com/"
+        "The Great Courses Plus plans page (HTML read 6 December 2026, prices were not in the HTML)",
+        "https://plus.thegreatcourses.com/customer/plans"
       ]
     ],
-    "extra": "\n<h2>What the checkout data actually contained</h2>\n<p>The plans page HTML, fetched on 21 Nov 2026 without running its scripts, showed a banner and almost no prices: \"LIMITED TIME OFFER: $4.99 per Month for 2 Months! Offer Ends 11/30/2026.\" The page then asks its own plans service for the rest. That service, <a href=\"https://plus.thegreatcourses.com/rest/V1/plans\" rel=\"nofollow noopener\">plus.thegreatcourses.com/rest/V1/plans</a>, returned five monthly offers the same day. Only one was marked for the US.</p>\n<div class=\"tw\"><table>\n<caption>US Plus membership in the plans data, 21 Nov 2026</caption>\n<thead><tr><th scope=\"col\">Window</th><th scope=\"col\">Charge</th><th scope=\"col\">Where it is written</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Months 1 and 2</th><td>$4.99 each month</td><td>Plan disclaimer and the first-payment field</td></tr>\n<tr><th scope=\"row\">Month 3 onward</th><td>$15.99 a month</td><td>Disclaimer: \"On the third and subsequent months, you will be charged $15.99.\"</td></tr>\n<tr><th scope=\"row\">Discount label</th><td>$11.00</td><td>The offer object. 15.99 minus 4.99 is 11.00, so this is the monthly gap, not a two-month credit.</td></tr>\n</tbody></table></div>\n<p>Two months of the intro cost $9.98. Ten further months at $15.99 cost $159.90. Added together, a first year that starts on this offer is $169.88, if the rate does not change and you do not cancel. A second year with no intro is 15.99 times 12, or $191.88. None of those yearly figures is an annual plan. The response had no US annual row and no quarterly row. Australia, the EU, the UK and Canada each had their own currency version of a two-month intro. This review is about the US row.</p>\n<h2>Cancel anytime, and no refund</h2>\n<p>The benefits list says Cancel Anytime. The disclaimer, on the same plan, says there is no refund for early termination and that access ends when the paid period ends. Those sentences answer different questions. You can stop the next charge. You do not get a partial month back. There is no certificate in the benefits list, and the <a href=\"https://plus.thegreatcourses.com/\" rel=\"nofollow noopener\">homepage FAQ</a> does not describe one either.</p>\n<p>That FAQ does draw a useful line. Plus is the streaming library, \"over 20,000 lectures,\" always ad-free, with new courses each month. The Great Courses, the shop, sells individual courses you keep. If one history series is the whole goal, buying it is the product the FAQ is pointing at. If you want a stack of short project classes instead of lectures, the nearer pages are <a href=\"skillshare.html\">Skillshare</a> and <a href=\"../compare/skillshare-vs-domestika.html\">Skillshare vs Domestika</a>.</p>\n",
+    "extra": "\n<h2>What the plan data contained on 6 December 2026</h2>\n<p>The plans page HTML did not print the dollar amounts. The plan service at <a href=\"https://plus.thegreatcourses.com/rest/V1/plans\" rel=\"nofollow noopener\">plus.thegreatcourses.com/rest/V1/plans</a> did. These are the US rows from that response.</p>\n<div class=\"tw\"><table>\n<caption>US Plus plans in the plan data, 6 December 2026</caption>\n<thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th><th scope=\"col\">Trial</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Monthly</th><td>$20 a month</td><td>7 days. Cancel during the trial and you are not charged.</td></tr>\n<tr><th scope=\"row\">Quarterly</th><td>$45 for three months</td><td>7 days</td></tr>\n<tr><th scope=\"row\">Annual</th><td>$150 a year, described as $12.50 a month</td><td>7 days</td></tr>\n</tbody></table></div>\n<p>The monthly benefits list over 20,000 lectures, cancel anytime, unlimited streaming, and no ads. They do not mention a certificate. They do not state a refund window. The November intro is not in this response. That older wording is in the archive line above, and in the archive file in this site's repository. It is not a current price.</p>\n",
     "updated": {
-      "date": "2026-11-21",
-      "nice": "November 21, 2026",
-      "note": "re-read the plans page and the plan data it loads. Recorded the US intro of $4.99 for two months, then $15.99, the 30 Nov 2026 end date on the banner, and the no-refund line. Dropped the euro prices and the 7-day trial, because neither was in what we could read."
+      "date": "2026-12-06",
+      "nice": "6 December 2026",
+      "note": "Read the plan data again. US rows are $20 a month, $45 for three months, and $150 a year, each with a 7 day trial. The November intro is not in the data, so it is archived rather than shown as the current price."
     }
   },
   "babbel": {
@@ -1052,9 +1053,9 @@
       ]
     ],
     "updated": {
-      "date": "2026-11-19",
-      "nice": "November 19, 2026",
-      "note": "re-checked creator list prices, 7-day trial, 30-day money-back terms, Starter 7.5% fee and product limits on Teachable's pricing page, and expanded the learner vs creator distinction."
+      "date": "2026-12-06",
+      "nice": "6 December 2026",
+      "note": "Read the pricing page again. Starter, Builder and Growth prices, the 7 day trial and the 30 day money back guarantee matched the figures already recorded."
     }
   },
   "rosetta-stone": {
@@ -1175,7 +1176,7 @@
     "name": "Kajabi",
     "tagline": "Basic is $179 a month, 0% revenue share",
     "url": "https://www.kajabi.com/pricing",
-    "verdict": "Kajabi is a creator platform, not a course catalog. On 21 Nov 2026 its pricing page listed Basic at $179 a month, Growth at $249 and Pro at $499, each with a 14-day trial and a 30-day money-back guarantee. The page says Kajabi takes no revenue share. US card rates on the same page are 2.9% + 30\u00a2 on Basic, 2.8% + 30\u00a2 on Growth and 2.7% + 30\u00a2 on Pro.",
+    "verdict": "Kajabi is a creator platform, not a course catalog. On 21 Nov 2026 its pricing page listed Basic at $179 a month, Growth at $249 and Pro at $499, each with a 14-day trial and a 30-day money-back guarantee. The page says Kajabi takes no revenue share. US card rates on the same page are 2.9% + 30¢ on Basic, 2.8% + 30¢ on Growth and 2.7% + 30¢ on Pro.",
     "facts": [
       [
         "Who it is for",
@@ -1195,7 +1196,7 @@
       ],
       [
         "US card rate",
-        "On the pricing comparison, labelled for US entities: Basic 2.9% + 30\u00a2, Growth 2.8% + 30\u00a2, Pro 2.7% + 30\u00a2. A separate fee if you use an outside processor, excluding PayPal and Kajabi Payments: Basic 2%, Growth 1%, Pro 0.5%."
+        "On the pricing comparison, labelled for US entities: Basic 2.9% + 30¢, Growth 2.8% + 30¢, Pro 2.7% + 30¢. A separate fee if you use an outside processor, excluding PayPal and Kajabi Payments: Basic 2%, Growth 1%, Pro 0.5%."
       ],
       [
         "Limits",
@@ -1206,10 +1207,10 @@
         "Kajabi's US payments article, dated 20 Oct 2026, adds 0.7% on subscriptions and payment plans, on top of the card rate, including the first charge. Refunding a charge does not return the original processing fee. A dispute is $15."
       ]
     ],
-    "good": "A creator who will use the site, the email and the checkout, and who would rather pay a card rate than a percentage of every sale. On a one-time $1,000 charge, Basic's US card line is $29.30 (2.9% plus 30\u00a2). Growth is $28.30. Pro is $27.30. Those are the pricing-page rates, before the 0.7% the US article adds when the charge is a subscription. <a href=\"teachable.html\">Teachable</a>, re-read the same day, still lists Starter at $39 a month with a 7.5% transaction fee, which is $75 on that same $1,000. The two fees are not the same kind of charge: Teachable's 7.5% sits on top of a processor, and Kajabi's percentage is the card rate itself.",
+    "good": "A creator who will use the site, the email and the checkout, and who would rather pay a card rate than a percentage of every sale. On a one-time $1,000 charge, Basic's US card line is $29.30 (2.9% plus 30¢). Growth is $28.30. Pro is $27.30. Those are the pricing-page rates, before the 0.7% the US article adds when the charge is a subscription. <a href=\"teachable.html\">Teachable</a>, re-read the same day, still lists Starter at $39 a month with a 7.5% transaction fee, which is $75 on that same $1,000. The two fees are not the same kind of charge: Teachable's 7.5% sits on top of a processor, and Kajabi's percentage is the card rate itself.",
     "bad": "A learner looking for a catalog, and a creator with one small product. Basic is $140 a month more than Teachable Starter before anyone buys anything. Until sales are large enough that a 7.5% platform fee hurts more than a $179 subscription, the cheaper plan can be the one with the percentage. Kajabi's own page did not show Kickstarter ($89 on the help article) among the three cards, so do not budget a plan you cannot see at checkout.",
     "take": "Count products first. Basic stops at 5, Growth at 50, Pro says unlimited. Then read the card rate for the plan, not the 0% headline alone. A banner on the pricing page said \"6 MONTH DISCOUNT\" for a Black Friday offer and did not print a lower price on the plan cards, so the figures above are the prices that were printed. The creator comparison on this site is the <a href=\"teachable.html\">Teachable review</a>. Prices for both sit in the <a href=\"../pricing-tracker/\">price tracker</a>.",
-    "extra": "\n<h2>Three cards, and two more plans in the help centre</h2>\n<p>Kajabi's <a href=\"https://www.kajabi.com/pricing\" rel=\"nofollow noopener\">pricing page</a>, read 21 Nov 2026, shows Basic, Growth and Pro. Annual billing is labelled save 20%. The arithmetic holds. Basic: 179 times 12 is $2,148, the annual total is $1,716, and the difference is $432. Growth: 249 times 12 is $2,988, against $2,388, a $600 gap. Pro: 499 times 12 is $5,988, against $4,788, a $1,200 gap. Each annual price divided by 12 is the monthly figure on the card ($143, $199 and $399).</p>\n<p>The <a href=\"https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing\" rel=\"nofollow noopener\">plans article</a> in the help centre, marked updated the day before we read it, adds Kickstarter at $89 a month or $852 a year, and a Parked plan at $29 a month with no annual option. It also lists a 5% Stripe fee on Kickstarter when Kajabi Payments is available in your country. None of that was a card on the marketing page. If the checkout does not offer Kickstarter, the $89 figure is a help-centre price, not a button you can press.</p>\n<h2>What 0% revenue share leaves out</h2>\n<p>The page says Kajabi takes no cut of a sale. The comparison table then prints the card rate, and it limits that table to US entities. A $1,000 one-time charge at those rates:</p>\n<div class=\"tw\"><table>\n<caption>US card line on a one-time $1,000 sale, Kajabi pricing page, 21 Nov 2026</caption>\n<thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Card rate</th><th scope=\"col\">On $1,000</th><th scope=\"col\">Outside processor, if you do not use Kajabi Payments</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Basic</th><td>2.9% + 30\u00a2</td><td>$29.30</td><td>2% more, and the processor's own fee</td></tr>\n<tr><th scope=\"row\">Growth</th><td>2.8% + 30\u00a2</td><td>$28.30</td><td>1% more</td></tr>\n<tr><th scope=\"row\">Pro</th><td>2.7% + 30\u00a2</td><td>$27.30</td><td>0.5% more</td></tr>\n</tbody></table></div>\n<p>The outside-processor column excludes PayPal and Kajabi Payments, which is what the pricing page says. The <a href=\"https://help.kajabi.com/en/articles/17174624-kajabi-payments-fees-united-states\" rel=\"nofollow noopener\">US payments article</a>, dated 20 Oct 2026, adds 0.7% when the charge is a subscription or a payment plan, including the first one. On a $1,000 subscription charge that is another $7, so Basic would be $36.30 before any international or invoicing extra. The same article says a refund does not give the processing fee back, and a dispute is $15. International cards add 1.5%.</p>\n<p>Set that next to Teachable, whose pricing page we also opened on 21 Nov. Starter was still $39 a month, or $29 billed annually, with a 7.5% transaction fee on the card. Builder was $89 and Growth $189, with annual equivalents of $69 and $139. A Black Friday layer was on that page too. The useful difference is the shape of the fee, not a single winner. Kajabi Basic costs $140 more per month than Teachable Starter before a sale, and then takes a card rate instead of 7.5% on top of a processor. A creator with a few sales a month should do the sum on their own numbers. The write-up of Teachable's plans is the <a href=\"teachable.html\">Teachable review</a>.</p>\n<h2>The limits that actually stop you</h2>\n<p>Products you can sell, and the page names courses, coaching, memberships, downloads and podcasts: 5 on Basic, 50 on Growth, unlimited on Pro. Contacts: 2,500, 25,000 and 100,000. The FAQ says you can add contacts in blocks of 25,000 for $125 a month without changing plan. Websites: one on Basic and Growth, three on Pro. The branded app is a Pro row, and the page calls it a $199 a month value. AI credits are 0, 500 and 1,000, with 500 more for $15 a month. A banner over the prices said \"6 MONTH DISCOUNT\" and did not replace the numbers on the cards. Until a lower figure is printed on the plan itself, these are the prices.</p>\n",
+    "extra": "\n<h2>Three cards, and two more plans in the help centre</h2>\n<p>Kajabi's <a href=\"https://www.kajabi.com/pricing\" rel=\"nofollow noopener\">pricing page</a>, read 21 Nov 2026, shows Basic, Growth and Pro. Annual billing is labelled save 20%. The arithmetic holds. Basic: 179 times 12 is $2,148, the annual total is $1,716, and the difference is $432. Growth: 249 times 12 is $2,988, against $2,388, a $600 gap. Pro: 499 times 12 is $5,988, against $4,788, a $1,200 gap. Each annual price divided by 12 is the monthly figure on the card ($143, $199 and $399).</p>\n<p>The <a href=\"https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing\" rel=\"nofollow noopener\">plans article</a> in the help centre, marked updated the day before we read it, adds Kickstarter at $89 a month or $852 a year, and a Parked plan at $29 a month with no annual option. It also lists a 5% Stripe fee on Kickstarter when Kajabi Payments is available in your country. None of that was a card on the marketing page. If the checkout does not offer Kickstarter, the $89 figure is a help-centre price, not a button you can press.</p>\n<h2>What 0% revenue share leaves out</h2>\n<p>The page says Kajabi takes no cut of a sale. The comparison table then prints the card rate, and it limits that table to US entities. A $1,000 one-time charge at those rates:</p>\n<div class=\"tw\"><table>\n<caption>US card line on a one-time $1,000 sale, Kajabi pricing page, 21 Nov 2026</caption>\n<thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Card rate</th><th scope=\"col\">On $1,000</th><th scope=\"col\">Outside processor, if you do not use Kajabi Payments</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Basic</th><td>2.9% + 30¢</td><td>$29.30</td><td>2% more, and the processor's own fee</td></tr>\n<tr><th scope=\"row\">Growth</th><td>2.8% + 30¢</td><td>$28.30</td><td>1% more</td></tr>\n<tr><th scope=\"row\">Pro</th><td>2.7% + 30¢</td><td>$27.30</td><td>0.5% more</td></tr>\n</tbody></table></div>\n<p>The outside-processor column excludes PayPal and Kajabi Payments, which is what the pricing page says. The <a href=\"https://help.kajabi.com/en/articles/17174624-kajabi-payments-fees-united-states\" rel=\"nofollow noopener\">US payments article</a>, dated 20 Oct 2026, adds 0.7% when the charge is a subscription or a payment plan, including the first one. On a $1,000 subscription charge that is another $7, so Basic would be $36.30 before any international or invoicing extra. The same article says a refund does not give the processing fee back, and a dispute is $15. International cards add 1.5%.</p>\n<p>Set that next to Teachable, whose pricing page we also opened on 21 Nov. Starter was still $39 a month, or $29 billed annually, with a 7.5% transaction fee on the card. Builder was $89 and Growth $189, with annual equivalents of $69 and $139. A Black Friday layer was on that page too. The useful difference is the shape of the fee, not a single winner. Kajabi Basic costs $140 more per month than Teachable Starter before a sale, and then takes a card rate instead of 7.5% on top of a processor. A creator with a few sales a month should do the sum on their own numbers. The write-up of Teachable's plans is the <a href=\"teachable.html\">Teachable review</a>.</p>\n<h2>The limits that actually stop you</h2>\n<p>Products you can sell, and the page names courses, coaching, memberships, downloads and podcasts: 5 on Basic, 50 on Growth, unlimited on Pro. Contacts: 2,500, 25,000 and 100,000. The FAQ says you can add contacts in blocks of 25,000 for $125 a month without changing plan. Websites: one on Basic and Growth, three on Pro. The branded app is a Pro row, and the page calls it a $199 a month value. AI credits are 0, 500 and 1,000, with 500 more for $15 a month. A banner over the prices said \"6 MONTH DISCOUNT\" and did not replace the numbers on the cards. Until a lower figure is printed on the plan itself, these are the prices.</p>\n",
     "sources": [
       [
         "Kajabi pricing (plans, limits and US card rates, read 21 Nov 2026)",

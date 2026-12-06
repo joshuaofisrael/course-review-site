@@ -7,24 +7,41 @@ CHK=lambda r:META(r).get("checked","2026-10-15")
 TRK_MOD=max(CHK(r) for r in P)
 os.makedirs("pricing-tracker",exist_ok=True)
 with open("pricing-tracker/coursegauge-pricing-tracker.csv","w",newline="") as f:
-    w=csv.writer(f); w.writerow(["Platform"]+COLS+["Source","Last checked","Notes"])
-    for row in P: w.writerow([R[row[0]]["name"]]+[SEE if x=="SEE" else x for x in row[1:7]]+[row[7],CHK(row),META(row).get("note","")])
-def cell(x,src): return f'<a href="{src}" rel="nofollow noopener">{SEE}</a>' if x=="SEE" else H.escape(x)
-rows="".join(f'<tr><th scope="row"><a href="../reviews/{r[0]}.html">{R[r[0]]["name"]}</a></th>'+"".join(f"<td>{cell(x,r[7])}</td>" for x in r[1:7])+f'<td><a href="{r[7]}" rel="nofollow noopener">Source</a><br><small>Checked {CHK(r)}</small></td></tr>' for r in P)
-UPD=[r for r in P if len(r)>8]
+    w=csv.writer(f); w.writerow(["Platform"]+COLS+["Source","Last checked","Status","Archive, not a current price","Notes"])
+    for row in P:
+        shown=[]
+        for field, idx, _lab in prices.FIELDS:
+            raw=row[idx]
+            if raw=="SEE":
+                shown.append(SEE)
+            elif prices.status(row, field)=="current":
+                shown.append(raw)
+            else:
+                shown.append(SEE)
+        w.writerow([R[row[0]]["name"]]+shown+[row[7],CHK(row),
+            "current" if row[0] not in prices.flagged_keys() else "not confirmed, see archive",
+            " ".join(prices.archive_bits(row[0])), META(row).get("note","")])
+def cell(key, field): return prices.cell_html(key, field)
+_FIELDS=("monthly","annual","trial","free","refund","certificate")
+rows="".join(f'<tr><th scope="row"><a href="../reviews/{r[0]}.html">{R[r[0]]["name"]}</a></th>'+"".join(f"<td>{cell(r[0], f)}</td>" for f in _FIELDS)+f'<td><a href="{r[7]}" rel="nofollow noopener">Source</a><br><small>Checked {CHK(r)}</small></td></tr>' for r in P)
+_arch="".join(prices.archive_html(r[0]) for r in P if prices.archive_bits(r[0]))
+UPD=[r for r in P if len(r)>8 and META(r).get("note") and META(r).get("link")]
 upd_html=('<h2>Recent updates</h2><ul>'+"".join(f'<li><a href="../reviews/{r[0]}.html">{R[r[0]]["name"]}</a>: {H.escape(META(r)["note"])} <a href="{META(r)["link"][1]}" rel="nofollow noopener">{H.escape(META(r)["link"][0])}</a>.</li>' for r in UPD)+'</ul>') if UPD else ""
 body=f"""<h1>Online course platform price and free-trial tracker</h1>
 <p><strong>Short answer:</strong> the cheapest ways to learn are fully free options (Khan Academy, Alison, edX audit, Duolingo's free tier). Among paid subscriptions, annual billing is almost always cheaper per month than monthly billing. Watch renewal prices and refund windows. Prices below are US list prices taken from each platform's official pages.</p>
 <p><a href="coursegauge-pricing-tracker.csv" download>Download the data (CSV)</a> · Free to cite with a link to this page.</p>
-<div class="tw"><table><caption>Plan prices, trials, free tiers, refunds and certificates for 20 platforms (US, checked October 15, 2026; rows re-checked since show their own date)</caption><tr><th scope="col">Platform</th>{"".join(f'<th scope="col">{c}</th>' for c in COLS)}<th scope="col">Source</th></tr>{rows}</table></div>
+<div class="tw"><table><caption>Plan prices, trials, free tiers, refunds and certificates. Each row has its own check date. A price, trial or refund figure older than 30 days is not shown as current.</caption><tr><th scope="col">Platform</th>{"".join(f'<th scope="col">{c}</th>' for c in COLS)}<th scope="col">Source</th></tr>{rows}</table></div>
+<h2>Archive, not a current price</h2>
+<p>These are the last recorded wordings for figures the table no longer shows as current. They are not a price to pay.</p>
+{_arch}
 {upd_html}
 <h2>Method</h2><p>Each figure was read on the platform's own pricing page, plan page or help centre on the date shown. Where we could not confirm a figure on an official page, we show "see official pricing" with a link instead of estimating. Promotional prices are labelled. Prices vary by region, taxes and app-store billing. A script re-fetches every source and flags changes for us to review, so we re-check pages whenever they change.</p>
 <p>Found an outdated figure? <a href="../contact.html">Tell us</a>.</p>"""
 N_=lambda k:R[k]["name"]
 TRACKER_FAQ=[
 ("Which online course platforms are completely free?",f'<a href="../reviews/khan-academy.html">{N_("khan-academy")}</a> is free in full. <a href="../reviews/alison.html">{N_("alison")}</a> courses are free to study and complete, with paid certificates optional. <a href="../reviews/edx.html">{N_("edx")}</a> lets you audit many courses for free (no graded work or certificate), and <a href="../reviews/duolingo.html">{N_("duolingo")}</a>, <a href="../reviews/codecademy.html">{N_("codecademy")}</a> (Basic) and <a href="../reviews/brilliant.html">{N_("brilliant")}</a> have free plans. <a href="../reviews/coursera.html">{N_("coursera")}</a> no longer offers free auditing: since August 2025 it gives a free preview of the first module of most courses. See our <a href="../compare/best-free-online-course-platforms.html">guide to free course platforms</a>.'),
-("Which course platforms offer a free trial?",f'In our October 15, 2026 check: {N_("coursera")} Plus, {N_("skillshare")}, {N_("codecademy")} (card required) and {N_("teachable")} offered 7 days, and {N_("pluralsight")} offered 10 days. On 21 Nov 2026, {N_("codecademy")}\'s pricing page said "try for free" without a day count, {N_("great-courses-plus")} showed a $4.99 intro rather than a stated number of free days, and {N_("duolingo")}\'s Super article did not print a trial length. Trial offers change often, so check the linked official page before signing up.'),
-("Which platforms give refunds?",f'{N_("masterclass")} and {N_("teachable")} advertise a 30-day money-back guarantee, and {N_("coursera")} Plus annual has a 14-day money-back guarantee. {N_("pluralsight")} individual plans, {N_("codecademy")} subscriptions and {N_("datacamp")} fees are generally non-refundable, so use the free trial or free tier first.'),
+("Which course platforms offer a free trial?","The free trial column lists each length with the date it was checked. If that source is older than 30 days, the cell points at the official page instead of repeating the old length."),
+("Which platforms give refunds?","The refund column is the current wording, with the check date on the row. When that source is older than 30 days, the old wording is in the archive and the cell points at the official page."),
 ("Is it cheaper to pay monthly or annually?",'Annual billing is usually cheaper per month, but only pays off if you keep learning long enough. Our <a href="../subscription-calculator/">monthly vs annual calculator</a> shows the break-even month for each plan.'),
 ]
 ds={"@context":"https://schema.org","@type":"Dataset","name":"CourseGauge online course platform price and free-trial tracker","description":"US list prices, free trials, free tiers, refund policies and certificate availability for 20 online learning platforms, each with an official source link.","url":f"{BASE}/pricing-tracker/","dateModified":TRK_MOD,"license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"CourseGauge"},"isAccessibleForFree":True,"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":f"{BASE}/pricing-tracker/coursegauge-pricing-tracker.csv"}]}

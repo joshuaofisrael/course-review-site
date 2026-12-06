@@ -1,0 +1,110 @@
+{
+  "pricing_cells_before": {
+    "coursera": [
+      "Coursera Plus $59/mo; single programs $49–$79/mo",
+      "Coursera Plus $399/yr",
+      "7 days",
+      "Free preview of the first module of most courses (replaced free auditing in Aug 2025); some Community Impact courses free in full; financial aid available",
+      "Annual Plus: 14-day money-back guarantee",
+      "Yes, on completion (paid plan or financial aid)"
+    ],
+    "pluralsight": [
+      "Core Tech $30/mo; Complete $55/mo",
+      "Core Tech $21/mo; AI+/Cloud+/Data+/Security+ $24.50/mo; Complete $39/mo (billed yearly)",
+      "10 days (selection of labs; full labs and sandboxes need a paid plan)",
+      "SEE",
+      "No refunds on individual subscriptions",
+      "SEE"
+    ],
+    "great-courses-plus": [
+      "$4.99/mo for the first 2 months, then $15.99 (US plan data, 21 Nov 2026)",
+      "No annual US price in the plan data we could read",
+      "Button says free trial; the plan data did not state a number of free days",
+      "SEE",
+      "No refund for early termination. Access ends at the end of the paid period.",
+      "Not mentioned in the plan benefits or homepage FAQ"
+    ],
+    "masterclass": [
+      "Not offered (annual membership only)",
+      "Standard $10/mo, Plus $15/mo, Premium $20/mo (billed annually)",
+      "SEE",
+      "SEE",
+      "30-day money-back guarantee",
+      "Main membership: no. MasterClass Certificates sold separately (15–20-hour courses with a capstone; from $299 per course or a Certificates Annual Pass)"
+    ],
+    "udemy": [
+      "Personal Plan from $13.00/mo (billed monthly or annually)",
+      "SEE",
+      "SEE",
+      "SEE",
+      "SEE",
+      "SEE"
+    ],
+    "edx": [
+      "Priced per course",
+      "Priced per course",
+      "Not applicable",
+      "Audit track (no graded work or certificate)",
+      "SEE",
+      "Verified track (paid)"
+    ]
+  },
+  "reviews_before": {
+    "great-courses-plus": {
+      "tagline": "$4.99 for 2 months, then $15.99",
+      "verdict": "On 21 Nov 2026 the plan data behind The Great Courses Plus checkout returned one US membership: $4.99 a month for the first two months, then $15.99. The plans page banner said that offer ends 30 Nov 2026. The same plan says there is no refund if you cancel early. No annual US price was in that data, so this review does not repeat the euro figures from October.",
+      "facts": [
+        [
+          "Pricing model",
+          "One US monthly membership was in the plan data on 21 Nov 2026. It is a special offer: $4.99 a month for two months, then $15.99. The plans page banner dated the offer through 30 Nov 2026. Annual and quarterly US prices were not in the response."
+        ],
+        [
+          "Price",
+          "US: $4.99 for each of the first two months ($9.98), then $15.99 a month. The plan's own discount figure is $11.00, which is 15.99 minus 4.99. A first year on these rates is $169.88 (9.98 plus ten months at 15.99). A later year at $15.99 is $191.88. Those yearly totals are our arithmetic, not a price the page printed as an annual plan."
+        ],
+        [
+          "What you get",
+          "The plan benefits say the library covers history, science and math, philosophy and religion, literature and language, health, hobbies, professional growth and travel, with over 20,000 lectures, unlimited streaming, and no ads. The homepage FAQ says new courses are added every month, and that individual Great Courses can be bought outright and kept."
+        ],
+        [
+          "Certificates",
+          "Not mentioned in the plan benefits or the homepage FAQ we read."
+        ],
+        [
+          "Free trial",
+          "The homepage button says Start Your FREE Trial. The only US plan in the data was the $4.99 intro, and it did not state a number of free days. We are not repeating an earlier 7-day figure."
+        ],
+        [
+          "Refunds",
+          "The plan disclaimer: no refund for early termination. Access ends when the paid billing period ends. The benefits list also says Cancel Anytime. Read together, you can stop the renewal, and you do not get the current month back."
+        ]
+      ],
+      "good": "Someone who wants long professor-led lectures and will still be watching in month three, when the price becomes $15.99. Two months at $4.99 is $9.98, which is a cheap way to find out whether the lecture style suits you. At our last read of MasterClass, Standard was $120 for a year. A first year of this Plus offer, on the arithmetic above, is $169.88. The catalogs are different products. The head-to-head list is <a href=\"../compare/masterclass-alternatives.html\">MasterClass alternatives</a>.",
+      "bad": "Anyone who needs a certificate, a short creative class, or a price that is still $4.99 in month six. It is also a weak fit if you wanted an annual bill: that option was not in the US plan data on 21 Nov. Career courses belong on <a href=\"coursera.html\">Coursera</a> or <a href=\"edx.html\">edX</a>.",
+      "take": "Open <a href=\"https://plus.thegreatcourses.com/customer/plans\" rel=\"nofollow noopener\">the plans page</a> before 30 Nov 2026 if the $4.99 intro is the reason you would join. After the two months, the plan you are agreeing to is $15.99, and the disclaimer says an early cancellation is not refunded. If you only want one course on your shelf, the homepage FAQ points at buying that course from The Great Courses instead of renting the library. Prices for the wider set are in the <a href=\"../pricing-tracker/\">price tracker</a>.",
+      "extra": "\n<h2>What the checkout data actually contained</h2>\n<p>The plans page HTML, fetched on 21 Nov 2026 without running its scripts, showed a banner and almost no prices: \"LIMITED TIME OFFER: $4.99 per Month for 2 Months! Offer Ends 11/30/2026.\" The page then asks its own plans service for the rest. That service, <a href=\"https://plus.thegreatcourses.com/rest/V1/plans\" rel=\"nofollow noopener\">plus.thegreatcourses.com/rest/V1/plans</a>, returned five monthly offers the same day. Only one was marked for the US.</p>\n<div class=\"tw\"><table>\n<caption>US Plus membership in the plans data, 21 Nov 2026</caption>\n<thead><tr><th scope=\"col\">Window</th><th scope=\"col\">Charge</th><th scope=\"col\">Where it is written</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Months 1 and 2</th><td>$4.99 each month</td><td>Plan disclaimer and the first-payment field</td></tr>\n<tr><th scope=\"row\">Month 3 onward</th><td>$15.99 a month</td><td>Disclaimer: \"On the third and subsequent months, you will be charged $15.99.\"</td></tr>\n<tr><th scope=\"row\">Discount label</th><td>$11.00</td><td>The offer object. 15.99 minus 4.99 is 11.00, so this is the monthly gap, not a two-month credit.</td></tr>\n</tbody></table></div>\n<p>Two months of the intro cost $9.98. Ten further months at $15.99 cost $159.90. Added together, a first year that starts on this offer is $169.88, if the rate does not change and you do not cancel. A second year with no intro is 15.99 times 12, or $191.88. None of those yearly figures is an annual plan. The response had no US annual row and no quarterly row. Australia, the EU, the UK and Canada each had their own currency version of a two-month intro. This review is about the US row.</p>\n<h2>Cancel anytime, and no refund</h2>\n<p>The benefits list says Cancel Anytime. The disclaimer, on the same plan, says there is no refund for early termination and that access ends when the paid period ends. Those sentences answer different questions. You can stop the next charge. You do not get a partial month back. There is no certificate in the benefits list, and the <a href=\"https://plus.thegreatcourses.com/\" rel=\"nofollow noopener\">homepage FAQ</a> does not describe one either.</p>\n<p>That FAQ does draw a useful line. Plus is the streaming library, \"over 20,000 lectures,\" always ad-free, with new courses each month. The Great Courses, the shop, sells individual courses you keep. If one history series is the whole goal, buying it is the product the FAQ is pointing at. If you want a stack of short project classes instead of lectures, the nearer pages are <a href=\"skillshare.html\">Skillshare</a> and <a href=\"../compare/skillshare-vs-domestika.html\">Skillshare vs Domestika</a>.</p>\n",
+      "sources": [
+        [
+          "The Great Courses Plus plans page (banner: $4.99 for 2 months through 30 Nov 2026)",
+          "https://plus.thegreatcourses.com/customer/plans"
+        ],
+        [
+          "The Great Courses Plus plans data (US offer, read 21 Nov 2026)",
+          "https://plus.thegreatcourses.com/rest/V1/plans"
+        ],
+        [
+          "The Great Courses Plus homepage FAQ",
+          "https://plus.thegreatcourses.com/"
+        ]
+      ],
+      "updated": {
+        "date": "2026-11-21",
+        "nice": "November 21, 2026",
+        "note": "re-read the plans page and the plan data it loads. Recorded the US intro of $4.99 for two months, then $15.99, the 30 Nov 2026 end date on the banner, and the no-refund line. Dropped the euro prices and the 7-day trial, because neither was in what we could read."
+      }
+    },
+    "coursera_take": "At list prices, seven months of monthly Plus ($413) cost more than one year of annual Plus ($399), so choose annual only if you'll study most of the year. Annual Plus has a 14-day money-back guarantee.",
+    "udacity_bad": "Casual learners, and anyone comparing it with a broad catalog subscription. <a href=\"coursera.html\">Coursera Plus</a> was $399 for a year at our last full read of that plan. Udacity's four-month FAQ price is already more than twice that, and it does not become a cheap second year: the plans page says the 4-month deal converts to month-to-month. If you only need one Python course, look at <a href=\"codecademy.html\">Codecademy</a> or a single <a href=\"udemy.html\">Udemy</a> course instead.",
+    "futurelearn_good": "Someone who wants a stack of short university courses for a year and cares about keeping the certificate afterwards. At $349.99, Unlimited is $49.01 less than the $399 Coursera Plus annual price from our October read of Coursera. The catalogs are not the same product. FutureLearn's own page puts the count at 1,400+ short courses and names what is left out."
+  }
+}
