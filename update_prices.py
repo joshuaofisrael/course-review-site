@@ -25,6 +25,17 @@ for row in P:
         changes.append(f"{k}: REGION non-US currency served ({prices[:3]}...), verify US price by hand ({url})"); new[k]=o; continue
     if o and o.get("status")=="ok" and (o["prices"]!=new[k]["prices"] or o["trials"]!=new[k]["trials"]):
         changes.append(f"{k}: CHANGED prices {o['prices']} -> {new[k]['prices']}; trials {o['trials']} -> {new[k]['trials']} ({url})")
-print(f"Price check {datetime.date.today()}: {len(P)} sources")
+today=datetime.date.today()
+print(f"Price check {today}: {len(P)} sources")
 print("\n".join(changes) if changes else "No changes detected on reachable pages.")
+stale=[]
+for row in P:
+    meta=row[8] if len(row)>8 and isinstance(row[8], dict) else {}
+    chk=meta.get("checked","2026-10-15")
+    age=(today-datetime.date.fromisoformat(chk)).days
+    if age>30:
+        stale.append(f"{row[0]}: STALE last checked {chk} ({age} days). build.py will not show that price, trial or refund as current.")
+if stale:
+    print("Past the 30 day window:")
+    print("\n".join(stale))
 if "--save" in sys.argv: json.dump(new,open(SNAP,"w"),indent=1); print("Baseline saved to",SNAP)

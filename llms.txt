@@ -8,13 +8,15 @@ Every price, free-trial length and refund term links to the platform's own offic
 - October 19, 2026: Coursera completed its combination with Udemy on May 11, 2026; Udemy is a wholly owned Coursera subsidiary, but the platforms, accounts and subscriptions still run separately. See https://coursegauge.com/compare/coursera-vs-udemy.html
 - October 19, 2026: Coursera replaced free course auditing with a free preview of the first module of most courses in August 2025; edX still offers a free audit track. See https://coursegauge.com/compare/best-free-online-course-platforms.html
 - October 19, 2026: MasterClass sells MasterClass Certificates separately from its membership: 15 to 20-hour courses with a capstone project, from $299 per course or a Certificates Annual Pass. See https://coursegauge.com/reviews/masterclass.html
-- November 21, 2026: The Great Courses Plus US plan we could read is $4.99 a month for two months, then $15.99, with no refund for early cancellation. See https://coursegauge.com/reviews/great-courses-plus.html
+- 6 December 2026: The Great Courses Plus US plan data listed $20 a month, $45 for three months, and $150 a year, each with a 7 day trial. The November intro price was not in the data. See https://coursegauge.com/reviews/great-courses-plus.html
+- 6 December 2026: Coursera Plus showed $59 a month, a 7 day trial, and up to 14 days to request a refund on an annual payment. The page did not print an annual dollar total. See https://coursegauge.com/reviews/coursera.html
+- 6 December 2026: Pluralsight's pricing page schema still lists the recorded monthly and annual amounts. The visible cards showed a same day offer whose amounts did not match that schema. See https://coursegauge.com/reviews/pluralsight.html
 - November 21, 2026: DataCamp's pricing page showed Premium at $11 a month billed annually. Domestika Plus showed $246.75 for the first year and $329 on renewal. See https://coursegauge.com/reviews/datacamp.html and https://coursegauge.com/compare/skillshare-vs-domestika.html
-- November 21, 2026: edX's promo page no longer shows FALL2026. It shows CYBERMONTH2026, 15% off select certificates, until November 26, 2026. See https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html
+- 6 December 2026: the edX promo URL returned not found. The November code was dated through 26 November 2026. See https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html
 
 ## Tools and data
 - [Online Course Price and Free-Trial Tracker 2026](https://coursegauge.com/pricing-tracker/): Current prices, free trials, refund policies and certificates for 20 online course platforms, each with an official source and check date. CSV: https://coursegauge.com/pricing-tracker/coursegauge-pricing-tracker.csv
-- [Monthly vs Annual Course Subscription Calculator](https://coursegauge.com/subscription-calculator/): When does an annual course plan pay off? Break-even months (4 to 9) for Coursera Plus, Codecademy, DataCamp, Brilliant and more, with a free calculator. Key finding: annual billing pays off after 4 to 9 months of use (median 8) across 11 plans. CSV: https://coursegauge.com/subscription-calculator/coursegauge-annual-vs-monthly.csv
+- [Monthly vs Annual Course Subscription Calculator](https://coursegauge.com/subscription-calculator/): When does an annual course plan pay off? Break even months (6 to 8) for Codecademy, Brilliant, Rosetta Stone and Domestika, with a free calculator. Key finding: annual billing pays off after 6 to 8 months of use (median 8) across 5 plans. CSV: https://coursegauge.com/subscription-calculator/coursegauge-annual-vs-monthly.csv
 - [Which Online Course Platform Fits You? Quiz](https://coursegauge.com/quiz/): Five quick questions to match you with the online course platform that suits your goal, budget, format and need for a certificate.
 
 ## Comparisons and best-of guides
@@ -38,6 +40,7 @@ Every price, free-trial length and refund term links to the platform's own offic
 - [Brilliant vs Codecademy](https://coursegauge.com/compare/brilliant-vs-codecademy.html): Brilliant focuses on interactive math, science and CS puzzles; Codecademy focuses on writing code in the browser with free and paid coding plans.
 - [LinkedIn Learning vs Coursera](https://coursegauge.com/compare/linkedin-learning-vs-coursera.html): LinkedIn Learning vs Coursera compared: Premium bundling, Coursera Plus pricing, certificates, free trials and who each platform suits.
 - [Skillshare vs Udemy](https://coursegauge.com/compare/skillshare-vs-udemy.html): Skillshare vs Udemy: subscription creative classes versus pay-per-course marketplace pricing, trials, refunds and certificates.
+- [Teachable vs Thinkific: the $1,000 fee test](https://coursegauge.com/compare/teachable-vs-thinkific.html): Teachable Starter is $39 plus 7.5%. Thinkific Start is $109 plus 2.9% on Thinkific Payments. A $1,000 example.
 
 ## Platform reviews
 - [All reviews](https://coursegauge.com/reviews/): Independent reviews of 20 online course platforms, from MasterClass and Coursera to Duolingo, with prices, trials, refunds and sources.
@@ -55,16 +58,18 @@ Every price, free-trial length and refund term links to the platform's own offic
 - [Udacity Review 2026](https://coursegauge.com/reviews/udacity.html): Udacity review 2026: $249 a month on the support FAQ. Pricing, free trial, refunds and who it suits, with official sources.
 - [FutureLearn Review 2026](https://coursegauge.com/reviews/futurelearn.html): FutureLearn review 2026: Unlimited is $349.99 a year. Pricing, free trial, refunds and who it suits, with official sources.
 - [Khan Academy Review 2026](https://coursegauge.com/reviews/khan-academy.html): Khan Academy review 2026: free library, no ads. Pricing, free trial, refunds and who it suits, with official sources.
-- [The Great Courses Plus Review 2026](https://coursegauge.com/reviews/great-courses-plus.html): The Great Courses Plus review 2026: $4.99 for 2 months, then $15.99. Pricing, free trial, refunds and who it suits, with official sources.
+- [The Great Courses Plus Review 2026](https://coursegauge.com/reviews/great-courses-plus.html): The Great Courses Plus review 2026: Long lectures, with US plans dated 6 December 2026. Pricing, free trial, refunds and who it suits, with official sources.
 - [Babbel Review 2026](https://coursegauge.com/reviews/babbel.html): Babbel review 2026: 14 languages, 12-month plan $107.40. Pricing, free trial, refunds and who it suits, with official sources.
 - [Duolingo Review 2026](https://coursegauge.com/reviews/duolingo.html): Duolingo review 2026: free lessons; the Super price is in the Shop. Pricing, free trial, refunds and who it suits, with official sources.
 - [Alison Review 2026](https://coursegauge.com/reviews/alison.html): Alison review 2026: free to finish, pay only for the certificate. Pricing, free trial, refunds and who it suits, with official sources.
 - [Teachable Review 2026](https://coursegauge.com/reviews/teachable.html): Teachable review 2026: creator school platform, not a curated catalog. Pricing, free trial, refunds and who it suits, with official sources.
 - [Rosetta Stone Review 2026](https://coursegauge.com/reviews/rosetta-stone.html): Rosetta Stone review 2026: 25 languages, $159 a year. Pricing, free trial, refunds and who it suits, with official sources.
+- [Thinkific Review 2026](https://coursegauge.com/reviews/thinkific.html): Thinkific review 2026: Start is $109 a month, no free plan. Pricing, free trial, refunds and who it suits, with official sources.
+- [Kajabi Review 2026](https://coursegauge.com/reviews/kajabi.html): Kajabi review 2026: Basic is $179 a month, 0% revenue share. Pricing, free trial, refunds and who it suits, with official sources.
 
 ## News
 - [News index](https://coursegauge.com/news/): Short, sourced news on online course platforms: launches, price changes and what they mean for learners.
-- [edX's certificate code is now CYBERMONTH2026](https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html): On 21 Nov 2026 edX's promo page showed CYBERMONTH2026 for 15% off select certificates until Nov 26. FALL2026 was gone. (published October 25, 2026)
+- [edX's November certificate offer has ended](https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html): edX dated CYBERMONTH2026 through 26 November 2026. On 6 December 2026 that promo URL returned not found. This note keeps the November record. (published October 25, 2026)
 - [Alison adds free in-browser Python coding labs](https://coursegauge.com/news/alison-free-interactive-python-coding-labs.html): Alison launched Interactive Coding Labs on Oct 15, 2026: free Python courses where you write and run code in your browser. What's included and how it compares. (published October 16, 2026)
 
 ## About and policies
@@ -79,6 +84,3 @@ Every price, free-trial length and refund term links to the platform's own offic
 ## Optional
 - [Sitemap](https://coursegauge.com/sitemap.xml): every indexable URL with its last substantive change date
 - [Home](https://coursegauge.com/): overview, latest news and links to every review and comparison
-- [Thinkific Review 2026](https://coursegauge.com/reviews/thinkific.html): Thinkific review 2026: Start is $109 a month, no free plan. Pricing, trial and who it suits, with official sources.
-- [Teachable vs Thinkific](https://coursegauge.com/compare/teachable-vs-thinkific.html): Teachable vs Thinkific: the $1,000 fee test, from each company's pricing pages on 20 Nov 2026.
-- [Kajabi Review 2026](https://coursegauge.com/reviews/kajabi.html): Kajabi review: plans, fees, and who it suits, with official sources.
