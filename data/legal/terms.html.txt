@@ -1,5 +1,6 @@
 Terms of Use
-<h1>Terms of Use</h1><p>Last updated: October 15, 2026</p>
+<h1>Terms of Use</h1>
+<figure class="ban art"><img src="images/cat-business-md.webp" width="800" height="450" alt="Office desk with a laptop, leather notebook, fountain pen, coffee cup and plant in front of a city window" loading="lazy" decoding="async"><figcaption>AI-generated image. <a href="image-policy/">Image policy</a></figcaption></figure><p>Last updated: October 15, 2026</p>
 <p>These Terms govern your use of {BRAND} (the "Site"), owned and operated by Joshua Israel Ventures LLC, a Florida limited liability company ("we", "us"). By using the Site you agree to these Terms.</p>
 <h2>Information only</h2><p>Content is for general information. We try to keep it accurate and cite sources, but prices and terms change; always confirm with the provider.</p>
 <h2>Third-party links</h2><p>We link to third-party sites; we currently have no affiliate relationships, and will label any affiliate links if we add them. We are not responsible for their content, products or policies.</p>
@@ -8,3 +9,10 @@ Terms of Use
 <h2>Governing law</h2><p>These Terms are governed by the laws of the State of Florida, without regard to conflict-of-law rules. Any dispute shall be brought in the state or federal courts located in Florida, and you consent to their jurisdiction.</p>
 <h2>Changes</h2><p>We may update these Terms; the date above shows the latest version.</p>
 <h2>Contact</h2><p>Joshua Israel Ventures LLC, {ADDR}. See our <a href="contact.html">Contact</a> page.</p>
+<h2>Plain language summary</h2>
+<p>Added December 9, 2026. This summary restates the sections above in everyday words. It does not add rules, remove rules, or change the governing law section. If the summary and the sections above differ, the sections above control.</p>
+<p><strong>Information only.</strong> Reviews, guides, the tracker, and the calculator are general information. We try to cite the page a figure came from and the date we read it. You still confirm the price, the trial, and the refund on the provider's site before you buy. We are not your school, your employer, or your lawyer.</p>
+<p><strong>Other websites.</strong> Links leave CourseGauge. We are not responsible for those sites, their courses, or their privacy practices. We do not currently use affiliate links. If we add any, the terms above say we will label them, and the <a href="disclosure.html">disclosure</a> is where that label is explained for readers.</p>
+<p><strong>What we own, and what we do not.</strong> Our text, the CourseGauge name, the design, and the logo are ours, as the intellectual property section says. Platform names belong to their owners. You may not copy the essays onto another site and present them as your review. The CSV files are the exception described on the tracker and the calculator: those tables may be reused with a link, under the license those pages name. That permission is not a license to republish the guides.</p>
+<p><strong>No warranty, and a limit on claims.</strong> The site is provided as is. The warranty and liability section above is the legal statement. In everyday terms, we do not promise the site will be error free or that a course will produce a result, and the law's limit on damages is what that section describes.</p>
+<p><strong>Florida law, changes, and contact.</strong> Disputes are handled as the governing law section states. We can update these terms, and the date at the top is the version marker. The contact path is the <a href="contact.html">contact page</a> and the postal address in the section above. The <a href="privacy.html">privacy policy</a> and the <a href="editorial-policy.html">editorial policy</a> are separate documents.</p>

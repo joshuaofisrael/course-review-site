@@ -1,0 +1,59 @@
+Editorial policy
+<h1>Editorial policy</h1>
+<p class="src">Published December 9, 2026</p>
+<figure class="ban art"><img src="images/cat-general-md.webp" width="800" height="450" alt="Reading nook with a stack of books, open notebook, tablet, tea and headphones by a sunlit window" loading="lazy" decoding="async"><figcaption>AI-generated image. <a href="image-policy/">Image policy</a></figcaption></figure>
+<p>CourseGauge publishes reviews, comparisons, a price tracker, a break even calculator, a short quiz, news notes, and longer guides about online course platforms. This page is the rulebook for that work. It says who the pages are for, how a fact gets onto the site, how often we update, how to ask for a correction, and how money is kept away from verdicts. The shorter version on the <a href="disclosure.html#editorial">disclosure page</a> points here.</p>
+<h2>Who the site is for</h2>
+<p>The reader we write for is choosing where to spend time and money on an online course. That includes a career changer comparing certificate programs, a hobbyist who may quit after a month, a student looking for a free academic library, and someone learning a language on a phone. We also cover creator platforms such as Teachable, Thinkific, and Kajabi, and we label them as tools for people who sell courses, so a learner does not mistake them for a school catalog.</p>
+<p>We do not write for investors, and we do not write enrollment advice for a specific university application. Nothing on the site is career, legal, financial, or medical advice. Prices and policies are facts about products, checked on a date. What you should buy is your decision after you read the provider's current page.</p>
+<h2>What we will and will not publish</h2>
+<p>A page has to help a reader do something: choose a platform, read a certificate claim, compare two bills, or check a dated price. We would rather expand a thin page, or fold it into a stronger one, than leave a template that repeats the same adjectives with a different logo.</p>
+<p>We do not publish star ratings. A single score hides the only question that matters, which is whether this platform fits this job. Reviews use a short answer, a key facts table, who it suits, who should look elsewhere, and a list of sources.</p>
+<p>We do not copy other review sites. Names of platforms are used only to identify the services. We are not affiliated with them and they do not endorse us.</p>
+<h2>How a fact gets onto a page</h2>
+<p>The working method is on the <a href="about.html">About page</a>. In short:</p>
+<ol>
+<li>Open the provider's own pricing page, help center, or policy. A blog recap, including our own older sentence, is not a source.</li>
+<li>Record what that page says, with the date we read it. If a script hides the price and the HTML we can fetch does not contain a number, the cell says "see official pricing" and links to the page. We do not estimate.</li>
+<li>Put the link on the review, the comparison, or the tracker row. Readers should be able to repeat the check.</li>
+<li>If two official pages disagree, we say so. Babbel's review is an example: two Babbel pages described subscriptions differently, and we told readers to read the plan name at checkout instead of picking a favorite sentence.</li>
+<li>Separate what we observed from what we did not do. News posts say when we have not taken the course. A press release is news about a launch, not a review of teaching quality.</li>
+</ol>
+<p>US list prices are the default when a page shows them. Taxes, app store bills, and regional prices differ. We say that on the tracker rather than pretending one number is universal.</p>
+<h2>Update policy</h2>
+<p>Pages are not on a fixed calendar that promises every row is rechecked every week. They are rechecked when we open the source again, when a reader sends a correction, or when a provider announces a change we can verify. Each review and tracker row shows the check date that applies to its figures.</p>
+<p>A small wording fix is edited in place. A price change is a new sentence with a date, and the old figure is retired in the text so a reader can see that we noticed it leave the page. We do not silently overwrite a dated fact and leave the old date in place.</p>
+<p>News notes are for a specific announcement or a promo we have read. When the promo's own end date passes, we say the window described in that reading has closed, and we do not assume a new code exists until we have opened the page again. The edX note is the model: the code we read had an end date, and later updates did not invent a replacement.</p>
+<p>Guides are updated when the underlying reviews change in a way that would make the guide's steps wrong. The guide should point at the review for the number, so a price change does not require the guide to repeat it.</p>
+<h2>Corrections</h2>
+<p>If you see a wrong or stale fact, use the <a href="contact.html">contact form</a>. The message that helps us is short: the CourseGauge URL, the official URL, the sentence you think is wrong, and the date you looked. We recheck the official page. We do not publish your message. We do not pay for tips, and we do not treat a provider's request to "update our ranking" as a correction unless a cited fact is actually wrong.</p>
+<p>If we confirm an error, we change the page and adjust the check date. If we cannot confirm it, we leave the sourced sentence and we may reply to explain what the official page still says.</p>
+<h2>Independence and advertising</h2>
+<p>No company pays for a review, a placement, a comparison outcome, or a spot in the quiz. The quiz weights are editorial judgments written into the page script, which you can read. They are not auctioned.</p>
+<p>CourseGauge currently has no affiliate relationships. Links to platforms are ordinary links. If that ever changes, the <a href="disclosure.html">disclosure</a> will say so on the day it changes, and any affiliate link will be labeled beside the link and marked so it is identifiable. A commercial relationship, if one existed, would not be a reason to include or exclude a platform, and it would not be a reason to hide a bad refund rule.</p>
+<p>Advertising, when the site shows it, is labeled as advertising by the ad system and is not written by the editorial process described here. Ads do not edit the key facts tables. The privacy policy explains cookies and ad vendors. This page does not change that policy.</p>
+<h2>Titles, names, and quotes</h2>
+<p>We use each platform's public name so you know which product we mean. We do not invent quotations. If we report a phrase from a help article, the source list links to it. We do not invent studies, completion rates, user counts, or savings percentages that we did not compute from figures on a cited page. When we do compute one, the review shows the inputs, as the Domestika and Rosetta Stone reviews do with annual totals.</p>
+<h2>Images</h2>
+<p>Photographs on the site are original AI generated illustrations of desks, notebooks, and similar objects. They are not screenshots, not evidence, and not pictures of real customers. Captions say so and link to the <a href="image-policy/">image policy</a>. A fact never depends on an image.</p>
+<h2>Data reuse</h2>
+<p>The tracker CSV and the calculator CSV may be reused with a link to the page, under CC BY 4.0, as those pages state. Reuse does not remove the check date. If you republish a figure, keep the date and the official source. Our writing, beyond those tables, is not released under that license.</p>
+<h2>How to read a disagreement</h2>
+<p>Providers change pages without notice. A review can be right on the morning we checked it and stale by the afternoon. The check date is part of the sentence. If CourseGauge and the provider disagree today, trust the provider for the purchase, then tell us. We would rather correct a page than defend an old number.</p>
+<h2>Frequently asked questions</h2>
+<h3>Who writes the pages?</h3>
+<p>The CourseGauge editorial team. We do not publish personal bylines. The method above is the standard, not a single author's private scale.</p>
+<h3>Can a platform send us a statement?</h3>
+<p>Yes, through the contact form. We will read it and then check the public page a reader can open. A private claim we cannot link does not replace a sourced sentence.</p>
+<h3>Do you test every course?</h3>
+<p>No. Reviews of platforms are about pricing, access, certificates, and who the product suits, based on public documentation. When we have not used a feature, we say so. A news post about a new lab is not a claim that we finished the lab.</p>
+<h3>Where is the privacy detail?</h3>
+<p>On the <a href="privacy.html">privacy policy</a>. This page does not collect an account and it does not change how analytics or ads work.</p>
+<h2>Related pages</h2>
+<ul>
+<li><a href="about.html">About CourseGauge</a></li>
+<li><a href="disclosure.html">Affiliate disclosure</a></li>
+<li><a href="image-policy/">Image policy</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="guides/">Guides</a></li>
+</ul>

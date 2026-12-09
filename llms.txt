@@ -17,6 +17,12 @@ Every price, free-trial length and refund term links to the platform's own offic
 - [Monthly vs Annual Course Subscription Calculator](https://coursegauge.com/subscription-calculator/): When does an annual course plan pay off? Break-even months (4 to 9) for Coursera Plus, Codecademy, DataCamp, Brilliant and more, with a free calculator. Key finding: annual billing pays off after 4 to 9 months of use (median 8) across 11 plans. CSV: https://coursegauge.com/subscription-calculator/coursegauge-annual-vs-monthly.csv
 - [Which Online Course Platform Fits You? Quiz](https://coursegauge.com/quiz/): Five quick questions to match you with the online course platform that suits your goal, budget, format and need for a certificate.
 
+## Guides
+- [Guides to choosing an online course](https://coursegauge.com/guides/): Long guides on choosing a course platform, reading certificates, and deciding between a subscription and a single course.
+- [How to choose an online course platform](https://coursegauge.com/guides/how-to-choose-an-online-course-platform.html): Name the job, compare how course platforms bill you, and check the refund rules before you pay.
+- [What online course certificates mean](https://coursegauge.com/guides/what-online-course-certificates-mean.html): What completion certificates, verified certificates, badges, and separate certificate products actually are.
+- [Subscription or a single course](https://coursegauge.com/guides/subscription-or-single-course.html): When an annual course plan beats paying monthly, and when one course or a free path is the smaller risk.
+
 ## Comparisons and best-of guides
 - [All comparisons](https://coursegauge.com/compare/): Side-by-side comparisons of online course platforms: Coursera vs Udemy, MasterClass vs Skillshare, best free and certificate platforms and more.
 - [MasterClass vs Coursera vs Skillshare vs Udemy](https://coursegauge.com/compare/masterclass-vs-coursera-vs-skillshare-vs-udemy.html): Side-by-side comparison of MasterClass, Coursera, Skillshare and Udemy pricing, trials, refunds and certificates.
@@ -68,6 +74,7 @@ Every price, free-trial length and refund term links to the platform's own offic
 - [Alison adds free in-browser Python coding labs](https://coursegauge.com/news/alison-free-interactive-python-coding-labs.html): Alison launched Interactive Coding Labs on Oct 15, 2026: free Python courses where you write and run code in your browser. What's included and how it compares. (published October 16, 2026)
 
 ## About and policies
+- [Editorial policy](https://coursegauge.com/editorial-policy.html): How CourseGauge researches reviews, corrects errors, updates pages, and keeps advertising out of verdicts.
 - [About CourseGauge and our method](https://coursegauge.com/about.html): About CourseGauge: how we research course platforms, cite official sources and date-check every price.
 - [Image policy](https://coursegauge.com/image-policy/): Image policy for CourseGauge: how we use AI-generated photographs, what captions mean, and how to ask about an image.
 - [Contact](https://coursegauge.com/contact.html): Contact CourseGauge with questions, corrections or outdated prices on our online course reviews.
