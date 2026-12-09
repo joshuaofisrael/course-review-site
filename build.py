@@ -199,7 +199,8 @@ for k,v in R.items():
     nr=rel_items(k)
     mid=next_reads(nr[:4],heading="Related reading")
     end=next_reads(nr,heading="Keep reading")
-    extra=v.get("extra") or ""
+    _review_add={"linkedin-learning":"data/newcopy/extra-linkedin.html","skillshare":"data/newcopy/extra-skillshare.html","pluralsight":"data/newcopy/extra-pluralsight.html","edx":"data/newcopy/extra-edx.html","udemy":"data/newcopy/extra-udemy.html","coursera":"data/newcopy/extra-coursera.html","masterclass":"data/newcopy/extra-masterclass.html"}
+    extra=(v.get("extra") or "")+(open(_review_add[k]).read() if k in _review_add else "")
     body=f"""<h1>{v['name']} review ({Y}): {v['tagline']}</h1>{byline()}{topupd(v.get('updated'))}
 <p><strong>Short answer:</strong> {v['verdict']}</p>
 <h2>Key facts</h2><div class="tw"><table>{''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a,b in v['facts'])}</table></div>
@@ -211,8 +212,11 @@ for k,v in R.items():
     page(f"reviews/{k}.html",f"{v['name']} Review {Y}",f"{v['name']} review {Y}: {v['tagline']}. Pricing, free trial, refunds and who it suits, with official sources.",body,
       {"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Organization","name":v['name'],"url":v['url']},"author":{"@type":"Organization","name":BRAND,"url":f"{BASE}/"},"publisher":{"@id":ORG_ID},"reviewBody":v['verdict']},
       crumbs=[("Reviews","reviews/"),(f"{v['name']} review",None)],ogtype="article",modified=(v.get('updated') or {}).get('date'))
+for _k in ("linkedin-learning","skillshare","pluralsight","edx","udemy","coursera","masterclass"):
+    LASTMOD[f"{BASE}/reviews/{_k}.html"]="2026-12-09"
 cards=''.join(f'<div class="card t">{thumb(catof([k]))}<div class="cb"><h3><a href="{k}.html">{v["name"]}</a></h3><p>{v["tagline"]}</p></div></div>' for k,v in R.items())
-page("reviews/index.html","Online Course Platform Reviews","Independent reviews of 20 online course platforms, from MasterClass and Coursera to Duolingo, with prices, trials, refunds and sources.",f"<h1>Online course platform reviews</h1><p>Each review covers pricing, free trials, refund terms, certificates and who the platform suits, with every fact linked to the platform's own pages. Not sure where to start? Take the <a href='../quiz/'>platform quiz</a>, see <a href='../compare/'>side-by-side comparisons</a> or check today's figures in the <a href='../pricing-tracker/'>price tracker</a>.</p><div class='cards'>{cards.replace('@@/','../')}</div>",crumbs=[("Reviews",None)])
+_rev_hub=open("data/newcopy/reviews-hub.html").read()
+page("reviews/index.html","Online Course Platform Reviews","Independent reviews of 20 online course platforms, from MasterClass and Coursera to Duolingo, with prices, trials, refunds and sources.","<h1>Online course platform reviews</h1>"+_rev_hub+"<div class='cards'>"+cards.replace('@@/','../')+"</div>",crumbs=[("Reviews",None)])
 C=json.load(open("data/compare.json"))
 for k,c in C.items():
     rows=''.join("<tr><th scope='row'>"+f+"</th>"+''.join(f"<td>{dict(R[p]['facts']).get(f,'—')}</td>" for p in c['p'])+"</tr>" for f in c['fields'])
@@ -227,11 +231,16 @@ for k,c in C.items():
         if all(href!=i[0] for i in nr): nr.append((href,title,img))
     mid=next_reads(nr[:4],heading="Related reading")
     end=next_reads(nr[:4],heading="Keep reading")
-    body=f"<h1>{c['title']}</h1>{byline()}{topupd(c.get('updated'))}<p><strong>Short answer:</strong> {c['answer']}</p><p>See every plan side by side in the <a href='../pricing-tracker/index.html'>price tracker</a> or try the <a href='../quiz/index.html'>platform quiz</a>.</p><div class='tw'><table><tr><th></th>{hdr}</tr>{rows}</table></div>{mid}"+''.join(f"<h2>{h}</h2><p>{t}</p>" for h,t in c['sections'])+("<!--FAQ-->" if c.get('faq') else "")+check_another_compare(k,c)+end+srcs(c.get('sources',[])+[s for p in c['p'] for s in R[p]['sources']],c.get('updated'))
+    _cmp_add={"udacity-vs-coursera":"data/newcopy/extra-udacity-compare.html","masterclass-alternatives":"data/newcopy/extra-mcalt.html"}
+    _cmp_extra=open(_cmp_add[k]).read() if k in _cmp_add else ""
+    body=f"<h1>{c['title']}</h1>{byline()}{topupd(c.get('updated'))}<p><strong>Short answer:</strong> {c['answer']}</p><p>See every plan side by side in the <a href='../pricing-tracker/index.html'>price tracker</a> or try the <a href='../quiz/index.html'>platform quiz</a>.</p><div class='tw'><table><tr><th></th>{hdr}</tr>{rows}</table></div>{mid}"+''.join(f"<h2>{h}</h2><p>{t}</p>" for h,t in c['sections'])+("<!--FAQ-->" if c.get('faq') else "")+_cmp_extra+check_another_compare(k,c)+end+srcs(c.get('sources',[])+[s for p in c['p'] for s in R[p]['sources']],c.get('updated'))
     if c.get('updated'): LASTMOD[f"{BASE}/compare/{k}.html"]=c['updated']['date']
     page(f"compare/{k}.html",c['title'],c['desc'],body,crumbs=[("Comparisons","compare/"),(c['title'],None)],ogtype="article",faq=[tuple(x) for x in c.get('faq',[])] or None,modified=(c.get('updated') or {}).get('date'))
+for _k in ("udacity-vs-coursera","masterclass-alternatives"):
+    LASTMOD[f"{BASE}/compare/{_k}.html"]="2026-12-09"
 cc=''.join(f'<div class="card t">{thumb(catof(c["p"]))}<div class="cb"><h3><a href="{k}.html">{c["title"]}</a></h3></div></div>' for k,c in C.items())
-page("compare/index.html","Course Platform Comparisons","Side-by-side comparisons of online course platforms: Coursera vs Udemy, MasterClass vs Skillshare, best free and certificate platforms and more.",f"<h1>Comparisons</h1><p>Head-to-head tables and best-of guides built from the same sourced facts as our <a href='../reviews/'>platform reviews</a>. For the raw numbers, use the <a href='../pricing-tracker/'>price and free-trial tracker</a> or the <a href='../subscription-calculator/'>monthly vs annual calculator</a>.</p><div class='cards'>{cc.replace('@@/','../')}</div>",crumbs=[("Comparisons",None)])
+_cmp_hub=open("data/newcopy/compare-hub.html").read()
+page("compare/index.html","Course Platform Comparisons","Side-by-side comparisons of online course platforms: Coursera vs Udemy, MasterClass vs Skillshare, best free and certificate platforms and more.","<h1>Comparisons</h1>"+_cmp_hub+"<div class='cards'>"+cc.replace('@@/','../')+"</div>",crumbs=[("Comparisons",None)])
 for f in sorted(os.listdir("data/legal")):
     t,body=open("data/legal/"+f).read().split("\n",1)
     LD={"about":f"About {BRAND}: how we research course platforms, cite official sources and date-check every price.",
@@ -264,16 +273,24 @@ def _home_cards(html, prefix):
             return m.group(0)
         return f'href="{prefix}{u}"'
     return _re.sub(r'href="([^"]*)"', repl, html)
-home=f"""<div class="hero">{pic("hero-home","","",eager=True)}<div class="ht"><h1>Find the online course platform that fits how you learn</h1><p>Independent, sourced reviews, comparisons and price tools.</p></div></div><p class="src"><small>AI-generated image. <a href="image-policy/">Image policy</a></small></p><p>{BRAND} compares subscription and pay-per-course learning platforms on what actually matters: price, trial and refund terms, certificates and the kind of teaching you get. Every fact links to a public source.</p>
+home=f"""<div class="hero">{pic("hero-home","","",eager=True)}<div class="ht"><h1>Find the online course platform that fits how you learn</h1><p>Independent, sourced reviews, comparisons and price tools.</p></div></div><p class="src"><small>AI-generated image. <a href="image-policy/">Image policy</a></small></p>{open("data/newcopy/home-insert.html").read()}
 <p><a href="pricing-tracker/index.html"><strong>Price and free-trial tracker</strong></a>: 20 platforms, every figure sourced. <a href="quiz/index.html"><strong>Which platform fits you?</strong></a> Take the 5-question quiz.</p>
-<p><a href="subscription-calculator/index.html"><strong>Monthly or annual?</strong></a> Our break-even calculator shows how many months of use make an annual plan cheaper on 12 popular plans.</p><h2>Latest news</h2><ul>{''.join(f'<li><a href="news/{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]})</small></li>' for n in NEWS[:3])}</ul><p><a href="news/">All online learning news</a> · <a href="about.html">How we research</a></p><h2>Popular comparisons</h2><div class="cards">{_home_cards(cc,"compare/")}</div><h2>Reviews</h2><div class="cards">{_home_cards(cards,"reviews/")}</div>"""
+<p><a href="subscription-calculator/index.html"><strong>Monthly or annual?</strong></a> Our break-even calculator shows how many months of use make an annual plan cheaper on 11 popular plans.</p><h2>Latest news</h2><ul>{''.join(f'<li><a href="news/{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]})</small></li>' for n in NEWS[:3])}</ul><p><a href="news/">All online learning news</a> · <a href="about.html">How we research</a></p><h2>Popular comparisons</h2><div class="cards">{_home_cards(cc,"compare/")}</div><h2>Reviews</h2><div class="cards">{_home_cards(cards,"reviews/")}</div>"""
 page("index.html","Online Course Platform Reviews and Comparisons","Independent, sourced reviews of 20 online course platforms, with price and free-trial tracking, side-by-side comparisons and a quiz to find the right fit.",home,faq=[("How do I choose an online course platform?","Start with your goal: certificates for a career (Coursera, edX), practical skills from individual courses (Udemy), creative classes (Skillshare, MasterClass) or languages (Duolingo). Then compare price, free trial and refund terms. Our <a href='quiz/'>5-question quiz</a> narrows it down."),
 ("Is a subscription or a one-off course purchase better value?","It depends on how much you will use it. Subscriptions suit regular learners, while buying single courses suits a specific skill. Our <a href='subscription-calculator/'>monthly vs annual calculator</a> shows how many months of use make an annual plan cheaper."),
 ("Which platforms offer a free trial?","Trial terms vary by platform and change often. Our <a href='pricing-tracker/'>price and free-trial tracker</a> lists current trials and prices for 20 platforms, each linked to the platform's own pages."),
 ("Do online course certificates count for anything?","Certificates of completion show you finished a course but are not accredited degrees. Some university-backed certificates on platforms such as Coursera and edX carry more weight with employers. Each <a href='reviews/'>review</a> notes what certificate a platform offers."),
 ("How does CourseGauge research its reviews?","Every price, trial and refund fact is linked to the platform's own pages or a named source, and pages show when they were last checked. CourseGauge has no affiliate relationships and earns no commission. See <a href='about.html'>how we research</a>.")])
-LASTMOD[f"{BASE}/privacy.html"]="2026-11-05"
+LASTMOD[f"{BASE}/privacy.html"]="2026-12-09"
 LASTMOD[f"{BASE}/disclosure.html"]="2026-11-19"  # Nov 19: editorial label + image-policy link
+# Guides and the editorial policy are maintained as HTML (see data/newcopy/). Keep them in the sitemap
+# when this file regenerates every other page. Do not delete those HTML files.
+for _rel in ("guides/how-to-choose-an-online-course-platform.html","guides/what-online-course-certificates-mean.html","guides/annual-or-monthly-course-subscription.html","editorial-policy.html"):
+    if os.path.exists(_rel):
+        _u=f"{BASE}/{_rel}"
+        if _u not in PAGES:
+            PAGES.append(_u)
+        LASTMOD[_u]="2026-12-09"
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f"<url><loc>{u}</loc><lastmod>{LASTMOD.get(u,'2026-10-15')}</lastmod></url>\n" for u in PAGES if not u.endswith("/thanks.html"))+"</urlset>\n")
 bots=["Googlebot","Mediapartners-Google","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthropic-ai","CCBot","Google-Extended","Applebot","Applebot-Extended","PerplexityBot","Bytespider","Amazonbot","meta-externalagent","cohere-ai","DuckDuckBot","YandexBot"]
 open("robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)+f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")

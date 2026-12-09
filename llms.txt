@@ -12,6 +12,12 @@ Every price, free-trial length and refund term links to the platform's own offic
 - November 21, 2026: DataCamp's pricing page showed Premium at $11 a month billed annually. Domestika Plus showed $246.75 for the first year and $329 on renewal. See https://coursegauge.com/reviews/datacamp.html and https://coursegauge.com/compare/skillshare-vs-domestika.html
 - November 21, 2026: edX's promo page no longer shows FALL2026. It shows CYBERMONTH2026, 15% off select certificates, until November 26, 2026. See https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html
 
+## Guides
+- [How to choose an online course platform](https://coursegauge.com/guides/how-to-choose-an-online-course-platform.html): How trials, refunds, and bundles differ on edX, Coursera, Pluralsight, Skillshare, and LinkedIn, with help pages opened December 9, 2026.
+- [What an online course certificate gets you](https://coursegauge.com/guides/what-online-course-certificates-mean.html): Completion files, edX verified certificates, Coursera partner certificates, and Alison's optional paid certificate.
+- [Annual or monthly course subscriptions](https://coursegauge.com/guides/annual-or-monthly-course-subscription.html): Break-even months for 11 plans, including why the 4 month floor is the DataCamp row.
+- [Editorial policy](https://coursegauge.com/editorial-policy.html): What counts as a fact, how conflicting official pages are handled, and how corrections are made.
+
 ## Tools and data
 - [Online Course Price and Free-Trial Tracker 2026](https://coursegauge.com/pricing-tracker/): Current prices, free trials, refund policies and certificates for 20 online course platforms, each with an official source and check date. CSV: https://coursegauge.com/pricing-tracker/coursegauge-pricing-tracker.csv
 - [Monthly vs Annual Course Subscription Calculator](https://coursegauge.com/subscription-calculator/): When does an annual course plan pay off? Break-even months (4 to 9) for Coursera Plus, Codecademy, DataCamp, Brilliant and more, with a free calculator. Key finding: annual billing pays off after 4 to 9 months of use (median 8) across 11 plans. CSV: https://coursegauge.com/subscription-calculator/coursegauge-annual-vs-monthly.csv
