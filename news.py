@@ -1,7 +1,7 @@
 # News posts: at most one a day, only real relevant news, own words, cited. Newest first.
 NEWS=[
 {"slug":"edx-fall-2026-discount-verified-certificates","date":"2026-10-25","nice":"October 25, 2026",
- "modified":"2026-11-21","modified_nice":"November 21, 2026",
+ "modified":"2026-12-09","modified_nice":"December 9, 2026",
  "title":"edX's certificate code is now CYBERMONTH2026",
  "desc":"On 21 Nov 2026 edX's promo page showed CYBERMONTH2026 for 15% off select certificates until Nov 26. FALL2026 was gone.",
  "next":[("../reviews/edx.html","edX review","cat-general"),
@@ -17,6 +17,7 @@ NEWS=[
  "sources":[("edX promo page, read 21 Nov 2026 (CYBERMONTH2026, through Nov 26)","https://www.edx.org/courses-and-programs-promo"),
   ("edX Help: Audit vs verified courses","https://support.edx.org/hc/en-us/articles/360013426573-What-are-the-differences-between-audit-free-and-verified-paid-courses")]},
 {"slug":"alison-free-interactive-python-coding-labs","date":"2026-10-16","nice":"October 16, 2026",
+ "modified":"2026-12-09","modified_nice":"December 9, 2026",
  "title":"Alison adds free in-browser Python coding labs",
  "desc":"Alison launched Interactive Coding Labs on Oct 15, 2026: free Python courses where you write and run code in your browser. What's included and how it compares.",
  "body":"""<p>Free course platform Alison announced Interactive Coding Labs on October 15, 2026, starting with Python. Instead of only watching video lessons, learners type and run Python code in an editor that sits next to the lesson instructions, then see straight away whether it works. Alison says there is nothing to install: the coding environment runs in the browser.</p>
@@ -36,6 +37,10 @@ NEWS=[
   ("Alison: Python coding courses","https://alison.com/tag/python-coding"),
   ("Codecademy pricing","https://www.codecademy.com/pricing")]},
 ]
+_NEWS_ADD={
+"edx-fall-2026-discount-verified-certificates":open("data/newcopy/extra-news-edx.html").read(),
+"alison-free-interactive-python-coding-labs":open("data/newcopy/extra-news-alison.html").read(),
+}
 for n in NEWS:
     src='<h2>Sources</h2><ul class="src">'+"".join(f'<li><a href="{H.escape(u)}" rel="nofollow noopener">{H.escape(t)}</a></li>' for t,u in n["sources"])+'</ul>'
     mod=n.get("modified",n["date"])
@@ -43,15 +48,26 @@ for n in NEWS:
     if mod!=n["date"]:
         when+=f' · Updated <time datetime="{mod}">{n["modified_nice"]}</time>'
     follow=next_reads(n.get("next") or [],heading="Keep reading")
-    body=f'<article><h1>{n["title"]}</h1><p><small>By the {BRAND} editors · {when}</small></p>{n["body"]}{follow}{src}<p class="src">Written by {BRAND} from the sources above. No sponsorship or payment from any company mentioned. Spotted an error? <a href="../contact.html">Tell us</a>.</p></article>'
+    body=f'<article><h1>{n["title"]}</h1><p><small>By the {BRAND} editors · {when}</small></p>{n["body"]}{_NEWS_ADD.get(n["slug"],"")}{follow}{src}<p class="src">Written by {BRAND} from the sources above. No sponsorship or payment from any company mentioned. Spotted an error? <a href="../contact.html">Tell us</a>.</p></article>'
     url=f'{BASE}/news/{n["slug"]}.html'
     ld={"@context":"https://schema.org","@type":"NewsArticle","headline":n["title"],"description":n["desc"],"datePublished":n["date"],"dateModified":mod,"url":url,"mainEntityOfPage":url,"author":{"@type":"Organization","name":BRAND,"url":BASE},"publisher":{"@id":ORG_ID},"image":OG_IMG,"isAccessibleForFree":True}
     page(f'news/{n["slug"]}.html',n["title"],n["desc"],body,ld,crumbs=[("News","news/"),(n["title"],None)],ogtype="article")
     LASTMOD[url]=mod
 li="".join(f'<li><a href="{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]})</small></li>' for n in NEWS)
-page("news/index.html","Online Learning News","Short, sourced news on online course platforms: launches, price changes and what they mean for learners.",f"<h1>Online learning news</h1><p>Short, sourced updates on course platforms, written in our own words with links to the original announcements. We only post when something genuinely matters to learners.</p><ul>{li}</ul><h2>Evergreen guides</h2><p>News moves fast; these pages are kept up to date: <a href='../pricing-tracker/'>price and free-trial tracker</a> · <a href='../subscription-calculator/'>monthly vs annual calculator</a> · <a href='../reviews/'>platform reviews</a> · <a href='../compare/'>comparisons</a>.</p>",crumbs=[("News",None)])
-LASTMOD[f"{BASE}/news/"]=max(NEWS[0]["date"],"2026-10-18")  # Oct 18: evergreen links added
+_news_hub=open("data/newcopy/news-hub.html").read()
+page("news/index.html","Online Learning News","Short, sourced news on online course platforms: launches, price changes and what they mean for learners.","<h1>Online learning news</h1>"+_news_hub+f"<ul>{li}</ul><h2>Evergreen guides</h2><p>News moves fast; these pages are kept up to date: <a href='../pricing-tracker/'>price and free-trial tracker</a> · <a href='../subscription-calculator/'>monthly vs annual calculator</a> · <a href='../reviews/'>platform reviews</a> · <a href='../compare/'>comparisons</a>.</p>",crumbs=[("News",None)])
+LASTMOD[f"{BASE}/news/"]=max(n.get("modified", n["date"]) for n in NEWS)
+LASTMOD[f"{BASE}/news/edx-fall-2026-discount-verified-certificates.html"]="2026-12-09"
+LASTMOD[f"{BASE}/news/alison-free-interactive-python-coding-labs.html"]="2026-12-09"
 LASTMOD[f"{BASE}/reviews/alison.html"]="2026-10-16"
-LASTMOD[f"{BASE}/"]="2026-11-21"  # Nov 21: homepage news line updated after the edX promo page changed
-LASTMOD[f"{BASE}/about.html"]="2026-10-18"  # Oct 18: method section expanded
+LASTMOD[f"{BASE}/"]="2026-12-09"
+LASTMOD[f"{BASE}/about.html"]="2026-12-09"
+LASTMOD[f"{BASE}/contact.html"]="2026-12-09"
+LASTMOD[f"{BASE}/disclaimer.html"]="2026-12-09"
+LASTMOD[f"{BASE}/disclosure.html"]="2026-12-09"
+LASTMOD[f"{BASE}/terms.html"]="2026-12-09"
+LASTMOD[f"{BASE}/image-policy/"]="2026-12-09"
+LASTMOD[f"{BASE}/reviews/"]="2026-12-09"
+LASTMOD[f"{BASE}/compare/"]="2026-12-09"
+LASTMOD[f"{BASE}/quiz/"]="2026-12-09"
 LASTMOD[f"{BASE}/pricing-tracker/"]=max(["2026-10-18"]+[r[8]["checked"] for r in json.load(open("data/pricing.json")) if len(r)>8])  # Oct 18 FAQ; later = dated row re-checks

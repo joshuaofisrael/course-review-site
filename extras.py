@@ -64,7 +64,9 @@ const sc=Object.entries(S).map(([k,s])=>{let t=0;for(const q in a){t+=(s[q]&&s[q
 const out=document.getElementById('result');out.innerHTML='<h2>Your matches</h2>'+(sc.length?'<ol>'+sc.map(([k])=>`<li><a href="../reviews/${k}.html">${N[k]}</a>: ${S[k].why}.</li>`).join('')+'</ol>':'<p>No strong match. Browse <a href="../reviews/index.html">all reviews</a>.</p>')+'<p>Check current prices in the <a href="../pricing-tracker/index.html">price tracker</a>.</p>';out.focus();});
 </script>"""%json.dumps(names)
 nos='<noscript><h2>Quick guide without JavaScript</h2><ul><li>Career certificates: <a href="../reviews/coursera.html">Coursera</a>, <a href="../reviews/edx.html">edX</a></li><li>Free: <a href="../reviews/khan-academy.html">Khan Academy</a>, <a href="../reviews/alison.html">Alison</a></li><li>Creative hobbies: <a href="../reviews/skillshare.html">Skillshare</a>, <a href="../reviews/domestika.html">Domestika</a></li><li>Coding: <a href="../reviews/codecademy.html">Codecademy</a>, <a href="../reviews/datacamp.html">DataCamp</a></li><li>Languages: <a href="../reviews/duolingo.html">Duolingo</a>, <a href="../reviews/babbel.html">Babbel</a></li><li>Inspiration: <a href="../reviews/masterclass.html">MasterClass</a></li></ul></noscript>'
-body=f"""<h1>Which online course platform fits you?</h1><p>Answer five questions to get one to three matches with reasons. Your answers stay in your browser: nothing is stored or sent.</p>
+_quiz_lede=open("data/newcopy/quiz-lede.html").read()
+_quiz_more=open("data/newcopy/quiz-insert.html").read()
+body=f"""<h1>Which online course platform fits you?</h1>{_quiz_lede}
 <form id="quiz">{qs}<p><button type="submit">Show my matches</button></p></form><div id="result" tabindex="-1" aria-live="polite"></div>{nos}{quizjs}
-<p><small>Matches are our editorial judgement based on each platform's features as described in our reviews.</small></p>"""
+<p><small>Matches are our editorial judgement based on each platform's features as described in our reviews.</small></p>{_quiz_more}"""
 page("quiz/index.html","Which Online Course Platform Fits You? Quiz","Five quick questions to match you with the online course platform that suits your goal, budget, format and need for a certificate.",body,crumbs=[("Quiz",None)])
