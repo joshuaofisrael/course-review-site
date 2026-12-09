@@ -1,5 +1,6 @@
 Privacy Policy
-<h1>Privacy Policy</h1><p>Last updated: November 5, 2026</p>
+<h1>Privacy Policy</h1>
+<figure class="ban art"><img src="images/cat-general-md.webp" width="800" height="450" alt="Reading nook with a stack of books, open notebook, tablet, tea and headphones by a sunlit window" loading="lazy" decoding="async"><figcaption>AI-generated image. <a href="image-policy/">Image policy</a></figcaption></figure><p>Last updated: November 5, 2026</p>
 <p>{BRAND} is operated by Joshua Israel Ventures LLC, a Florida limited liability company. This policy explains what we collect.</p>
 <h2>What we collect</h2><p>The Site has no accounts. We set analytics cookies only if you accept them (see Analytics below). When advertisements are shown, Google and other third-party vendors may set advertising cookies (see Advertising below). Our host may log standard technical data (such as IP address and browser type) for security and operations. If you use our contact form, the name, email address and message you enter are sent through FormSubmit (formsubmit.co), a third-party form service, which delivers them to us by email. We use them only to reply and keep them in our email account for as long as needed for that. FormSubmit's own privacy policy applies to its processing.</p>
 <h2>Affiliate links</h2><p>We currently use no affiliate links. If we add them in future, when you click an affiliate link, the merchant or affiliate network may set cookies to attribute a purchase. Their privacy policies apply.</p>
@@ -9,3 +10,9 @@ Privacy Policy
 <h2>Children</h2><p>The Site is not directed to children under 13.</p>
 <h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida.</p>
 <h2>Contact</h2><p>Joshua Israel Ventures LLC, {ADDR}.</p>
+<h2>How to read this policy</h2>
+<p>Added December 9, 2026. This section explains the policy in plain language. It does not add a new kind of collection, and it does not replace the sections above. If a sentence here and a sentence above ever seem to differ, the sections above are the policy.</p>
+<p>CourseGauge has no accounts. There is no password, no profile, and no learning history stored by us. You can read every review without telling us who you are. The contact form is the exception we ask for on purpose: if you want a reply, you give a name, an email address, and a message. Those fields go through FormSubmit to our email, and we use them to answer and to recheck a source. We do not add you to a marketing list because you wrote.</p>
+<p>Analytics cookies stay off until you press Accept on the banner. Reject leaves them off. Cookie settings in the footer opens the choice again. Cloudflare's beacon, described above, is the separate cookie free count of page views. Advertising cookies, when ads are shown, are described in the Advertising section and can be limited in Google's ad settings. We do not operate a login wall in front of the guides or the reviews.</p>
+<p>The quiz and the subscription calculator run in your browser. The quiz script on that page does not send your answers to us. The calculator does not either. If you download a CSV, that is a file your browser saves. It is not an account export, because there is no account.</p>
+<p>Children are not the audience, as the policy says. Questions about this text can go through the <a href="contact.html">contact page</a>. The <a href="editorial-policy.html">editorial policy</a> covers how articles are written. It is a different document from this one.</p>

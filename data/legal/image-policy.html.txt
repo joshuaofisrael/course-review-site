@@ -1,5 +1,6 @@
 Image policy
 <h1>Image policy</h1>
+<figure class="ban art"><img src="../images/cat-creative-md.webp" width="800" height="450" alt="Home creative studio with a camera on a tripod, softbox light, sketchbook, brushes and a guitar" loading="lazy" decoding="async"><figcaption>An example of the illustrative style: objects and a work space, not a real classroom and not a logo. AI-generated image. <a href="../image-policy/">Image policy</a></figcaption></figure>
 <p class="src">Last updated November 19, 2026</p>
 <p>This page explains how {BRAND} uses pictures. Joshua Israel Ventures LLC publishes the site. Questions about an image can be sent through the <a href="../contact.html">contact page</a>.</p>
 <h2>AI-generated photographs</h2>
@@ -9,4 +10,11 @@ Image policy
 <p>We do not use third-party product screenshots, platform logos as decorative art, or stock photos of recognisable people. Course platform names appear in text only, as nominative references to the services we review.</p>
 <h2>Credits and questions</h2>
 <p>If a licensed or Creative Commons photograph is added later, its caption will name the source. Until then, treat every photo-style image on this site as an AI-generated illustration and use this page as the source credit. If you have a question about an image, use the <a href="../contact.html">contact page</a>.</p>
+<h2>How to read a caption</h2>
+<p>Added December 9, 2026. A caption that says "AI-generated image" means the picture was made for CourseGauge as an illustration. It does not mean we visited that desk, filmed that class, or captured a screen from a platform. If the picture shows a laptop, the screen is not a claim about a user interface. If it shows a notebook, it is not a picture of a reader's homework.</p>
+<p>The alt text describes the objects so someone who does not see the image still knows it is a desk, a calculator, or a reading corner. Alt text is not a review sentence. Do not quote it as a fact about Coursera or anyone else.</p>
+<h2>Why we skip screenshots and logos</h2>
+<p>Screenshots go stale, they copy someone else's design, and they tempt a caption to "prove" a price that the pixels might crop. Logos raise the same problem: a reader can think the platform supplied the artwork or endorsed the paragraph next to it. We keep platform names in the text, where they belong, and we keep the pictures generic. The <a href="../editorial-policy.html">editorial policy</a> says a fact never depends on an image. The sources list is the evidence.</p>
+<h2>If an image looks wrong</h2>
+<p>Write through the <a href="../contact.html">contact page</a> with the page URL and what you think the picture implies. We can change a caption or remove a picture. We will not treat a complaint about an illustration as a complaint about a price unless you also send the official pricing URL. Licensed or Creative Commons photos, if we ever add one, will be credited in the caption with the source. Until that caption exists, the rule in the section above still holds: photo style images on this site are AI generated illustrations.</p>
 <p>See also our <a href="../disclosure.html#editorial">editorial and sourcing policy</a>, <a href="../disclosure.html#images">AI image note on the disclosure page</a>, <a href="../terms.html">Terms of Use</a> and <a href="../privacy.html">Privacy Policy</a>.</p>
