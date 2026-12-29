@@ -1,20 +1,21 @@
 # News posts: at most one a day, only real relevant news, own words, cited. Newest first.
 NEWS=[
 {"slug":"edx-fall-2026-discount-verified-certificates","date":"2026-10-25","nice":"October 25, 2026",
- "modified":"2026-11-21","modified_nice":"November 21, 2026",
- "title":"edX's certificate code is now CYBERMONTH2026",
- "desc":"On 21 Nov 2026 edX's promo page showed CYBERMONTH2026 for 15% off select certificates until Nov 26. FALL2026 was gone.",
+ "modified":"2026-12-29","modified_nice":"December 29, 2026",
+ "title":"edX certificate code CYBERMONTH2026 has expired",
+ "desc":"edX still printed CYBERMONTH2026 on 29 Dec 2026, but the FAQ said that 15% certificate offer ended on 26 Nov. Do not treat the code as current.",
  "next":[("../reviews/edx.html","edX review","cat-general"),
          ("../compare/coursera-vs-edx.html","Coursera vs edX","cat-general"),
          ("../compare/best-online-course-platforms-for-certificates.html","Best platforms for certificates","cat-general"),
          ("../compare/best-free-online-course-platforms.html","Best free course platforms","cat-general")],
- "body":"""<p><strong>Updated November 21, 2026.</strong> The promo URL we cited in October no longer mentions FALL2026. On 21 Nov the same page, <a href="https://www.edx.org/courses-and-programs-promo" rel="nofollow noopener">edx.org/courses-and-programs-promo</a>, was headlined as Cyber Month. Its body says to take 15% off selected verified courses, Professional Certificates, MicroBachelors programs and MicroMasters programs with the code <strong>CYBERMONTH2026</strong>, until November 26. A banner on that page also says "save up to 20%" and names the same code. The FAQ and the asterisk disclaimer both say the offer runs until 11:59 p.m. US Eastern Time on November 26, 2026, does not apply to degree programs, cannot be combined with other discounts, and can be changed or cancelled by edX. We have not put the code through a checkout, so the percentage a given course actually drops is whatever that checkout shows.</p>
+ "body":"""<p><strong>Updated December 29, 2026.</strong> The stated end date for CYBERMONTH2026 has passed. We opened <a href="https://www.edx.org/courses-and-programs-promo" rel="nofollow noopener">edx.org/courses-and-programs-promo</a> again on 29 Dec 2026. The headline still said Cyber Month and still told readers to use CYBERMONTH2026 for 15% off select courses and programs. The FAQ on that same page said the offer was valid until 26 November 2026 at 11:59 p.m. Eastern. A disclaimer lower on the page named a different code, CURVE2026, and an end date of 30 June 2026. Those three statements cannot all be a current offer. We are treating the code as expired.</p>
+<p>On 21 Nov 2026 the FAQ and the asterisk disclaimer both said CYBERMONTH2026 ran until 11:59 p.m. Eastern on 26 November 2026, did not apply to degree programs, and could not be combined with other discounts. That end date is the one this note uses. We have not put the code through a checkout since then.</p>
 <h2>What the October note said</h2>
 <p>On October 25 the same URL advertised FALL2026, 15% off select verified courses and those same program types, ending at 11:59 p.m. Eastern on November 4. That wording is no longer on the page. If a cart still accepts FALL2026, that is edX's checkout, not something this page can promise.</p>
 <h2>Whether the discount is worth using</h2>
-<p>It only matters if you were going to pay. Most edX courses can still be audited for free, with temporary access to the materials and no graded assignments or certificate. Audit the opening material, decide whether you want the verified certificate, and only then try the code, before November 26 and before that course's own upgrade deadline. Our <a href="../compare/coursera-vs-edx.html">Coursera vs edX comparison</a> puts per-course pricing next to Coursera Plus.</p>
+<p>A discount only matters if you were going to pay, and only if the checkout still accepts it. Most edX courses can still be audited for free, with temporary access to the materials and no graded assignments or certificate. Audit the opening material, decide whether you want the verified certificate, and only then look at the price on that course's enrollment options. Do not assume CYBERMONTH2026 still works. Our <a href="../compare/coursera-vs-edx.html">Coursera vs edX comparison</a> puts per-course pricing next to Coursera Plus.</p>
 <p>This is edX's own offer. CourseGauge has no affiliate relationship with edX and earns nothing if you use the code.</p>""",
- "sources":[("edX promo page, read 21 Nov 2026 (CYBERMONTH2026, through Nov 26)","https://www.edx.org/courses-and-programs-promo"),
+ "sources":[("edX promo page, read 29 Dec 2026 (CYBERMONTH2026 still printed; FAQ end date 26 Nov 2026)","https://www.edx.org/courses-and-programs-promo"),
   ("edX Help: Audit vs verified courses","https://support.edx.org/hc/en-us/articles/360013426573-What-are-the-differences-between-audit-free-and-verified-paid-courses")]},
 {"slug":"alison-free-interactive-python-coding-labs","date":"2026-10-16","nice":"October 16, 2026",
  "title":"Alison adds free in-browser Python coding labs",
@@ -52,6 +53,6 @@ li="".join(f'<li><a href="{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]}
 page("news/index.html","Online Learning News","Short, sourced news on online course platforms: launches, price changes and what they mean for learners.",f"<h1>Online learning news</h1><p>Short, sourced updates on course platforms, written in our own words with links to the original announcements. We only post when something genuinely matters to learners.</p><ul>{li}</ul><h2>Evergreen guides</h2><p>News moves fast; these pages are kept up to date: <a href='../pricing-tracker/'>price and free-trial tracker</a> · <a href='../subscription-calculator/'>monthly vs annual calculator</a> · <a href='../reviews/'>platform reviews</a> · <a href='../compare/'>comparisons</a>.</p>",crumbs=[("News",None)])
 LASTMOD[f"{BASE}/news/"]=max(NEWS[0]["date"],"2026-10-18")  # Oct 18: evergreen links added
 LASTMOD[f"{BASE}/reviews/alison.html"]="2026-10-16"
-LASTMOD[f"{BASE}/"]="2026-11-21"  # Nov 21: homepage news line updated after the edX promo page changed
-LASTMOD[f"{BASE}/about.html"]="2026-10-18"  # Oct 18: method section expanded
+LASTMOD[f"{BASE}/"]="2026-12-29"  # Dec 29: homepage points at the guides and the refreshed prices
+LASTMOD[f"{BASE}/about.html"]="2026-12-29"  # Dec 29: about page expanded
 LASTMOD[f"{BASE}/pricing-tracker/"]=max(["2026-10-18"]+[r[8]["checked"] for r in json.load(open("data/pricing.json")) if len(r)>8])  # Oct 18 FAQ; later = dated row re-checks

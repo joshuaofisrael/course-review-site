@@ -24,7 +24,7 @@ MIN_IN = 3
 # Legal pages are linked from the site-wide footer; contextual inbound links are not expected.
 LEGAL = {"terms.html", "privacy.html", "disclaimer.html", "disclosure.html", "contact.html", "image-policy/index.html"}
 # Form-confirmation page (shown after the contact form posts); it is not meant to be linked contextually.
-UTILITY = {"thanks.html"}
+UTILITY = {"thanks.html", "404.html"}
 
 class P(HTMLParser):
     def __init__(s):
@@ -100,8 +100,8 @@ def main():
         if len(p.canon) != 1: bad("canonical count not 1", str(len(p.canon)))
         elif p.canon[0] != me: bad("canonical mismatch", p.canon[0])
         rb = ",".join(p.meta.get("robots", [])).replace(" ", "").lower()
-        if "noindex" in raw.lower() or "nofollow" in rb: bad("noindex/nofollow present")
-        if "index" not in rb or "follow" not in rb: bad("robots meta not index,follow")
+        if rel not in UTILITY and ("noindex" in raw.lower() or "nofollow" in rb): bad("noindex/nofollow present")
+        if rel not in UTILITY and ("index" not in rb or "follow" not in rb): bad("robots meta not index,follow")
         for k in ("og:title", "og:description", "og:url", "og:type", "og:site_name", "og:image", "twitter:card"):
             if k not in p.meta: bad(f"missing {k}")
         if "og:url" in p.meta and p.meta["og:url"][0] != me: bad("og:url mismatch", p.meta["og:url"][0])
@@ -146,7 +146,7 @@ def main():
         for f in ctx_targets: inbound_ctx[f].add(rel)
         outcount[rel] = len(ctx_targets)
         if len(ctx_targets) < MIN_OUT: bad(f"fewer than {MIN_OUT} contextual internal links out", str(len(ctx_targets)))
-        if me not in sm_urls: bad("not in sitemap.xml")
+        if rel not in UTILITY and me not in sm_urls: bad("not in sitemap.xml")
         stats[rel] = types
     for rel in pages:
         if not inbound_any[rel] and rel != "index.html" and rel not in UTILITY: issues["orphan (no inbound links at all)"].append(rel)
