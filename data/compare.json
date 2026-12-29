@@ -41,7 +41,7 @@
       ],
       [
         "How much does each one cost per year?",
-        "MasterClass: $120, $180 or $240 a year (Standard, Plus, Premium). Coursera Plus: $399 a year, or $59 a month. Skillshare: $167.88 a year on the web (shown as $13.99 a month). Udemy: buy single courses, or the Personal Plan from $13.00 a month billed monthly or annually. See all of them in the <a href=\"../pricing-tracker/\">price and free-trial tracker</a>."
+        "MasterClass: $120, $180 or $240 a year (Standard, Plus, Premium). Coursera Plus: $199 for the first year on the offer ending 2 Feb 2027 (regularly $399), or $59 a month. Skillshare: $167.88 a year on the web (shown as $13.99 a month). Udemy: buy single courses, or the Personal Plan from $13.00 a month billed monthly or annually. See all of them in the <a href=\"../pricing-tracker/\">price and free-trial tracker</a>."
       ],
       [
         "Do MasterClass and Skillshare give certificates?",
@@ -65,7 +65,7 @@
     "updated": {
       "date": "2026-10-19",
       "nice": "October 19, 2026",
-      "note": "added a 5-question FAQ, MasterClass Certificates in the certificates row, and the Coursera\u2013Udemy combination."
+      "note": "added a 5-question FAQ, MasterClass Certificates in the certificates row, and the Coursera–Udemy combination."
     }
   },
   "masterclass-vs-skillshare": {
@@ -108,7 +108,7 @@
       ],
       [
         "Which gives certificates, MasterClass or Skillshare?",
-        "Neither main membership is built around credentials. Skillshare has certificates and badges to mark progress, but they are not accredited. MasterClass sells separate MasterClass Certificates: 15\u201320-hour courses with a capstone project and a shareable certificate, from $299 per course. If a recognised certificate matters, see our <a href=\"../compare/best-online-course-platforms-for-certificates.html\">best platforms for certificates</a>."
+        "Neither main membership is built around credentials. Skillshare has certificates and badges to mark progress, but they are not accredited. MasterClass sells separate MasterClass Certificates: 15–20-hour courses with a capstone project and a shareable certificate, from $299 per course. If a recognised certificate matters, see our <a href=\"../compare/best-online-course-platforms-for-certificates.html\">best platforms for certificates</a>."
       ],
       [
         "Can I get a refund from MasterClass or Skillshare?",
@@ -165,7 +165,7 @@
       ],
       [
         "Which is cheaper, Coursera or Udemy?",
-        "It depends on how many courses you take. For one specific skill, Udemy is usually the lower commitment: you pay once per course, keep lifetime access, and eligible courses have a 30-day refund window. Udemy's Personal Plan starts at $13.00 a month. Coursera charges $49\u2013$79 a month for single courses and programs, or $59 a month or $399 a year for Coursera Plus. If you will study on Coursera for 7 or more months in a year, annual Plus is cheaper than monthly; check with our <a href=\"../subscription-calculator/\">monthly vs annual calculator</a>."
+        "It depends on how many courses you take. For one specific skill, Udemy is usually the lower commitment: you pay once per course, keep lifetime access, and eligible courses have a 30-day refund window. Udemy's Personal Plan starts at $13.00 a month. Coursera charges $49–$79 a month for single courses and programs, or $59 a month or $199 for the first year of Coursera Plus on the offer ending 2 Feb 2027 (regularly $399). If you will study on Coursera for 7 or more months in a year, annual Plus is cheaper than monthly; check with our <a href=\"../subscription-calculator/\">monthly vs annual calculator</a>."
       ],
       [
         "Do Coursera and Udemy offer free trials?",
@@ -183,7 +183,7 @@
     "updated": {
       "date": "2026-10-19",
       "nice": "October 19, 2026",
-      "note": "added the May 2026 Coursera\u2013Udemy combination, a 6-question FAQ, and Coursera's switch from free auditing to a free first-module preview."
+      "note": "added the May 2026 Coursera–Udemy combination, a 6-question FAQ, and Coursera's switch from free auditing to a free first-module preview."
     }
   },
   "coursera-vs-edx": {
@@ -202,9 +202,9 @@
     "answer": "Both offer university content. edX's free audit track is good for sampling; Coursera Plus is better value if you'll take many courses.",
     "sections": [],
     "updated": {
-      "date": "2026-11-21",
-      "nice": "November 21, 2026",
-      "note": "price FAQ updated after the edX promo page switched from FALL2026 to CYBERMONTH2026."
+      "date": "2026-12-29",
+      "nice": "December 29, 2026",
+      "note": "updated the price sentences that had gone stale after the 29 Dec 2026 official-page checks."
     },
     "faq": [
       [
@@ -213,7 +213,7 @@
       ],
       [
         "Is Coursera or edX cheaper?",
-        "It depends on how much you study. edX prices each course separately, so one certificate can cost less than months of a subscription; check the course's enrollment options for its price. Coursera charges $49\u2013$79 a month for single courses and programs, or $59 a month or $399 a year for Coursera Plus, which covers most of its catalog. If you plan several courses in a year, Coursera Plus often works out cheaper. edX's promo page on 21 Nov 2026 offered code CYBERMONTH2026, 15% off select verified courses and programs, until 26 Nov (<a href=\"../news/edx-fall-2026-discount-verified-certificates.html\">the current wording</a>). The October FALL2026 code was no longer on that page."
+        "It depends on how much you study. edX prices each course separately, so one certificate can cost less than months of a subscription; check the course's enrollment options for its price. Coursera charges $49–$79 a month for single courses and programs, or $59 a month or $199 for the first year of Coursera Plus on the offer ending 2 Feb 2027 (regularly $399), which covers most of its catalog. If you plan several courses in a year, Coursera Plus often works out cheaper. On 29 Dec 2026 edX's promo page still printed CYBERMONTH2026, but the FAQ said that offer ended on 26 Nov 2026. Do not treat the code as current (<a href=\"../news/edx-fall-2026-discount-verified-certificates.html\">the promo note</a>)."
       ],
       [
         "Do Coursera and edX give certificates?",
@@ -244,9 +244,9 @@
     "answer": "Codecademy for general programming and web development; DataCamp for data science, analytics and AI.",
     "sections": [],
     "updated": {
-      "date": "2026-11-21",
-      "nice": "November 21, 2026",
-      "note": "price and trial answers re-checked. Codecademy's dollar amounts were unchanged. DataCamp's table showed an $11 annual special."
+      "date": "2026-12-29",
+      "nice": "December 29, 2026",
+      "note": "updated the price sentences that had gone stale after the 29 Dec 2026 official-page checks."
     },
     "faq": [
       [
@@ -259,7 +259,7 @@
       ],
       [
         "How much do Codecademy and DataCamp cost?",
-        "On 21 Nov 2026 Codecademy's pricing page still showed Plus at $14.99 a month billed annually or $29.99 billed monthly, and Pro at $19.99 a month billed annually or $39.99 billed monthly. DataCamp's pricing page the same day showed Premium as a special price of $11 a month billed annually, and it also printed $28. It did not show the $35 monthly or $14 special figures from 15 Oct, so those are not current here. Check the <a href=\"../pricing-tracker/\">price tracker</a> on the day you pay."
+        "On 21 Nov 2026 Codecademy's pricing page still showed Plus at $14.99 a month billed annually or $29.99 billed monthly, and Pro at $19.99 a month billed annually or $39.99 billed monthly. DataCamp's pricing page on 29 Dec 2026 showed Premium at $35 a month, or $28 a month billed annually, with Save $90 with Yearly and no sale strikethrough. Check the <a href=\"../pricing-tracker/\">price tracker</a> on the day you pay."
       ],
       [
         "Do they offer free trials or student discounts?",
@@ -420,7 +420,7 @@
       ],
       [
         "How much do FutureLearn Unlimited and Coursera Plus cost?",
-        "On 20 Nov 2026 FutureLearn's Unlimited page listed $349.99 a year, shown as $29.17 a month. The $244.99 offer from our October checks was not on the page. Coursera Plus was $59 a month on 28 Oct, or $399 a year at our 15 Oct check. FutureLearn also sells one-off upgrades for individual short courses, priced on each course page. Microcredentials, degrees and ExpertTrack subscription courses are outside Unlimited. Use the <a href=\"../subscription-calculator/\">monthly vs annual calculator</a> for plans that have a true monthly price."
+        "On 20 Nov 2026 FutureLearn's Unlimited page listed $349.99 a year, shown as $29.17 a month. The $244.99 offer from our October checks was not on the page. Coursera Plus on 29 Dec 2026 was $59 a month, or $199 for the first year on an offer that ends 2 Feb 2027 (regularly $399). FutureLearn also sells one-off upgrades for individual short courses, priced on each course page. Microcredentials, degrees and ExpertTrack subscription courses are outside Unlimited. Use the <a href=\"../subscription-calculator/\">monthly vs annual calculator</a> for plans that have a true monthly price."
       ],
       [
         "How do I get a certificate on FutureLearn or Coursera?",
@@ -448,7 +448,7 @@
   },
   "skillshare-vs-domestika": {
     "title": "Skillshare vs Domestika",
-    "desc": "Skillshare is $167.88 a year. Domestika Plus is $246.75 the first year, then $329, and redeemed courses stay.",
+    "desc": "Skillshare is $167.88 a year. Domestika Plus is $59.88 the first year, then $329, and redeemed courses stay.",
     "p": [
       "skillshare",
       "domestika"
@@ -461,7 +461,7 @@
     "sections": [
       [
         "The two bills, read on 21 Nov 2026",
-        "Skillshare's pricing page showed one consumer number: $167.88 a year, displayed as $13.99 a month and paid annually. It lists classes, no ads, learning paths, and certificates and badges. It does not say you keep a class after you cancel. Domestika's Plus page showed $33.90 a month, or $20.59 a month billed as $246.75 for the year, with renewal at $329. Twelve times $33.90 is $406.80. The first-year $246.75 is $160.05 less than that, about 39% off the monthly run-rate. The $329 renewal is $77.80 less, about 19% off, which matches the page's own \"19% discount\" sentence better than the first-year price does."
+        "Skillshare's pricing page showed one consumer number: $167.88 a year, displayed as $13.99 a month and paid annually. It lists classes, no ads, learning paths, and certificates and badges. It does not say you keep a class after you cancel. Domestika's Plus page on 29 Dec 2026 showed $33.90 a month, or $4.99 a month billed as $59.88 for the first year, with renewal at $329. Twelve times $33.90 is $406.80. The first-year $59.88 is an introductory bill. The $329 renewal is the ongoing annual price the page names."
       ],
       [
         "What you keep",
@@ -473,14 +473,14 @@
       ]
     ],
     "updated": {
-      "date": "2026-11-21",
-      "nice": "November 21, 2026",
-      "note": "re-read both pricing pages. Skillshare was still $167.88 a year. Domestika Plus was $246.75 the first year, not $164.50, and still renews at $329. Spelled out credits, what you keep, and the two catalog counts on Domestika's own page."
+      "date": "2026-12-29",
+      "nice": "December 29, 2026",
+      "note": "updated the price sentences that had gone stale after the 29 Dec 2026 official-page checks."
     },
     "faq": [
       [
         "Is Skillshare or Domestika cheaper for a year?",
-        "Skillshare, on the pages we read on 21 Nov 2026. Skillshare was $167.88 for the year. Domestika Plus was $246.75 the first year and $329 after that. The gap in year one is $78.87. In a renewal year it is $161.12, if neither price moves. Skillshare's page showed the annual price only. Domestika also offered $33.90 billed every month."
+        "Skillshare, on the pages we read on 21 Nov 2026. Skillshare was $167.88 for the year. Domestika Plus was $59.88 the first year on 29 Dec 2026 and $329 after that. Against Skillshare at $167.88, the first Domestika year is cheaper and the renewal year is more expensive, if neither price moves. Skillshare's page showed the annual price only. Domestika also offered $33.90 billed every month."
       ],
       [
         "Do I keep the courses if I cancel?",
@@ -543,7 +543,7 @@
       ],
       [
         "Is Coursera free?",
-        "Partly. Since August 2025 Coursera has offered a free preview of the first module of most courses instead of free auditing. Some Community Impact courses are free in full, and financial aid can cover full access for eligible learners. Otherwise you pay per course or program ($49\u2013$79 a month) or subscribe to Coursera Plus; compare it in <a href=\"../compare/coursera-vs-udemy.html\">Coursera vs Udemy</a>."
+        "Partly. Since August 2025 Coursera has offered a free preview of the first module of most courses instead of free auditing. Some Community Impact courses are free in full, and financial aid can cover full access for eligible learners. Otherwise you pay per course or program ($49–$79 a month) or subscribe to Coursera Plus; compare it in <a href=\"../compare/coursera-vs-udemy.html\">Coursera vs Udemy</a>."
       ],
       [
         "Is Duolingo really free?",
@@ -581,7 +581,7 @@
     "faq": [
       [
         "Which online course platform has the best certificates?",
-        "For most career goals, <a href=\"../reviews/coursera.html\">Coursera</a>. Its certificates come from courses built with university and company partners, and Coursera Plus ($59 a month or $399 a year) includes unlimited certificates. <a href=\"../reviews/edx.html\">edX</a> verified certificates are a good pay-per-course alternative. <a href=\"../reviews/udacity.html\">Udacity</a> Nanodegree certificates suit intensive tech programs. Udacity's support FAQ, re-read on 20 Nov 2026, still says $249 a month. The plans page did not print a dollar amount that day."
+        "For most career goals, <a href=\"../reviews/coursera.html\">Coursera</a>. Its certificates come from courses built with university and company partners, and Coursera Plus ($59 a month or $199 for the first year on the offer ending 2 Feb 2027, regularly $399) includes unlimited certificates. <a href=\"../reviews/edx.html\">edX</a> verified certificates are a good pay-per-course alternative. <a href=\"../reviews/udacity.html\">Udacity</a> Nanodegree certificates suit intensive tech programs. Udacity's support FAQ still says $249 a month. On 29 Dec 2026 the plans page showed a year-end 50% sale at $124.50 a month."
       ],
       [
         "Are online course certificates accredited?",
@@ -589,15 +589,15 @@
       ],
       [
         "How much does a Coursera certificate cost?",
-        "Single courses and programs cost $49\u2013$79 a month. Coursera Plus costs $59 a month (after a 7-day free trial) or $399 a year, and covers most of the catalog with unlimited certificates; some programs and all degrees are excluded. Eligible learners can apply for financial aid. Our <a href=\"../subscription-calculator/\">monthly vs annual calculator</a> shows annual Plus pays off from month 7."
+        "Single courses and programs cost $49–$79 a month. Coursera Plus costs $59 a month (after a 7-day free trial) or $199 for the first year on the offer ending 2 Feb 2027 (regularly $399), and covers most of the catalog with unlimited certificates; some programs and all degrees are excluded. Eligible learners can apply for financial aid. Our <a href=\"../subscription-calculator/\">monthly vs annual calculator</a> shows annual Plus pays off from month 7."
       ],
       [
         "Does LinkedIn Learning give certificates?",
-        "Yes, it gives a certificate of completion. Individuals cannot subscribe to LinkedIn Learning on its own; it comes with LinkedIn Premium (PCMag reports Premium Career at $39.99 a month or $239.88 a year) or through an employer, school or library. See <a href=\"../compare/pluralsight-vs-linkedin-learning.html\">Pluralsight vs LinkedIn Learning</a>."
+        "Yes, it gives a certificate of completion. Individuals cannot subscribe to LinkedIn Learning on its own. LinkedIn Help says the individual route is LinkedIn Premium, or access through an employer, school or library. That help page does not print a Premium price. See <a href=\"../compare/pluralsight-vs-linkedin-learning.html\">Pluralsight vs LinkedIn Learning</a>."
       ],
       [
         "Does MasterClass offer certificates?",
-        "Yes, as a separate product. MasterClass Certificates are 15\u201320-hour courses with a capstone project and a shareable certificate, starting at $299 per course (per MasterClass's 2026 announcements) or available through a Certificates Annual Pass. The regular <a href=\"../reviews/masterclass.html\">MasterClass</a> membership ($120 to $240 a year) is built for inspiration rather than credentials."
+        "Yes, as a separate product. MasterClass Certificates are 15–20-hour courses with a capstone project and a shareable certificate, starting at $299 per course (per MasterClass's 2026 announcements) or available through a Certificates Annual Pass. The regular <a href=\"../reviews/masterclass.html\">MasterClass</a> membership ($120 to $240 a year) is built for inspiration rather than credentials."
       ]
     ],
     "sources": [
@@ -673,9 +673,9 @@
     "answer": "Codecademy for beginners, DataCamp for data, Pluralsight for IT certifications, Udemy for one-off skills.",
     "sections": [],
     "updated": {
-      "date": "2026-11-21",
-      "nice": "November 21, 2026",
-      "note": "price and trial answers updated from the 21 Nov Codecademy and DataCamp pages."
+      "date": "2026-12-29",
+      "nice": "December 29, 2026",
+      "note": "updated the price sentences that had gone stale after the 29 Dec 2026 official-page checks."
     },
     "faq": [
       [
@@ -688,7 +688,7 @@
       ],
       [
         "How much do coding platforms cost?",
-        "On 21 Nov 2026 Codecademy Pro was $19.99 a month billed annually or $39.99 billed monthly. DataCamp's pricing table showed Premium at $11 a month billed annually, and the page also printed $28. It did not show a monthly dollar amount. Pluralsight Core Tech was $21 a month billed yearly or $30 billed monthly at our 15 Oct check of that page. Udacity's support FAQ, re-read on 20 Nov 2026, still lists $249 a month or $846 for four months. The <a href=\"../pricing-tracker/\">price tracker</a> has the check date on each row."
+        "On 21 Nov 2026 Codecademy Pro was $19.99 a month billed annually or $39.99 billed monthly. DataCamp's pricing page on 29 Dec 2026 showed Premium at $35 a month, or $28 a month billed annually. Pluralsight Core Tech was $21 a month billed yearly or $30 billed monthly at our 15 Oct check of that page. Udacity's support FAQ, re-read on 20 Nov 2026, still lists $249 a month or $846 for four months. The <a href=\"../pricing-tracker/\">price tracker</a> has the check date on each row."
       ],
       [
         "Do coding platform certificates help you get a job?",
@@ -741,7 +741,7 @@
       ],
       [
         "Cost to start",
-        "Khan Academy's core library is free. Coursera Plus lists $59/month or $399/year, with a 7-day free trial on monthly Plus; single courses and programs are also sold separately."
+        "Khan Academy's core library is free. Coursera Plus lists $59/month or $199 for the first year on the offer ending 2 Feb 2027 (regularly $399), with a 7-day free trial on monthly Plus; single courses and programs are also sold separately."
       ],
       [
         "Certificates and credentials",
@@ -810,7 +810,7 @@
       ],
       [
         "Pricing snapshot",
-        "On 20 Nov 2026 Brilliant's subscribe page showed an annual list price of $20 a month for one person and $40 a month for a family of 6, billed yearly, plus a Black Friday display of $14 and $28 a month. The free account is capped at 2 keys a day, one concept or practice set each. Codecademy's basic tier is free. Plus and Pro are paid (Plus from about $14.99 a month billed annually and Pro from about $19.99 a month billed annually at our last check of those tiers), with a 7-day trial that requires a card."
+        "On 29 Dec 2026 Brilliant's subscribe page did not show one stable price. Separate loads showed Individual annual rates of $15, $17.50 and $20 a month, billed yearly. The free account is capped at 2 keys a day, one concept or practice set each. Codecademy's basic tier is free. Plus and Pro are paid (Plus from about $14.99 a month billed annually and Pro from about $19.99 a month billed annually at our last check of those tiers), with a 7-day trial that requires a card."
       ],
       [
         "Certificates",
@@ -883,7 +883,7 @@
       ],
       [
         "Pricing snapshot",
-        "Coursera Plus lists about $59/month or $399/year in our October 2026 US checks, with a 7-day trial on monthly Plus and a 14-day money-back window on annual Plus. LinkedIn Learning for individuals is commonly sold as part of LinkedIn Premium rather than a cheap standalone consumer plan; confirm current Premium tiers on LinkedIn's pricing page before you buy."
+        "Coursera Plus on 29 Dec 2026 was $59/month or $199 for the first year on an offer ending 2 Feb 2027 (regularly $399), with a 7-day trial on monthly Plus and a 14-day money-back window on annual Plus. LinkedIn Learning for individuals is commonly sold as part of LinkedIn Premium rather than a cheap standalone consumer plan; confirm current Premium tiers on LinkedIn's pricing page before you buy."
       ],
       [
         "Certificates",
@@ -905,7 +905,7 @@
       ],
       [
         "Is Coursera Plus cheaper than LinkedIn Premium?",
-        "It depends which Premium tier you need and whether you use Coursera for many courses. Compare the current LinkedIn Premium price to Coursera Plus $59/mo or $399/yr and count how many partner certificates you will actually finish."
+        "It depends which Premium tier you need and whether you use Coursera for many courses. Compare the current LinkedIn Premium price to Coursera Plus $59/mo or $199 for the first year (regularly $399) and count how many partner certificates you will actually finish."
       ],
       [
         "Which is better for career certificates?",
