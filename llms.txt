@@ -1,84 +1,38 @@
 # CourseGauge
 
-> CourseGauge publishes independent, sourced reviews, comparisons and free price tools for online course and learning platforms (Coursera, Udemy, MasterClass, Skillshare, edX, Codecademy, DataCamp, Duolingo and more). Legal operator details are on its Terms and Privacy pages.
+> CourseGauge publishes professional certification lookup pages (CompTIA A+, Security+, PMP, AWS Cloud Practitioner, AWS Solutions Architect Associate, Uniform CPA Examination, Cambridge CELTA). Each page uses one table for cost, exam format, passing score, prerequisites and renewal, cited to official certifying bodies. Legal operator details are on its Terms and Privacy pages.
 
-Every price, free-trial length and refund term links to the platform's own official page and carries a check date. Figures we could not confirm are shown as "see official pricing" rather than estimated. Prices are US list prices unless stated. Our data tables are free to reuse with a link (CC BY 4.0). We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link.
+Figures that are not clearly published on official pages are labelled as such. We do not invent fees or passing scores. We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link.
 
-## Recent fact updates (checked against official sources)
-- October 19, 2026: Coursera completed its combination with Udemy on May 11, 2026; Udemy is a wholly owned Coursera subsidiary, but the platforms, accounts and subscriptions still run separately. See https://coursegauge.com/compare/coursera-vs-udemy.html
-- October 19, 2026: Coursera replaced free course auditing with a free preview of the first module of most courses in August 2025; edX still offers a free audit track. See https://coursegauge.com/compare/best-free-online-course-platforms.html
-- October 19, 2026: MasterClass sells MasterClass Certificates separately from its membership: 15 to 20-hour courses with a capstone project, from $299 per course or a Certificates Annual Pass. See https://coursegauge.com/reviews/masterclass.html
-- November 21, 2026: The Great Courses Plus US plan we could read is $4.99 a month for two months, then $15.99, with no refund for early cancellation. See https://coursegauge.com/reviews/great-courses-plus.html
-- November 21, 2026: DataCamp's pricing page showed Premium at $11 a month billed annually. Domestika Plus showed $246.75 for the first year and $329 on renewal. See https://coursegauge.com/reviews/datacamp.html and https://coursegauge.com/compare/skillshare-vs-domestika.html
-- November 21, 2026: edX's promo page no longer shows FALL2026. It shows CYBERMONTH2026, 15% off select certificates, until November 26, 2026. See https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html
+## Certification lookups
+- [All certification lookups](https://coursegauge.com/certifications/): Lookup pages for CompTIA, PMP, AWS, CPA Exam, Cambridge CELTA and more: cost, format, passing score, prerequisites and renewal, cited to official bodies.
+- [AWS Cloud Practitioner cost, format, renewal](https://coursegauge.com/certifications/aws-cloud-practitioner/): AWS Certified Cloud Practitioner exam cost, duration, question format and recertification options from AWS Certification pages.
+- [AWS Solutions Architect Associate cost & format](https://coursegauge.com/certifications/aws-solutions-architect-associate/): AWS Solutions Architect – Associate exam cost, duration, question format, recommended experience and renewal options from AWS.
+- [Cambridge CELTA hours, audience, and focus](https://coursegauge.com/certifications/cambridge-celta/): Cambridge CELTA teaching qualification from Cambridge English: study hours, who it is for, and course focus. TEFL is not one certifying body.
+- [CompTIA A+ exam cost, format, and passing score](https://coursegauge.com/certifications/comptia-a-plus/): CompTIA A+ Core 1 and Core 2 exam details from CompTIA: cost, format, passing scores, recommended experience and renewal notes, with official sources.
+- [CompTIA Security+ cost, format, and score](https://coursegauge.com/certifications/comptia-security-plus/): CompTIA Security+ exam details from CompTIA: format, passing score, recommended experience and version notes for SY0-701 and SY0-801.
+- [CPA exam sections, timing, and cost rules](https://coursegauge.com/certifications/cpa-exam/): Uniform CPA Examination sections, four-hour timing, and cost rules from NASBA's CPA Exam FAQ. Licensure and fees vary by jurisdiction.
+- [PMP exam format, prerequisites, and renewal](https://coursegauge.com/certifications/pmp/): PMP exam length, question count, education and experience paths, and PDU renewal rules from PMI's Project Management Professional pages, with official sources.
 
-## Tools and data
-- [Online Course Price and Free-Trial Tracker 2026](https://coursegauge.com/pricing-tracker/): Current prices, free trials, refund policies and certificates for 20 online course platforms, each with an official source and check date. CSV: https://coursegauge.com/pricing-tracker/coursegauge-pricing-tracker.csv
+## Tools
+- [Which Certification Should You Look Up? Quiz](https://coursegauge.com/quiz/): Five quick questions to match you with CourseGauge certification lookup pages for CompTIA, AWS, PMP, CPA Exam and Cambridge CELTA.
+- [Online Course Price and Free-Trial Tracker 2026](https://coursegauge.com/pricing-tracker/): Archived US list prices, free trials, refund policies and certificates for 20 online course platforms, each with an official source and check date. Legacy course-platform archive CSV: https://coursegauge.com/pricing-tracker/coursegauge-pricing-tracker.csv
 - [Monthly vs Annual Course Subscription Calculator](https://coursegauge.com/subscription-calculator/): When does an annual course plan pay off? Break-even months (4 to 9) for Coursera Plus, Codecademy, DataCamp, Brilliant and more, with a free calculator. Key finding: annual billing pays off after 4 to 9 months of use (median 8) across 11 plans. CSV: https://coursegauge.com/subscription-calculator/coursegauge-annual-vs-monthly.csv
-- [Which Online Course Platform Fits You? Quiz](https://coursegauge.com/quiz/): Five quick questions to match you with the online course platform that suits your goal, budget, format and need for a certificate.
-
-## Comparisons and best-of guides
-- [All comparisons](https://coursegauge.com/compare/): Side-by-side comparisons of online course platforms: Coursera vs Udemy, MasterClass vs Skillshare, best free and certificate platforms and more.
-- [MasterClass vs Coursera vs Skillshare vs Udemy](https://coursegauge.com/compare/masterclass-vs-coursera-vs-skillshare-vs-udemy.html): Side-by-side comparison of MasterClass, Coursera, Skillshare and Udemy pricing, trials, refunds and certificates.
-- [MasterClass vs Skillshare](https://coursegauge.com/compare/masterclass-vs-skillshare.html): MasterClass vs Skillshare compared: price, billing, trials and who each suits.
-- [Coursera vs Udemy](https://coursegauge.com/compare/coursera-vs-udemy.html): Coursera vs Udemy compared: certificates, subscription vs one-off course pricing, free trials, refunds and which to choose.
-- [Coursera vs edX](https://coursegauge.com/compare/coursera-vs-edx.html): Coursera vs edX compared for university courses and certificates: free audit options, Coursera Plus pricing, trials and refunds.
-- [Codecademy vs DataCamp](https://coursegauge.com/compare/codecademy-vs-datacamp.html): Codecademy vs DataCamp: free tiers, Plus, Pro and Premium prices, trials, student plans, certificates and refunds, plus which suits coding vs data careers.
-- [Babbel vs Duolingo](https://coursegauge.com/compare/babbel-vs-duolingo.html): Babbel vs Duolingo: what Duolingo gives you free, Babbel's subscription and lifetime prices, grammar vs habit-building, refunds, certificates and which to pick.
-- [Pluralsight vs LinkedIn Learning](https://coursegauge.com/compare/pluralsight-vs-linkedin-learning.html): Pluralsight vs LinkedIn Learning: who each suits, whether you can buy LinkedIn Learning alone, plan prices, free trials, refunds and certificates, with sources.
-- [Udacity vs Coursera](https://coursegauge.com/compare/udacity-vs-coursera.html): Coursera is far cheaper and offers university certificates; Udacity is a pricier, project-intensive sprint.
-- [FutureLearn vs Coursera](https://coursegauge.com/compare/futurelearn-vs-coursera.html): FutureLearn vs Coursera: catalog size, free options, Unlimited vs Coursera Plus prices, certificate rules, renewals and refunds, checked on official pages.
-- [Skillshare vs Domestika](https://coursegauge.com/compare/skillshare-vs-domestika.html): Skillshare is $167.88 a year. Domestika Plus is $246.75 the first year, then $329, and redeemed courses stay.
-- [Best Free Online Course Platforms](https://coursegauge.com/compare/best-free-online-course-platforms.html): Khan Academy is fully free; Alison and edX let you study free and pay only for certificates. What is free on Coursera and Duolingo, from official pages.
-- [Best Online Course Platforms for Certificates](https://coursegauge.com/compare/best-online-course-platforms-for-certificates.html): Coursera is our top pick for recognised certificates at a reasonable subscription price.
-- [Best Language Learning Apps](https://coursegauge.com/compare/best-language-learning-apps.html): Duolingo, Babbel and Rosetta Stone compared: what is free, subscription and lifetime prices, trials, certificates and which app suits each kind of learner.
-- [Best Platforms to Learn Coding and Tech Skills](https://coursegauge.com/compare/best-platforms-to-learn-coding-and-tech.html): Codecademy, DataCamp, Pluralsight, Udacity and Udemy compared for learning to code and tech skills: free tiers, trials, prices, certificates and refunds.
-- [Best MasterClass Alternatives](https://coursegauge.com/compare/masterclass-alternatives.html): Skillshare and Domestika for hands-on creative learning; The Great Courses Plus for long lectures; Coursera if you want certificates.
-- [Khan Academy vs Coursera](https://coursegauge.com/compare/khan-academy-vs-coursera.html): Khan Academy is free nonprofit learning without career certificates; Coursera sells university and industry certificates with Plus and paid programs.
-- [Brilliant vs Codecademy](https://coursegauge.com/compare/brilliant-vs-codecademy.html): Brilliant focuses on interactive math, science and CS puzzles; Codecademy focuses on writing code in the browser with free and paid coding plans.
-- [LinkedIn Learning vs Coursera](https://coursegauge.com/compare/linkedin-learning-vs-coursera.html): LinkedIn Learning vs Coursera compared: Premium bundling, Coursera Plus pricing, certificates, free trials and who each platform suits.
-- [Skillshare vs Udemy](https://coursegauge.com/compare/skillshare-vs-udemy.html): Skillshare vs Udemy: subscription creative classes versus pay-per-course marketplace pricing, trials, refunds and certificates.
-
-## Platform reviews
-- [All reviews](https://coursegauge.com/reviews/): Independent reviews of 20 online course platforms, from MasterClass and Coursera to Duolingo, with prices, trials, refunds and sources.
-- [MasterClass Review 2026](https://coursegauge.com/reviews/masterclass.html): MasterClass review 2026: celebrity-led lessons, annual billing only. Pricing, free trial, refunds and who it suits, with official sources.
-- [Coursera Review 2026](https://coursegauge.com/reviews/coursera.html): Coursera review 2026: university and industry certificates. Pricing, free trial, refunds and who it suits, with official sources.
-- [Skillshare Review 2026](https://coursegauge.com/reviews/skillshare.html): Skillshare review 2026: project-based creative classes. Pricing, free trial, refunds and who it suits, with official sources.
-- [Udemy Review 2026](https://coursegauge.com/reviews/udemy.html): Udemy review 2026: buy one course or subscribe. Pricing, free trial, refunds and who it suits, with official sources.
-- [LinkedIn Learning Review 2026](https://coursegauge.com/reviews/linkedin-learning.html): LinkedIn Learning review 2026: business skills bundled with Premium. Pricing, free trial, refunds and who it suits, with official sources.
-- [edX Review 2026](https://coursegauge.com/reviews/edx.html): edX review 2026: university courses with a free audit track. Pricing, free trial, refunds and who it suits, with official sources.
-- [Codecademy Review 2026](https://coursegauge.com/reviews/codecademy.html): Codecademy review 2026: Plus $14.99 a month, Pro $19.99. Pricing, free trial, refunds and who it suits, with official sources.
-- [DataCamp Review 2026](https://coursegauge.com/reviews/datacamp.html): DataCamp review 2026: Premium special is $11 a month. Pricing, free trial, refunds and who it suits, with official sources.
-- [Brilliant Review 2026](https://coursegauge.com/reviews/brilliant.html): Brilliant review 2026: 2 free lessons a day, then Premium. Pricing, free trial, refunds and who it suits, with official sources.
-- [Domestika Review 2026](https://coursegauge.com/reviews/domestika.html): Domestika review 2026: Plus is $246.75 the first year. Pricing, free trial, refunds and who it suits, with official sources.
-- [Pluralsight Review 2026](https://coursegauge.com/reviews/pluralsight.html): Pluralsight review 2026: tech skills with labs and skill assessments. Pricing, free trial, refunds and who it suits, with official sources.
-- [Udacity Review 2026](https://coursegauge.com/reviews/udacity.html): Udacity review 2026: $249 a month on the support FAQ. Pricing, free trial, refunds and who it suits, with official sources.
-- [FutureLearn Review 2026](https://coursegauge.com/reviews/futurelearn.html): FutureLearn review 2026: Unlimited is $349.99 a year. Pricing, free trial, refunds and who it suits, with official sources.
-- [Khan Academy Review 2026](https://coursegauge.com/reviews/khan-academy.html): Khan Academy review 2026: free library, no ads. Pricing, free trial, refunds and who it suits, with official sources.
-- [The Great Courses Plus Review 2026](https://coursegauge.com/reviews/great-courses-plus.html): The Great Courses Plus review 2026: $4.99 for 2 months, then $15.99. Pricing, free trial, refunds and who it suits, with official sources.
-- [Babbel Review 2026](https://coursegauge.com/reviews/babbel.html): Babbel review 2026: 14 languages, 12-month plan $107.40. Pricing, free trial, refunds and who it suits, with official sources.
-- [Duolingo Review 2026](https://coursegauge.com/reviews/duolingo.html): Duolingo review 2026: free lessons; the Super price is in the Shop. Pricing, free trial, refunds and who it suits, with official sources.
-- [Alison Review 2026](https://coursegauge.com/reviews/alison.html): Alison review 2026: free to finish, pay only for the certificate. Pricing, free trial, refunds and who it suits, with official sources.
-- [Teachable Review 2026](https://coursegauge.com/reviews/teachable.html): Teachable review 2026: creator school platform, not a curated catalog. Pricing, free trial, refunds and who it suits, with official sources.
-- [Rosetta Stone Review 2026](https://coursegauge.com/reviews/rosetta-stone.html): Rosetta Stone review 2026: 25 languages, $159 a year. Pricing, free trial, refunds and who it suits, with official sources.
 
 ## News
-- [News index](https://coursegauge.com/news/): Short, sourced news on online course platforms: launches, price changes and what they mean for learners.
+- [News index](https://coursegauge.com/news/): Short, sourced news kept at this URL; CourseGauge's main product is now the professional certification lookup.
 - [edX's certificate code is now CYBERMONTH2026](https://coursegauge.com/news/edx-fall-2026-discount-verified-certificates.html): On 21 Nov 2026 edX's promo page showed CYBERMONTH2026 for 15% off select certificates until Nov 26. FALL2026 was gone. (published October 25, 2026)
 - [Alison adds free in-browser Python coding labs](https://coursegauge.com/news/alison-free-interactive-python-coding-labs.html): Alison launched Interactive Coding Labs on Oct 15, 2026: free Python courses where you write and run code in your browser. What's included and how it compares. (published October 16, 2026)
 
 ## About and policies
-- [About CourseGauge and our method](https://coursegauge.com/about.html): About CourseGauge: how we research course platforms, cite official sources and date-check every price.
+- [About CourseGauge and our method](https://coursegauge.com/about.html): About CourseGauge: how we research professional certifications, cite official bodies and date-check every figure.
 - [Image policy](https://coursegauge.com/image-policy/): Image policy for CourseGauge: how we use AI-generated photographs, what captions mean, and how to ask about an image.
-- [Contact](https://coursegauge.com/contact.html): Contact CourseGauge with questions, corrections or outdated prices on our online course reviews.
+- [Contact](https://coursegauge.com/contact.html): Contact CourseGauge with questions, corrections or outdated certification facts.
 - [Affiliate Disclosure](https://coursegauge.com/disclosure.html): Disclosure for CourseGauge: no current affiliate deals, how links will be labelled, editorial standards, and AI-generated image credit.
 - [Privacy Policy](https://coursegauge.com/privacy.html): Privacy policy for CourseGauge: data we collect, analytics cookies, Google AdSense, third-party ad vendors, and how to opt out.
-- [Terms of Use](https://coursegauge.com/terms.html): Terms of use for CourseGauge, the independent online course review site, covering content, links, liability and governing law.
-- [Disclaimer](https://coursegauge.com/disclaimer.html): Disclaimer for CourseGauge: our online course reviews are general information; prices and terms change, so confirm with each provider.
+- [Terms of Use](https://coursegauge.com/terms.html): Terms of use for CourseGauge, the independent professional certification lookup site, covering content, links, liability and governing law.
+- [Disclaimer](https://coursegauge.com/disclaimer.html): Disclaimer for CourseGauge: our certification lookup pages are general information; fees and rules change, so confirm with each certifying body.
 
 ## Optional
 - [Sitemap](https://coursegauge.com/sitemap.xml): every indexable URL with its last substantive change date
-- [Home](https://coursegauge.com/): overview, latest news and links to every review and comparison
-- [Thinkific Review 2026](https://coursegauge.com/reviews/thinkific.html): Thinkific review 2026: Start is $109 a month, no free plan. Pricing, trial and who it suits, with official sources.
-- [Teachable vs Thinkific](https://coursegauge.com/compare/teachable-vs-thinkific.html): Teachable vs Thinkific: the $1,000 fee test, from each company's pricing pages on 20 Nov 2026.
-- [Kajabi Review 2026](https://coursegauge.com/reviews/kajabi.html): Kajabi review: plans, fees, and who it suits, with official sources.
+- [Home](https://coursegauge.com/): certification lookup overview

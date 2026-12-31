@@ -20,7 +20,7 @@ def be(m,a): return math.ceil(a/m-1e-9)
 rows=[];bes=[];data=[]
 for k,name,m,a,ren,shown,note in PLANS:
     b=be(m,a); bes.append(b); save=12*m-a; pct=round(100*save/(12*m))
-    rows.append(f'<tr><th scope="row"><a href="../reviews/{k}.html">{name}</a></th><td>${m:,.2f}</td><td>${a:,.2f}<br><small>{H.escape(shown)}</small></td><td>${a/12:,.2f}</td><td><strong>{b} months</strong></td><td>${save:,.2f} ({pct}%)</td><td><a href="{SRC[k]}" rel="nofollow noopener">Official page</a>{"<br><small>"+H.escape(note)+"</small>" if note else ""}</td></tr>')
+    rows.append(f'<tr><th scope="row">{name}</th><td>${m:,.2f}</td><td>${a:,.2f}<br><small>{H.escape(shown)}</small></td><td>${a/12:,.2f}</td><td><strong>{b} months</strong></td><td>${save:,.2f} ({pct}%)</td><td><a href="{SRC[k]}" rel="nofollow noopener">Official page</a>{"<br><small>"+H.escape(note)+"</small>" if note else ""}</td></tr>')
     data.append({"k":k,"n":name,"m":m,"a":a,"r":ren})
 lo,hi,med=min(bes),max(bes),statistics.median(bes)
 os.makedirs("subscription-calculator",exist_ok=True)
@@ -45,6 +45,7 @@ o.innerHTML=`<p><strong>${v}</strong></p><p>Monthly billing for ${n} month${n>1?
 f.addEventListener('input',upd);f.addEventListener('submit',e=>{e.preventDefault();upd()});upd();
 </script>"""%json.dumps(data)
 body=f"""<h1>Monthly or annual? Online course subscription break-even calculator</h1>
+<p><strong>Note:</strong> {BRAND}'s main product is now the <a href="../certifications/">professional certification lookup</a>. This calculator stays at its URL as a sourced archive.</p>
 <p><strong>Short answer:</strong> on the {len(PLANS)} popular plans below, an annual subscription costs the same or less than paying monthly once you would use it for {lo} to {hi} months in a year (median {med:g} months). If you expect to study for less than about {lo} months, pay monthly and cancel; if you will learn most of the year, annual billing saves about {min(pcts)}% to {max(pcts)}% over a full year.</p>
 <form id="calc"><fieldset><legend>Your plan</legend>
 <label for="plan">Plan</label><br><select id="plan" name="plan">{opts}</select><br>
@@ -62,11 +63,11 @@ body=f"""<h1>Monthly or annual? Online course subscription break-even calculator
 <li>Brilliant, Rosetta Stone and Pluralsight discount annual plans less (about 29% to 34% over a year), so you need 8 or 9 months of use before annual is the better deal.</li></ul>
 <h2>Before you pay for a year up front</h2>
 <ul><li><strong>Check the refund terms.</strong> Some annual plans are non-refundable once the trial ends (for example Pluralsight individual plans), while Coursera Plus annual has a 14-day money-back guarantee. See every policy in the <a href="../pricing-tracker/index.html">price and free-trial tracker</a>.</li>
-<li><strong>Use the free trial to test your habit.</strong> If you are not using a trial most days, the monthly plan, or a free option, is probably the safer bet. Our <a href="../compare/best-free-online-course-platforms.html">guide to free course platforms</a> covers the no-cost alternatives.</li>
+<li><strong>Use the free trial to test your habit.</strong> If you are not using a trial most days, the monthly plan, or a free option, is probably the safer bet.</li>
 <li><strong>Watch renewal prices.</strong> Introductory annual prices can jump at renewal. Set a reminder a week before the renewal date.</li>
 <li><strong>Prices vary.</strong> These are US list prices. Taxes, app-store billing and regional pricing change the totals, so confirm on the official page before buying.</li></ul>
 <h2>Method</h2><p>Monthly price and annual total come from each platform's official pricing page. The standing figures were read on October 15, 2026. Notes on Babbel, Brilliant and Rosetta Stone say what a 20 November 2026 re-check confirmed or could not confirm. On 21 November 2026 we re-read DataCamp and Domestika and replaced their annual totals. DataCamp's page did not show a monthly dollar amount that day, so its $35 monthly cell is still the October figure. Where a platform shows annual billing as a per-month figure, we multiplied it by 12. "Annual pays off from" is the smallest whole number of months for which paying monthly costs at least as much as one year of annual billing. Platforms that only sell annual memberships (such as MasterClass) or whose US prices we could not confirm are left out rather than estimated. The calculator runs entirely in your browser and stores nothing.</p>
-<p>Related: <a href="../compare/codecademy-vs-datacamp.html">Codecademy vs DataCamp</a> · <a href="../compare/coursera-vs-udemy.html">Coursera vs Udemy</a> · <a href="../compare/best-language-learning-apps.html">Best language learning apps</a> · <a href="../quiz/index.html">Platform quiz</a></p>
+<p>Related: <a href="../certifications/">Certification lookups</a> · <a href="../pricing-tracker/">Price tracker</a> · <a href="../quiz/">Which certification quiz</a></p>
 {js}"""
 app={"@context":"https://schema.org","@type":"WebApplication","name":"CourseGauge monthly vs annual course subscription calculator","url":f"{BASE}/subscription-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":True,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"CourseGauge"},"dateModified":"2026-11-21"}
 CALC_FAQ=[

@@ -39,7 +39,7 @@ ORG_ID=f"{BASE}/#org"; SITE_ID=f"{BASE}/#website"; OG_IMG=f"{BASE}/og-image.png"
 ORG={"@type":"Organization","@id":ORG_ID,"name":BRAND,"url":f"{BASE}/","logo":{"@type":"ImageObject","url":f"{BASE}/logo.svg"},
      "brand":{"@type":"Brand","name":BRAND},"address":{"@type":"PostalAddress","streetAddress":"5640 W Maple Rd, Ste 101","addressLocality":"West Bloomfield","addressRegion":"MI","postalCode":"48322","addressCountry":"US"}}
 # No on-site search exists, so WebSite carries no SearchAction (it would be false markup).
-SITE={"@type":"WebSite","@id":SITE_ID,"name":BRAND,"url":f"{BASE}/","inLanguage":"en","publisher":{"@id":ORG_ID},"description":"Independent, sourced reviews, comparisons and price tools for online course platforms."}
+SITE={"@type":"WebSite","@id":SITE_ID,"name":BRAND,"url":f"{BASE}/","inLanguage":"en","publisher":{"@id":ORG_ID},"description":"Professional certification lookup: cost, exam format, passing score, prerequisites and renewal, cited to official certifying bodies."}
 
 IMGS={ # name -> (alt text describing the photo)
  "hero-home":"Laptop, notebook, coffee mug, headphones and a plant on a sunlit wooden desk, a home study setup for online courses",
@@ -60,11 +60,12 @@ CAT={"creative":["masterclass","skillshare","domestika"],"tech":["codecademy","d
 def catof(keys):
     c=[next((g for g,l in CAT.items() if k in l),"general") for k in keys]
     return "cat-"+max(sorted(set(c)),key=lambda g:(c.count(g),-c.index(g)))
-HUBIMG={"reviews/index.html":"hub-reviews","compare/index.html":"hub-compare","pricing-tracker/index.html":"hub-tracker","quiz/index.html":"hub-quiz","subscription-calculator/index.html":"hub-calc","news/index.html":"hub-news","index.html":"hero-home"}
+HUBIMG={"reviews/index.html":"hub-reviews","compare/index.html":"hub-compare","pricing-tracker/index.html":"hub-tracker","quiz/index.html":"hub-quiz","subscription-calculator/index.html":"hub-calc","news/index.html":"hub-news","certifications/index.html":"hub-reviews","index.html":"hero-home"}
 def imgfor(path):
     if path in HUBIMG: return HUBIMG[path]
     d,_,f=path.partition("/")
-    if d=="reviews" and f: return catof([f[:-5]])
+    if d=="certifications" and f and f!="index.html": return "cat-tech"
+    if d=="reviews" and f: return catof([f[:-5]]) if f.endswith(".html") else None
     if d=="compare" and f:
         special={"khan-academy-vs-coursera.html":"cmp-khan-coursera","brilliant-vs-codecademy.html":"cmp-brilliant-codecademy"}
         if f in special: return special[f]
@@ -102,7 +103,7 @@ def page(path,title,desc,body,schema=None,crumbs=None,ogtype="website",faq=None,
     r="../"*path.count("/")
     home=r or "./"
     _n=imgfor(path); OG_IMG=f"{BASE}/images/{_n}-og.jpg" if _n else globals()["OG_IMG"]
-    _oa=IMGS[_n] if _n else f"{BRAND}: sourced reviews and price tools for online course platforms"
+    _oa=IMGS[_n] if _n else f"{BRAND}: professional certification lookup cited to official bodies"
     body=inject_img(body,path,r)
     wp={"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"isPartOf":{"@id":SITE_ID},"publisher":{"@id":ORG_ID},"inLanguage":"en","primaryImageOfPage":{"@type":"ImageObject","url":OG_IMG}}
     if modified: wp["dateModified"]=modified  # only passed for a real, dated content change
@@ -131,9 +132,9 @@ def page(path,title,desc,body,schema=None,crumbs=None,ogtype="website",faq=None,
 <title>{et}</title><meta name="description" content="{ed}"><meta name="robots" content="{rb}">
 <link rel="canonical" href="{url}"><link rel="icon" href="{r}logo.svg">{og}<style>{CSS}</style>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace("</","<\\/")}</script></head><body>
-<header><div class="wrap"><a class="brand" href="{home}">{LOGO}{BRAND}</a><nav aria-label="Main"><a href="{r}reviews/">Reviews</a><a href="{r}compare/">Comparisons</a><a href="{r}pricing-tracker/">Price tracker</a><a href="{r}subscription-calculator/">Calculator</a><a href="{r}quiz/">Quiz</a><a href="{r}news/">News</a><a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="{home}">{LOGO}{BRAND}</a><nav aria-label="Main"><a href="{r}certifications/">Certifications</a><a href="{r}quiz/">Quiz</a><a href="{r}pricing-tracker/">Price tracker</a><a href="{r}subscription-calculator/">Calculator</a><a href="{r}news/">News</a><a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a></nav></div></header>
 <main class="wrap">{crumb_html}
-<p class="disc"><strong>Disclosure:</strong> {BRAND} currently has no affiliate relationships with the platforms we review and earns no commission from links on this page. If that changes, affiliate links will be labelled next to the link and on our disclosure page. <a href="{r}disclosure.html">Full disclosure</a>.</p>
+<p class="disc"><strong>Disclosure:</strong> {BRAND} currently has no affiliate relationships with the certifications, exam vendors or platforms we cover and earns no commission from links on this page. If that changes, affiliate links will be labelled next to the link and on our disclosure page. <a href="{r}disclosure.html">Full disclosure</a>.</p>
 {body}</main>
 <footer><div class="wrap">{_legal_foot(path)}
 <p><a href="{r}about.html">About</a> · <a href="{r}contact.html">Contact</a> · <a href="{r}privacy.html">Privacy</a> · <a href="{r}terms.html">Terms</a> · <a href="{r}disclosure.html#editorial">Editorial &amp; sourcing policy</a> · <a href="{r}image-policy/">Image policy</a> · <a href="{r}disclaimer.html">Disclaimer</a> · <a href="{r}disclosure.html">Affiliate Disclosure</a> · <a href="#" id="cc-open">Cookie settings</a></p>
@@ -195,54 +196,23 @@ def check_another_compare(k,c):
 def news_block(k):
     n=R[k].get("news")
     return ('<h2>Latest news</h2><ul>'+''.join(f'<li><a href="../{u}">{t}</a></li>' for t,u in n)+'</ul>') if n else ''
-for k,v in R.items():
-    nr=rel_items(k)
-    mid=next_reads(nr[:4],heading="Related reading")
-    end=next_reads(nr,heading="Keep reading")
-    extra=v.get("extra") or ""
-    body=f"""<h1>{v['name']} review ({Y}): {v['tagline']}</h1>{byline()}{topupd(v.get('updated'))}
-<p><strong>Short answer:</strong> {v['verdict']}</p>
-<h2>Key facts</h2><div class="tw"><table>{''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a,b in v['facts'])}</table></div>
-<h2>Who it suits</h2><p>{v['good']}</p><h2>Who should look elsewhere</h2><p>{v['bad']}</p>
-{mid}{extra}
-<p>Compare current prices for all platforms in our <a href="../pricing-tracker/index.html">price and free-trial tracker</a>, check whether an annual plan pays off with the <a href="../subscription-calculator/index.html">monthly vs annual calculator</a>, or take the <a href="../quiz/index.html">platform quiz</a>.</p>{news_block(k)}<h2>Our take</h2><p>{v['take']}</p><p><a href="{v['url']}" rel="nofollow noopener">Visit {v['name']}</a></p>
-{check_another_review(k)}{end}{srcs(v['sources'],v.get('updated'))}"""
-    if v.get('updated'): LASTMOD[f"{BASE}/reviews/{k}.html"]=v['updated']['date']
-    page(f"reviews/{k}.html",f"{v['name']} Review {Y}",f"{v['name']} review {Y}: {v['tagline']}. Pricing, free trial, refunds and who it suits, with official sources.",body,
-      {"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Organization","name":v['name'],"url":v['url']},"author":{"@type":"Organization","name":BRAND,"url":f"{BASE}/"},"publisher":{"@id":ORG_ID},"reviewBody":v['verdict']},
-      crumbs=[("Reviews","reviews/"),(f"{v['name']} review",None)],ogtype="article",modified=(v.get('updated') or {}).get('date'))
-cards=''.join(f'<div class="card t">{thumb(catof([k]))}<div class="cb"><h3><a href="{k}.html">{v["name"]}</a></h3><p>{v["tagline"]}</p></div></div>' for k,v in R.items())
-page("reviews/index.html","Online Course Platform Reviews","Independent reviews of 20 online course platforms, from MasterClass and Coursera to Duolingo, with prices, trials, refunds and sources.",f"<h1>Online course platform reviews</h1><p>Each review covers pricing, free trials, refund terms, certificates and who the platform suits, with every fact linked to the platform's own pages. Not sure where to start? Take the <a href='../quiz/'>platform quiz</a>, see <a href='../compare/'>side-by-side comparisons</a> or check today's figures in the <a href='../pricing-tracker/'>price tracker</a>.</p><div class='cards'>{cards.replace('@@/','../')}</div>",crumbs=[("Reviews",None)])
 C=json.load(open("data/compare.json"))
-for k,c in C.items():
-    rows=''.join("<tr><th scope='row'>"+f+"</th>"+''.join(f"<td>{dict(R[p]['facts']).get(f,'—')}</td>" for p in c['p'])+"</tr>" for f in c['fields'])
-    hdr=''.join(f'<th scope="col"><a href="../reviews/{p}.html">{R[p]["name"]}</a></th>' for p in c['p'])
-    nr=[(f"../reviews/{p}.html",f"{R[p]['name']} review",catof([p])) for p in c['p'][:2]]
-    for ck,cc in C.items():
-        if ck==k: continue
-        nr.append((f"{ck}.html",cc['title'],catof(cc['p'])))
-        if len(nr)>=4: break
-    for href,title,img in (("../pricing-tracker/","Price and free-trial tracker","cat-general"),("../quiz/","Platform quiz","cat-general")):
-        if len(nr)>=4: break
-        if all(href!=i[0] for i in nr): nr.append((href,title,img))
-    mid=next_reads(nr[:4],heading="Related reading")
-    end=next_reads(nr[:4],heading="Keep reading")
-    body=f"<h1>{c['title']}</h1>{byline()}{topupd(c.get('updated'))}<p><strong>Short answer:</strong> {c['answer']}</p><p>See every plan side by side in the <a href='../pricing-tracker/index.html'>price tracker</a> or try the <a href='../quiz/index.html'>platform quiz</a>.</p><div class='tw'><table><tr><th></th>{hdr}</tr>{rows}</table></div>{mid}"+''.join(f"<h2>{h}</h2><p>{t}</p>" for h,t in c['sections'])+("<!--FAQ-->" if c.get('faq') else "")+check_another_compare(k,c)+end+srcs(c.get('sources',[])+[s for p in c['p'] for s in R[p]['sources']],c.get('updated'))
-    if c.get('updated'): LASTMOD[f"{BASE}/compare/{k}.html"]=c['updated']['date']
-    page(f"compare/{k}.html",c['title'],c['desc'],body,crumbs=[("Comparisons","compare/"),(c['title'],None)],ogtype="article",faq=[tuple(x) for x in c.get('faq',[])] or None,modified=(c.get('updated') or {}).get('date'))
-cc=''.join(f'<div class="card t">{thumb(catof(c["p"]))}<div class="cb"><h3><a href="{k}.html">{c["title"]}</a></h3></div></div>' for k,c in C.items())
-page("compare/index.html","Course Platform Comparisons","Side-by-side comparisons of online course platforms: Coursera vs Udemy, MasterClass vs Skillshare, best free and certificate platforms and more.",f"<h1>Comparisons</h1><p>Head-to-head tables and best-of guides built from the same sourced facts as our <a href='../reviews/'>platform reviews</a>. For the raw numbers, use the <a href='../pricing-tracker/'>price and free-trial tracker</a> or the <a href='../subscription-calculator/'>monthly vs annual calculator</a>.</p><div class='cards'>{cc.replace('@@/','../')}</div>",crumbs=[("Comparisons",None)])
+exec(open("certs.py").read())
+build_certifications()
+fold_thin_pages()
+cards=''.join(f'<div class="card"><h3><a href="certifications/{slug}/">{v["name"]}</a></h3><p>{v["question_title"]}</p></div>' for slug,v in CERTS.items())
+cc=cards
 for f in sorted(os.listdir("data/legal")):
     t,body=open("data/legal/"+f).read().split("\n",1)
-    LD={"about":f"About {BRAND}: how we research course platforms, cite official sources and date-check every price.",
-        "contact":f"Contact {BRAND} with questions, corrections or outdated prices on our online course reviews.",
-        "disclaimer":f"Disclaimer for {BRAND}: our online course reviews are general information; prices and terms change, so confirm with each provider.",
+    LD={"about":f"About {BRAND}: how we research professional certifications, cite official bodies and date-check every figure.",
+        "contact":f"Contact {BRAND} with questions, corrections or outdated certification facts.",
+        "disclaimer":f"Disclaimer for {BRAND}: our certification lookup pages are general information; fees and rules change, so confirm with each certifying body.",
         "disclosure":f"Disclosure for {BRAND}: no current affiliate deals, how links will be labelled, editorial standards, and AI-generated image credit.",
         "privacy":f"Privacy policy for {BRAND}: data we collect, analytics cookies, Google AdSense, third-party ad vendors, and how to opt out.",
-        "terms":f"Terms of use for {BRAND}, the independent online course review site, covering content, links, liability and governing law.",
-        "thanks":f"Thanks for contacting {BRAND}. Your message reached our team; meanwhile, try our price tracker or platform quiz.",
+        "terms":f"Terms of use for {BRAND}, the independent professional certification lookup site, covering content, links, liability and governing law.",
+        "thanks":f"Thanks for contacting {BRAND}. Your message reached our team; meanwhile, try our certification lookups or quiz.",
         "image-policy":f"Image policy for {BRAND}: how we use AI-generated photographs, what captions mean, and how to ask about an image."}
-    START='<p><strong>Start here:</strong> <a href="reviews/">platform reviews</a> · <a href="compare/">comparisons</a> · <a href="pricing-tracker/">price and free-trial tracker</a> · <a href="subscription-calculator/">monthly vs annual calculator</a> · <a href="quiz/">platform quiz</a> · <a href="news/">news</a></p>'
+    START='<p><strong>Start here:</strong> <a href="certifications/">certification lookups</a> · <a href="quiz/">quiz</a> · <a href="pricing-tracker/">price tracker</a> · <a href="subscription-calculator/">calculator</a> · <a href="news/">news</a></p>'
     slug=f.replace(".html.txt","")
     filled=(body+START).replace("{ANALYTICS}",(("We use Cloudflare Web Analytics, a cookie-free, privacy-first service that counts page views without tracking individuals. " if CF_BEACON_TOKEN else "")+GA_TEXT)).replace("{BRAND}",BRAND).replace("{ADDR}",ADDR)
     if slug=="image-policy":
@@ -264,14 +234,17 @@ def _home_cards(html, prefix):
             return m.group(0)
         return f'href="{prefix}{u}"'
     return _re.sub(r'href="([^"]*)"', repl, html)
-home=f"""<div class="hero">{pic("hero-home","","",eager=True)}<div class="ht"><h1>Find the online course platform that fits how you learn</h1><p>Independent, sourced reviews, comparisons and price tools.</p></div></div><p class="src"><small>AI-generated image. <a href="image-policy/">Image policy</a></small></p><p>{BRAND} compares subscription and pay-per-course learning platforms on what actually matters: price, trial and refund terms, certificates and the kind of teaching you get. Every fact links to a public source.</p>
-<p><a href="pricing-tracker/index.html"><strong>Price and free-trial tracker</strong></a>: 20 platforms, every figure sourced. <a href="quiz/index.html"><strong>Which platform fits you?</strong></a> Take the 5-question quiz.</p>
-<p><a href="subscription-calculator/index.html"><strong>Monthly or annual?</strong></a> Our break-even calculator shows how many months of use make an annual plan cheaper on 12 popular plans.</p><h2>Latest news</h2><ul>{''.join(f'<li><a href="news/{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]})</small></li>' for n in NEWS[:3])}</ul><p><a href="news/">All online learning news</a> · <a href="about.html">How we research</a></p><h2>Popular comparisons</h2><div class="cards">{_home_cards(cc,"compare/")}</div><h2>Reviews</h2><div class="cards">{_home_cards(cards,"reviews/")}</div>"""
-page("index.html","Online Course Platform Reviews and Comparisons","Independent, sourced reviews of 20 online course platforms, with price and free-trial tracking, side-by-side comparisons and a quiz to find the right fit.",home,faq=[("How do I choose an online course platform?","Start with your goal: certificates for a career (Coursera, edX), practical skills from individual courses (Udemy), creative classes (Skillshare, MasterClass) or languages (Duolingo). Then compare price, free trial and refund terms. Our <a href='quiz/'>5-question quiz</a> narrows it down."),
-("Is a subscription or a one-off course purchase better value?","It depends on how much you will use it. Subscriptions suit regular learners, while buying single courses suits a specific skill. Our <a href='subscription-calculator/'>monthly vs annual calculator</a> shows how many months of use make an annual plan cheaper."),
-("Which platforms offer a free trial?","Trial terms vary by platform and change often. Our <a href='pricing-tracker/'>price and free-trial tracker</a> lists current trials and prices for 20 platforms, each linked to the platform's own pages."),
-("Do online course certificates count for anything?","Certificates of completion show you finished a course but are not accredited degrees. Some university-backed certificates on platforms such as Coursera and edX carry more weight with employers. Each <a href='reviews/'>review</a> notes what certificate a platform offers."),
-("How does CourseGauge research its reviews?","Every price, trial and refund fact is linked to the platform's own pages or a named source, and pages show when they were last checked. CourseGauge has no affiliate relationships and earns no commission. See <a href='about.html'>how we research</a>.")])
+home=f"""<div class="hero">{pic("hero-home","","",eager=True)}<div class="ht"><h1>CourseGauge</h1><p>Professional certification lookup: cost, format, passing score, prerequisites and renewal, cited to official bodies.</p></div></div><p class="src"><small>AI-generated image. <a href="image-policy/">Image policy</a></small></p>
+<p>{BRAND} answers narrow certification questions with one structured page per credential. Missing figures stay missing. We do not invent data.</p>
+<p><a href="certifications/"><strong>Browse certifications</strong></a> · <a href="quiz/"><strong>Which certification quiz</strong></a></p>
+<p>Legacy course-platform tools remain at the <a href="pricing-tracker/">price tracker</a> and <a href="subscription-calculator/">calculator</a>.</p>
+<h2>Certification lookups</h2><div class="cards">{cards}</div>
+<h2>Latest news</h2><ul>{''.join(f'<li><a href="news/{n["slug"]}.html">{n["title"]}</a> <small>({n["nice"]})</small></li>' for n in NEWS[:3])}</ul><p><a href="news/">All news</a> · <a href="about.html">How we research</a></p>"""
+page("index.html","CourseGauge certification lookup","CourseGauge looks up CompTIA, PMP, AWS, CPA Exam, Cambridge CELTA and more: cost, format, score, prerequisites and renewal, cited to official bodies.",home,faq=[("What does CourseGauge publish now?","One structured lookup page per professional certification, with a consistent table for cost, exam format, passing score, prerequisites and renewal, each cited to the official certifying body."),
+("Do you invent missing fees or scores?","No. If an official page does not clearly publish a figure, we say so. The certifying body's page controls."),
+("Where did the old course-platform reviews go?","Thin review and comparison URLs now redirect to the certification lookup. Pages that still get traffic, including the quiz and price tools, stay at their URLs."),
+("How should I pick a certification?","Start from the job or license you need, then open that credential's lookup for cost, format and renewal rules. The <a href='quiz/'>quiz</a> points to a short list of pages."),
+("How does CourseGauge research facts?","Every figure links to an official certifying-body page or the vendor store that body uses for vouchers. Pages show the check date. See <a href='about.html'>how we research</a>.")])
 LASTMOD[f"{BASE}/privacy.html"]="2026-11-05"
 LASTMOD[f"{BASE}/disclosure.html"]="2026-11-19"  # Nov 19: editorial label + image-policy link
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f"<url><loc>{u}</loc><lastmod>{LASTMOD.get(u,'2026-10-15')}</lastmod></url>\n" for u in PAGES if not u.endswith("/thanks.html"))+"</urlset>\n")
@@ -282,25 +255,18 @@ def _llms():
     I={u:(t,d) for u,t,d in PAGEINFO}
     def item(u,label=None,extra=""):
         t,d=I[u]; return f"- [{label or t}]({u}): {d}{extra}"
-    sec=lambda pre:[u for u,_,_ in PAGEINFO if u.startswith(f"{BASE}/{pre}") and not u.endswith("/")]
-    L=[f"# {BRAND}","",f"> {BRAND} publishes independent, sourced reviews, comparisons and free price tools for online course and learning platforms (Coursera, Udemy, MasterClass, Skillshare, edX, Codecademy, DataCamp, Duolingo and more). Legal operator details are on its Terms and Privacy pages.","",
-       "Every price, free-trial length and refund term links to the platform's own official page and carries a check date. Figures we could not confirm are shown as \"see official pricing\" rather than estimated. Prices are US list prices unless stated. Our data tables are free to reuse with a link (CC BY 4.0). We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link.","",
-       "## Recent fact updates (checked against official sources)",
-       f"- October 19, 2026: Coursera completed its combination with Udemy on May 11, 2026; Udemy is a wholly owned Coursera subsidiary, but the platforms, accounts and subscriptions still run separately. See {BASE}/compare/coursera-vs-udemy.html",
-       f"- October 19, 2026: Coursera replaced free course auditing with a free preview of the first module of most courses in August 2025; edX still offers a free audit track. See {BASE}/compare/best-free-online-course-platforms.html",
-       f"- October 19, 2026: MasterClass sells MasterClass Certificates separately from its membership: 15 to 20-hour courses with a capstone project, from $299 per course or a Certificates Annual Pass. See {BASE}/reviews/masterclass.html",
-       f"- November 21, 2026: The Great Courses Plus US plan we could read is $4.99 a month for two months, then $15.99, with no refund for early cancellation. See {BASE}/reviews/great-courses-plus.html",
-       f"- November 21, 2026: DataCamp's pricing page showed Premium at $11 a month billed annually. Domestika Plus showed $246.75 for the first year and $329 on renewal. See {BASE}/reviews/datacamp.html and {BASE}/compare/skillshare-vs-domestika.html",
-       f"- November 21, 2026: edX's promo page no longer shows FALL2026. It shows CYBERMONTH2026, 15% off select certificates, until November 26, 2026. See {BASE}/news/edx-fall-2026-discount-verified-certificates.html","",
-       "## Tools and data",
-       item(f"{BASE}/pricing-tracker/",extra=f" CSV: {BASE}/pricing-tracker/coursegauge-pricing-tracker.csv"),
-       item(f"{BASE}/subscription-calculator/",extra=f" Key finding: annual billing pays off after {lo} to {hi} months of use (median {med:g}) across {len(PLANS)} plans. CSV: {BASE}/subscription-calculator/coursegauge-annual-vs-monthly.csv"),
-       item(f"{BASE}/quiz/"),"",
-       "## Comparisons and best-of guides",item(f"{BASE}/compare/","All comparisons")]+[item(u) for u in sec("compare/")]+["",
-       "## Platform reviews",item(f"{BASE}/reviews/","All reviews")]+[item(u) for u in sec("reviews/")]+["",
+    cert_urls=sorted(u for u,_,_ in PAGEINFO if u.startswith(f"{BASE}/certifications/") and u!=f"{BASE}/certifications/")
+    L=[f"# {BRAND}","",f"> {BRAND} publishes professional certification lookup pages (CompTIA A+, Security+, PMP, AWS Cloud Practitioner, AWS Solutions Architect Associate, Uniform CPA Examination, Cambridge CELTA). Each page uses one table for cost, exam format, passing score, prerequisites and renewal, cited to official certifying bodies. Legal operator details are on its Terms and Privacy pages.","",
+       "Figures that are not clearly published on official pages are labelled as such. We do not invent fees or passing scores. We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link.","",
+       "## Certification lookups",
+       item(f"{BASE}/certifications/","All certification lookups")]+[item(u) for u in cert_urls]+["",
+       "## Tools",
+       item(f"{BASE}/quiz/"),
+       item(f"{BASE}/pricing-tracker/",extra=f" Legacy course-platform archive CSV: {BASE}/pricing-tracker/coursegauge-pricing-tracker.csv"),
+       item(f"{BASE}/subscription-calculator/",extra=f" Key finding: annual billing pays off after {lo} to {hi} months of use (median {med:g}) across {len(PLANS)} plans. CSV: {BASE}/subscription-calculator/coursegauge-annual-vs-monthly.csv"),"",
        "## News",item(f"{BASE}/news/","News index")]+[item(u,extra=f" (published {n['nice']})") for n in NEWS for u in [f"{BASE}/news/{n['slug']}.html"]]+["",
        "## About and policies",item(f"{BASE}/about.html","About CourseGauge and our method"),item(f"{BASE}/image-policy/","Image policy")]+[item(f"{BASE}/{p}.html") for p in ("contact","disclosure","privacy","terms","disclaimer")]+["",
-       "## Optional",f"- [Sitemap]({BASE}/sitemap.xml): every indexable URL with its last substantive change date",f"- [Home]({BASE}/): overview, latest news and links to every review and comparison",""]
+       "## Optional",f"- [Sitemap]({BASE}/sitemap.xml): every indexable URL with its last substantive change date",f"- [Home]({BASE}/): certification lookup overview",""]
     open("llms.txt","w").write("\n".join(L))
 _llms()
 open("logo.svg","w").write(LOGO.replace('aria-hidden="true"','xmlns="http://www.w3.org/2000/svg"'))
