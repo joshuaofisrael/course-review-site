@@ -10,61 +10,50 @@ with open("pricing-tracker/coursegauge-pricing-tracker.csv","w",newline="") as f
     w=csv.writer(f); w.writerow(["Platform"]+COLS+["Source","Last checked","Notes"])
     for row in P: w.writerow([R[row[0]]["name"]]+[SEE if x=="SEE" else x for x in row[1:7]]+[row[7],CHK(row),META(row).get("note","")])
 def cell(x,src): return f'<a href="{src}" rel="nofollow noopener">{SEE}</a>' if x=="SEE" else H.escape(x)
-rows="".join(f'<tr><th scope="row"><a href="../reviews/{r[0]}.html">{R[r[0]]["name"]}</a></th>'+"".join(f"<td>{cell(x,r[7])}</td>" for x in r[1:7])+f'<td><a href="{r[7]}" rel="nofollow noopener">Source</a><br><small>Checked {CHK(r)}</small></td></tr>' for r in P)
+rows="".join(f'<tr><th scope="row"><a href="{r[7]}" rel="nofollow noopener">{R[r[0]]["name"]}</a></th>'+"".join(f"<td>{cell(x,r[7])}</td>" for x in r[1:7])+f'<td><a href="{r[7]}" rel="nofollow noopener">Source</a><br><small>Checked {CHK(r)}</small></td></tr>' for r in P)
 UPD=[r for r in P if len(r)>8]
-upd_html=('<h2>Recent updates</h2><ul>'+"".join(f'<li><a href="../reviews/{r[0]}.html">{R[r[0]]["name"]}</a>: {H.escape(META(r)["note"])} <a href="{META(r)["link"][1]}" rel="nofollow noopener">{H.escape(META(r)["link"][0])}</a>.</li>' for r in UPD)+'</ul>') if UPD else ""
+upd_html=('<h2>Recent updates</h2><ul>'+"".join(f'<li>{H.escape(R[r[0]]["name"])}: {H.escape(META(r)["note"])} <a href="{META(r)["link"][1]}" rel="nofollow noopener">{H.escape(META(r)["link"][0])}</a>.</li>' for r in UPD)+'</ul>') if UPD else ""
 body=f"""<h1>Online course platform price and free-trial tracker</h1>
-<p><strong>Short answer:</strong> the cheapest ways to learn are fully free options (Khan Academy, Alison, edX audit, Duolingo's free tier). Among paid subscriptions, annual billing is almost always cheaper per month than monthly billing. Watch renewal prices and refund windows. Prices below are US list prices taken from each platform's official pages.</p>
+<p><strong>Note:</strong> {BRAND}'s main product is now the <a href="../certifications/">professional certification lookup</a>. This tracker stays at its URL as a sourced archive of course-platform list prices.</p>
+<p><strong>Short answer:</strong> the cheapest ways to learn on these platforms are fully free options (Khan Academy, Alison, edX audit, Duolingo's free tier). Among paid subscriptions, annual billing is almost always cheaper per month than monthly billing. Prices below are US list prices taken from each platform's official pages.</p>
 <p><a href="coursegauge-pricing-tracker.csv" download>Download the data (CSV)</a> · Free to cite with a link to this page.</p>
 <div class="tw"><table><caption>Plan prices, trials, free tiers, refunds and certificates for 20 platforms (US, checked October 15, 2026; rows re-checked since show their own date)</caption><tr><th scope="col">Platform</th>{"".join(f'<th scope="col">{c}</th>' for c in COLS)}<th scope="col">Source</th></tr>{rows}</table></div>
 {upd_html}
-<h2>Method</h2><p>Each figure was read on the platform's own pricing page, plan page or help centre on the date shown. Where we could not confirm a figure on an official page, we show "see official pricing" with a link instead of estimating. Promotional prices are labelled. Prices vary by region, taxes and app-store billing. A script re-fetches every source and flags changes for us to review, so we re-check pages whenever they change.</p>
+<h2>Method</h2><p>Each figure was read on the platform's own pricing page, plan page or help centre on the date shown. Where we could not confirm a figure on an official page, we show "see official pricing" with a link instead of estimating.</p>
+<p>Looking for exam vouchers and renewal rules instead? Open the <a href="../certifications/">certification lookups</a>.</p>
 <p>Found an outdated figure? <a href="../contact.html">Tell us</a>.</p>"""
 N_=lambda k:R[k]["name"]
 TRACKER_FAQ=[
-("Which online course platforms are completely free?",f'<a href="../reviews/khan-academy.html">{N_("khan-academy")}</a> is free in full. <a href="../reviews/alison.html">{N_("alison")}</a> courses are free to study and complete, with paid certificates optional. <a href="../reviews/edx.html">{N_("edx")}</a> lets you audit many courses for free (no graded work or certificate), and <a href="../reviews/duolingo.html">{N_("duolingo")}</a>, <a href="../reviews/codecademy.html">{N_("codecademy")}</a> (Basic) and <a href="../reviews/brilliant.html">{N_("brilliant")}</a> have free plans. <a href="../reviews/coursera.html">{N_("coursera")}</a> no longer offers free auditing: since August 2025 it gives a free preview of the first module of most courses. See our <a href="../compare/best-free-online-course-platforms.html">guide to free course platforms</a>.'),
-("Which course platforms offer a free trial?",f'In our October 15, 2026 check: {N_("coursera")} Plus, {N_("skillshare")}, {N_("codecademy")} (card required) and {N_("teachable")} offered 7 days, and {N_("pluralsight")} offered 10 days. On 21 Nov 2026, {N_("codecademy")}\'s pricing page said "try for free" without a day count, {N_("great-courses-plus")} showed a $4.99 intro rather than a stated number of free days, and {N_("duolingo")}\'s Super article did not print a trial length. Trial offers change often, so check the linked official page before signing up.'),
-("Which platforms give refunds?",f'{N_("masterclass")} and {N_("teachable")} advertise a 30-day money-back guarantee, and {N_("coursera")} Plus annual has a 14-day money-back guarantee. {N_("pluralsight")} individual plans, {N_("codecademy")} subscriptions and {N_("datacamp")} fees are generally non-refundable, so use the free trial or free tier first.'),
+("Is this still CourseGauge's main product?",'No. The main product is the <a href="../certifications/">professional certification lookup</a>. This page remains as a sourced archive of course-platform prices.'),
+("Which platforms in this table are free?",f'{N_("khan-academy")} is free in full. {N_("alison")} courses are free to study, with paid certificates optional. {N_("edx")} has an audit path on many courses. Confirm on each official source link in the table.'),
 ("Is it cheaper to pay monthly or annually?",'Annual billing is usually cheaper per month, but only pays off if you keep learning long enough. Our <a href="../subscription-calculator/">monthly vs annual calculator</a> shows the break-even month for each plan.'),
+("Where do certification exam fees live now?",'On each credential page under <a href="../certifications/">Certifications</a>, in the cost row of the standard table.'),
 ]
 ds={"@context":"https://schema.org","@type":"Dataset","name":"CourseGauge online course platform price and free-trial tracker","description":"US list prices, free trials, free tiers, refund policies and certificate availability for 20 online learning platforms, each with an official source link.","url":f"{BASE}/pricing-tracker/","dateModified":TRK_MOD,"license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"CourseGauge"},"isAccessibleForFree":True,"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":f"{BASE}/pricing-tracker/coursegauge-pricing-tracker.csv"}]}
-page("pricing-tracker/index.html","Online Course Price and Free-Trial Tracker 2026","Current prices, free trials, refund policies and certificates for 20 online course platforms, each with an official source and check date.",body,ds,crumbs=[("Price tracker",None)],faq=TRACKER_FAQ)
-Q=[("goal","What's your main goal?",[("career","Change or grow my career"),("hobby","Creative hobby or personal interest"),("school","School subjects or fundamentals"),("language","Learn a language"),("curious","Be inspired and learn broadly")]),
-("budget","What's your budget?",[("free","Free only"),("low","Low, a few dollars a month"),("any","I'll pay for the right fit")]),
-("format","How do you like to learn?",[("video","Watching video lessons"),("hands","Hands-on practice and projects"),("structured","Structured courses with graded work")]),
-("cert","Do you need a certificate?",[("yes","Yes, one employers recognise"),("nice","Nice to have"),("no","No")]),
-("subject","Which subject?",[("tech","Coding, data or IT"),("business","Business and soft skills"),("creative","Art, design or crafts"),("academic","Maths, science or humanities"),("lang","Languages")])]
+page("pricing-tracker/index.html","Online Course Price and Free-Trial Tracker 2026","Archived US list prices, free trials, refund policies and certificates for 20 online course platforms, each with an official source and check date.",body,ds,crumbs=[("Price tracker",None)],faq=TRACKER_FAQ)
+Q=[("field","Which field are you aiming at?",[("it","IT support / help desk"),("sec","Cybersecurity"),("cloud","Cloud / AWS"),("pm","Project management"),("acct","Accounting / CPA path"),("tefl","Teaching English")]),
+("stage","Where are you starting?",[("new","New to the field"),("some","Some related experience"),("exp","Experienced, need the credential")]),
+("budget","Exam budget comfort?",[("low","Keep voucher cost as low as practical"),("mid","Mid-range professional exam fees are fine"),("high","License / multi-section path is expected")]),
+("renew","Do you need a clear renewal path?",[("yes","Yes, I want published renewal rules"),("later","I'll worry about renewal later")]),
+("priority","What do you want to check first?",[("cost","Cost / voucher price"),("format","Exam format and length"),("pass","Passing score"),("prereq","Prerequisites")])]
 qs="".join(f'<fieldset><legend>{i+1}. {t}</legend>'+"".join(f'<label><input type="radio" name="{k}" value="{v}" required> {l}</label><br>' for v,l in o)+'</fieldset>' for i,(k,t,o) in enumerate(Q))
-names={k:v["name"] for k,v in R.items()}
+names={k:v["name"] for k,v in CERTS.items()}
 quizjs="""<script>
 const N=%s;
 const S={
-coursera:{goal:{career:3},cert:{yes:4,nice:1},format:{structured:3},subject:{business:2,tech:1,academic:1},budget:{any:1,low:1},why:"university and industry certificates with graded work"},
-edx:{goal:{career:1,school:1},budget:{free:2,low:1},cert:{yes:2},format:{structured:2},subject:{academic:2},why:"free audit track with an optional paid verified certificate"},
-udemy:{goal:{career:2},budget:{low:2},format:{video:2},cert:{no:1,nice:1},subject:{tech:2,business:1},why:"buy a single practical course and keep it"},
-skillshare:{goal:{hobby:3},format:{hands:2,video:1},subject:{creative:3},cert:{no:1},why:"short project-based creative classes"},
-domestika:{goal:{hobby:2},format:{hands:1,video:1},subject:{creative:3},why:"in-depth creative courses you can own"},
-masterclass:{goal:{curious:4},format:{video:3},cert:{no:2},budget:{any:1},why:"polished lessons from famous practitioners"},
-"great-courses-plus":{goal:{curious:3},format:{video:2},subject:{academic:2},cert:{no:1},why:"long-form lectures on history, science and more"},
-codecademy:{goal:{career:2},format:{hands:3},subject:{tech:3},budget:{free:1,low:1},why:"interactive coding with a free Basic tier"},
-datacamp:{goal:{career:2},format:{hands:2},subject:{tech:3},cert:{nice:1},why:"hands-on data and AI skills"},
-pluralsight:{goal:{career:2},subject:{tech:3},cert:{yes:1},budget:{any:1},why:"tech skills, labs and certification prep"},
-"linkedin-learning":{goal:{career:2},subject:{business:3},format:{video:1},cert:{nice:1},why:"business and software skills bundled with Premium"},
-"khan-academy":{goal:{school:4},budget:{free:4},subject:{academic:3},cert:{no:1},why:"completely free, nonprofit fundamentals"},
-brilliant:{goal:{school:2,curious:1},format:{hands:2},subject:{academic:2,tech:1},cert:{no:1},why:"interactive problem solving in maths and science"},
-alison:{budget:{free:3},cert:{nice:2},goal:{career:1},why:"free courses with optional certificates"},
-duolingo:{goal:{language:3},budget:{free:3,low:1},subject:{lang:3},why:"free daily language practice"},
-babbel:{goal:{language:3},format:{structured:2},subject:{lang:3},budget:{low:1,any:1},why:"structured conversation-focused lessons"},
-"rosetta-stone":{goal:{language:2},format:{hands:1},subject:{lang:2},budget:{any:1},why:"immersion-style learning across many languages"},
-futurelearn:{goal:{career:1,school:1},format:{structured:2},cert:{nice:1,yes:1},subject:{academic:1,business:1},why:"short university courses"},
-udacity:{goal:{career:2},subject:{tech:2},cert:{yes:1},budget:{any:2},format:{hands:2},why:"intensive project-based tech programs"}};
-const PAID_ONLY=["masterclass","udacity","pluralsight","linkedin-learning","babbel","rosetta-stone","great-courses-plus","futurelearn","domestika","skillshare","datacamp","brilliant","coursera","udemy"];
+"comptia-a-plus":{field:{it:4},stage:{new:3,some:2},budget:{low:2,mid:2},renew:{yes:1,later:1},priority:{cost:2,format:2,pass:2,prereq:1},why:"entry-level IT support credential with two Core exams"},
+"comptia-security-plus":{field:{sec:4,it:1},stage:{some:3,exp:2,new:1},budget:{mid:2},renew:{yes:1,later:1},priority:{format:2,pass:2,prereq:2},why:"core cybersecurity certification from CompTIA"},
+"aws-cloud-practitioner":{field:{cloud:4},stage:{new:3,some:2},budget:{low:3,mid:1},renew:{yes:2},priority:{cost:2,format:2},why:"foundational AWS certification with a published USD price"},
+"aws-solutions-architect-associate":{field:{cloud:4},stage:{some:3,exp:3,new:1},budget:{mid:2},renew:{yes:2},priority:{format:2,prereq:2,cost:1},why:"associate-level AWS architecture exam"},
+"pmp":{field:{pm:4},stage:{exp:3,some:2},budget:{mid:2,high:1},renew:{yes:3},priority:{prereq:3,format:2},why:"PMI project leadership credential with published PDU renewal"},
+"cpa-exam":{field:{acct:4},stage:{some:2,exp:2,new:1},budget:{high:3},renew:{yes:2,later:1},priority:{format:2,cost:2,prereq:2},why:"Uniform CPA Examination sections and jurisdiction-based fees"},
+"cambridge-celta":{field:{tefl:4},stage:{new:3,some:2},budget:{mid:2},renew:{later:2,yes:1},priority:{format:2,prereq:1},why:"Cambridge English initial teaching qualification (TEFL pathway)"}};
 document.getElementById('quiz').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const a={};for(const[k,v]of f)a[k]=v;
-const sc=Object.entries(S).map(([k,s])=>{let t=0;for(const q in a){t+=(s[q]&&s[q][a[q]])||0}if(a.budget==='free'&&PAID_ONLY.includes(k))t-=5;return[k,t]}).sort((x,y)=>y[1]-x[1]).filter(x=>x[1]>0).slice(0,3);
-const out=document.getElementById('result');out.innerHTML='<h2>Your matches</h2>'+(sc.length?'<ol>'+sc.map(([k])=>`<li><a href="../reviews/${k}.html">${N[k]}</a>: ${S[k].why}.</li>`).join('')+'</ol>':'<p>No strong match. Browse <a href="../reviews/index.html">all reviews</a>.</p>')+'<p>Check current prices in the <a href="../pricing-tracker/index.html">price tracker</a>.</p>';out.focus();});
+const sc=Object.entries(S).map(([k,s])=>{let t=0;for(const q in a){t+=(s[q]&&s[q][a[q]])||0}return[k,t]}).sort((x,y)=>y[1]-x[1]).filter(x=>x[1]>0).slice(0,3);
+const out=document.getElementById('result');out.innerHTML='<h2>Your matches</h2>'+(sc.length?'<ol>'+sc.map(([k])=>`<li><a href="../certifications/${k}/">${N[k]}</a>: ${S[k].why}.</li>`).join('')+'</ol>':'<p>No strong match. Browse <a href="../certifications/">all certification lookups</a>.</p>')+'<p>Each page uses the same cost / format / passing score / prerequisites / renewal table.</p>';out.focus();});
 </script>"""%json.dumps(names)
-nos='<noscript><h2>Quick guide without JavaScript</h2><ul><li>Career certificates: <a href="../reviews/coursera.html">Coursera</a>, <a href="../reviews/edx.html">edX</a></li><li>Free: <a href="../reviews/khan-academy.html">Khan Academy</a>, <a href="../reviews/alison.html">Alison</a></li><li>Creative hobbies: <a href="../reviews/skillshare.html">Skillshare</a>, <a href="../reviews/domestika.html">Domestika</a></li><li>Coding: <a href="../reviews/codecademy.html">Codecademy</a>, <a href="../reviews/datacamp.html">DataCamp</a></li><li>Languages: <a href="../reviews/duolingo.html">Duolingo</a>, <a href="../reviews/babbel.html">Babbel</a></li><li>Inspiration: <a href="../reviews/masterclass.html">MasterClass</a></li></ul></noscript>'
-body=f"""<h1>Which online course platform fits you?</h1><p>Answer five questions to get one to three matches with reasons. Your answers stay in your browser: nothing is stored or sent.</p>
+nos='<noscript><h2>Quick guide without JavaScript</h2><ul><li>IT support: <a href="../certifications/comptia-a-plus/">CompTIA A+</a></li><li>Cybersecurity: <a href="../certifications/comptia-security-plus/">CompTIA Security+</a></li><li>Cloud: <a href="../certifications/aws-cloud-practitioner/">AWS Cloud Practitioner</a>, <a href="../certifications/aws-solutions-architect-associate/">Solutions Architect Associate</a></li><li>Project management: <a href="../certifications/pmp/">PMP</a></li><li>Accounting: <a href="../certifications/cpa-exam/">CPA Exam</a></li><li>Teaching English: <a href="../certifications/cambridge-celta/">Cambridge CELTA</a></li></ul></noscript>'
+body=f"""<h1>Which certification should you look up?</h1><p>Answer five questions to get one to three certification pages. Your answers stay in your browser: nothing is stored or sent. See also <a href="../about.html">how we research</a> and recent <a href="../news/">news notes</a>.</p>
 <form id="quiz">{qs}<p><button type="submit">Show my matches</button></p></form><div id="result" tabindex="-1" aria-live="polite"></div>{nos}{quizjs}
-<p><small>Matches are our editorial judgement based on each platform's features as described in our reviews.</small></p>"""
-page("quiz/index.html","Which Online Course Platform Fits You? Quiz","Five quick questions to match you with the online course platform that suits your goal, budget, format and need for a certificate.",body,crumbs=[("Quiz",None)])
+<p><small>Matches are editorial pointers to our sourced lookup pages, not a guarantee you will pass or qualify.</small></p>"""
+page("quiz/index.html","Which Certification Should You Look Up? Quiz","Five quick questions to match you with CourseGauge certification lookup pages for CompTIA, AWS, PMP, CPA Exam and Cambridge CELTA.",body,crumbs=[("Quiz",None)])

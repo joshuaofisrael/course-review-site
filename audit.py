@@ -80,8 +80,12 @@ def main():
     titles = collections.defaultdict(list); descs = collections.defaultdict(list)
     inbound_ctx = collections.defaultdict(set); inbound_any = collections.defaultdict(set)
     outcount = {}; stats = {}
+    redirect_pages = set()
     for rel in pages:
         raw = open(os.path.join(ROOT, rel), encoding="utf-8").read()
+        if 'http-equiv="refresh"' in raw and "noindex" in raw.lower():
+            redirect_pages.add(rel)
+            continue
         p = P(); p.feed(raw)
         me = url_for(rel)
         def bad(check, detail=""): issues[check].append(f"{rel}" + (f": {detail}" if detail else ""))
@@ -117,7 +121,9 @@ def main():
             except Exception as e: bad("JSON-LD parse error", str(e)[:80])
         for need in ("Organization", "WebSite"):
             if need not in types: bad(f"JSON-LD missing {need}")
-        if rel.startswith(("reviews/", "compare/", "news/")) and not rel.endswith("index.html") and "BreadcrumbList" not in types:
+        if rel.startswith(("certifications/", "news/")) and not rel.endswith("index.html") and "BreadcrumbList" not in types:
+            bad("JSON-LD missing BreadcrumbList")
+        if rel.startswith("certifications/") and rel.count("/") >= 2 and rel.endswith("index.html") and rel != "certifications/index.html" and "BreadcrumbList" not in types:
             bad("JSON-LD missing BreadcrumbList")
         if p.imgs_noalt: bad("images without alt", str(p.imgs_noalt))
         if ADDR not in raw: bad("footer address missing")
@@ -149,6 +155,7 @@ def main():
         if me not in sm_urls: bad("not in sitemap.xml")
         stats[rel] = types
     for rel in pages:
+        if rel in redirect_pages: continue
         if not inbound_any[rel] and rel != "index.html" and rel not in UTILITY: issues["orphan (no inbound links at all)"].append(rel)
         if len(inbound_ctx[rel]) < MIN_IN and rel != "index.html" and rel not in LEGAL and rel not in UTILITY:
             issues[f"fewer than {MIN_IN} contextual inbound links"].append(f"{rel}: {len(inbound_ctx[rel])}")
@@ -160,15 +167,23 @@ def main():
         f = file_for(u)
         if not f or not os.path.exists(os.path.join(ROOT, f)): issues["sitemap URL without file"].append(u)
     total = sum(len(v) for v in issues.values())
+    audited = len(pages) - len(redirect_pages)
     lines = [f"CourseGauge SEO audit, {datetime.datetime.now():%Y-%m-%d %H:%M} (box local time)",
-             f"Pages audited: {len(pages)} | sitemap URLs: {len(sm_urls)} | checks failing: {len(issues)} | total issues: {total}", ""]
+             f"Pages audited: {audited} | redirect stubs skipped: {len(redirect_pages)} | sitemap URLs: {len(sm_urls)} | checks failing: {len(issues)} | total issues: {total}", ""]
     for k in sorted(issues, key=lambda k: -len(issues[k])):
         lines.append(f"## {k} ({len(issues[k])})")
         lines += [f"  - {x}" for x in issues[k][:60]]
         if len(issues[k]) > 60: lines.append(f"  ... and {len(issues[k]) - 60} more")
         lines.append("")
     lines.append("## Contextual internal links per page (out / in)")
-    for rel in pages: lines.append(f"  {rel}: out {outcount[rel]} / in {len(inbound_ctx[rel])}  [{', '.join(str(x) for x in stats[rel])}]")
+    for rel in pages:
+        if rel in redirect_pages:
+            continue
+        lines.append(f"  {rel}: out {outcount[rel]} / in {len(inbound_ctx[rel])}  [{', '.join(str(x) for x in stats[rel])}]")
+    if redirect_pages:
+        lines.append("")
+        lines.append(f"## Redirect stubs skipped ({len(redirect_pages)})")
+        lines += [f"  - {x}" for x in sorted(redirect_pages)[:80]]
     rep = "\n".join(lines) + "\n"
     if out:
         os.makedirs(os.path.dirname(os.path.join(ROOT, out)) or ".", exist_ok=True)

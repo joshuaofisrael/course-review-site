@@ -1,0 +1,245 @@
+{
+  "comptia-a-plus": {
+    "name": "CompTIA A+",
+    "short": "A+",
+    "body": "CompTIA",
+    "category": "IT support",
+    "question_title": "CompTIA A+ exam cost, format, and passing score",
+    "desc": "CompTIA A+ Core 1 and Core 2 exam details from CompTIA: cost, format, passing scores, recommended experience and renewal notes, with official sources.",
+    "official_home": "https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15/",
+    "intro": "CompTIA A+ is CompTIA's entry-level IT support certification. The current Core Series is version V15. You must pass both Core 1 and Core 2 from the same version.",
+    "quick": [
+      ["Exams required", "Core 1 (220-1201) and Core 2 (220-1202), same version"],
+      ["US voucher price (one core)", "$274.00 per exam voucher on CompTIA's Pearson VUE voucher store"],
+      ["Passing scores", "Core 1: 675 / 900; Core 2: 700 / 900"]
+    ],
+    "cost": "$274.00 USD for one CompTIA A+ Core 1 or Core 2 exam voucher on the CompTIA Pearson VUE U.S. voucher store (product CTAV-APLS-EVCH-USD1). Two vouchers are required to complete A+. The store states a 12-month voucher validity from purchase.",
+    "exam_format": "V15 series codes 220-1201 (Core 1) and 220-1202 (Core 2). Launch date March 25, 2025. Maximum of 90 questions per exam, including multiple-choice (single and multiple response), drag-and-drop, and performance-based questions. 90 minutes per exam. CompTIA states Core 1 and Core 2 must be taken from the same version.",
+    "passing_score": "A+ Core 1: 675 on a scale of 900. A+ Core 2: 700 on a scale of 900.",
+    "prerequisites": "CompTIA lists recommended experience of 12 months of hands-on experience in an IT support specialist job role. No mandatory prerequisite certification is stated on the V15 exam-details page checked.",
+    "renewal": "CompTIA's continuing education pages describe renewing certifications by earning Continuing Education Units (CEUs) and submitting them, and they point readers to renewal options. The specific CEU count and renewal fee for A+ were not clearly published on the CompTIA continuing-education pages checked for this build.",
+    "notes": [
+      "Older A+ Core Series codes 220-1101 and 220-1102 are not the V15 series described on the CompTIA V15 page used here.",
+      "Reseller prices and bundles can differ from the Pearson VUE list voucher price."
+    ],
+    "faq": [
+      ["How many CompTIA A+ exams do I need?", "CompTIA's V15 page states you take Core 1 and Core 2 from the same version. Mixing versions is not allowed."],
+      ["What is the CompTIA A+ passing score?", "CompTIA publishes 675/900 for Core 1 and 700/900 for Core 2 on the V15 exam-details page."],
+      ["How much is a CompTIA A+ exam voucher in the US?", "The CompTIA Pearson VUE U.S. voucher store listed $274.00 for a single Core 1 or Core 2 voucher (CTAV-APLS-EVCH-USD1) on the check date. Confirm on the store before buying."]
+    ],
+    "sources": [
+      ["A+ Core 1 and 2 Certification V15 (CompTIA)", "https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15/"],
+      ["CompTIA A+ (Core 1 or Core 2) Certification Exam Voucher (USD) (Pearson VUE voucher store)", "https://us-voucherstore.pearsonvue.com/p/CTAV-APLS-EVCH-USD1"],
+      ["Continuing Education (CompTIA)", "https://www.comptia.org/continuing-education"]
+    ],
+    "checked": "2026-12-31"
+  },
+  "comptia-security-plus": {
+    "name": "CompTIA Security+",
+    "short": "Security+",
+    "body": "CompTIA",
+    "category": "Cybersecurity",
+    "question_title": "CompTIA Security+ cost, format, and score",
+    "desc": "CompTIA Security+ exam details from CompTIA: format, passing score, recommended experience and version notes for SY0-701 and SY0-801.",
+    "official_home": "https://www.comptia.org/en-us/certifications/security/v7/",
+    "intro": "CompTIA Security+ is CompTIA's core cybersecurity certification. CompTIA currently publishes details for Security+ V7 (SY0-701) and Security+ V8 (SY0-801).",
+    "quick": [
+      ["Current V7 exam code", "SY0-701"],
+      ["V7 passing score", "750 on a scale of 100–900"],
+      ["V7 English retirement", "June 11, 2027"]
+    ],
+    "cost": "Not clearly published on the CompTIA Security+ V7/V8 pages or on a Security+ product page we could open on the CompTIA Pearson VUE U.S. voucher store during this check. Confirm the current voucher price on CompTIA's exam vouchers page or Pearson VUE store before buying.",
+    "exam_format": "Security+ V7 (SY0-701): launched November 7, 2023; maximum of 90 questions, mix of multiple-choice and performance-based; duration 90 minutes; English retirement June 11, 2027 (Japanese, Portuguese, Spanish, and Thai August 13, 2027). Security+ V8 (SY0-801): launched November 17, 2026; maximum of 90 questions, mix of multiple-choice and performance-based; duration 90 minutes; languages listed as English on the V8 page checked.",
+    "passing_score": "V7: 750 on a scale of 100–900. V8: 750 on a scale of 100 to 900.",
+    "prerequisites": "V7 recommended experience: CompTIA Network+ and two years of experience working in a security or systems administrator job role (as stated on CompTIA's V7 page). V8 recommended experience: security administrator with two years of hands-on experience. These are recommendations, not a mandatory prior certification requirement stated as a hard gate on those pages.",
+    "renewal": "CompTIA's continuing education pages describe renewing certifications by earning CEUs and choosing a renewal path. The specific CEU count and renewal fee for Security+ were not clearly published on the CompTIA continuing-education pages checked for this build.",
+    "notes": [
+      "CompTIA's Security+ hub notes that Security+ V8 is the recommended version for today's cybersecurity challenges, while V7 remains available until retirement.",
+      "Buy the exam series that matches your study materials."
+    ],
+    "faq": [
+      ["What is the Security+ passing score?", "CompTIA publishes 750 (scale 100–900) on both the V7 and V8 exam-details pages checked."],
+      ["Which Security+ version should I take?", "CompTIA's Security+ pages describe V8 as the recommended version and keep V7 available until its published retirement dates. Match the series code on your voucher and study plan."],
+      ["Is Network+ required before Security+?", "CompTIA's V7 page lists Network+ and related experience as recommended experience, not as a published hard prerequisite gate on that page."]
+    ],
+    "sources": [
+      ["Security+ V7 (CompTIA)", "https://www.comptia.org/en-us/certifications/security/v7/"],
+      ["Security+ V8 (CompTIA)", "https://www.comptia.org/en-us/certifications/security/v8/"],
+      ["Security+ hub (CompTIA)", "https://www.comptia.org/en-us/certifications/security/"],
+      ["Continuing Education (CompTIA)", "https://www.comptia.org/continuing-education"]
+    ],
+    "checked": "2026-12-31"
+  },
+  "pmp": {
+    "name": "Project Management Professional (PMP)",
+    "short": "PMP",
+    "body": "Project Management Institute (PMI)",
+    "category": "Project management",
+    "question_title": "PMP exam format, prerequisites, and renewal",
+    "desc": "PMP exam length, question count, education and experience paths, and PDU renewal rules from PMI's Project Management Professional pages, with official sources.",
+    "official_home": "https://www.pmi.org/certifications/project-management-pmp",
+    "intro": "The Project Management Professional (PMP) certification is issued by the Project Management Institute. Facts below are taken from PMI's PMP certification pages (including an archived copy of the official page when live fetches were blocked).",
+    "quick": [
+      ["Exam length", "180 questions, 240 minutes (4 hours)"],
+      ["Content mix", "People 33%, Process 41%, Business Environment 26%"],
+      ["Renewal", "60 PDUs every three-year cycle"]
+    ],
+    "cost": "Not clearly published as a single USD member/non-member price on the PMI PMP page text captured for this check. Confirm current application and exam fees on PMI's official PMP pages before you apply.",
+    "exam_format": "PMI states exam length 180 questions and exam time 240 minutes. The page also states you will have 4 hours to complete the exam, with associated exam content People 33%, Process 41%, Business Environment 26%, and two 10-minute breaks. Delivery options include taking the exam as described on PMI's page.",
+    "passing_score": "Not clearly published on the PMI PMP page text captured for this check.",
+    "prerequisites": "PMI lists education-and-experience paths, including: high school diploma (or GED, secondary/upper school certificate) plus 5 years of experience leading projects; associate’s degree or vocational trade school diploma plus 4 years; bachelor’s degree or higher plus 3 years; or a PMI GAC program bachelor’s or post-graduate degree plus 2 years. PMI also states you need 35 hours of Project Professional training via one of the listed options before you submit your application. Experience is described as managing or leading projects in a professional setting within the last ten years on the page text captured.",
+    "renewal": "PMI states PMP holders need to earn 60 professional development units (PDUs) in each three-year renewal cycle. Each PDU represents one hour spent on activities such as learning, teaching others, presenting, reading, volunteering, or content creating, as listed on the page.",
+    "notes": [
+      "Live fetches of pmi.org returned Cloudflare errors from this environment; facts were confirmed against an archived copy of PMI's official PMP page and should still be re-checked on pmi.org before you rely on them.",
+      "Application audit rules and fee tables change; the PMI site controls."
+    ],
+    "faq": [
+      ["How long is the PMP exam?", "PMI publishes 180 questions and 240 minutes (4 hours), with two 10-minute breaks described on the PMP page."],
+      ["How do I keep a PMP active?", "PMI states 60 PDUs in each three-year renewal cycle."],
+      ["Do I need a bachelor’s degree for PMP?", "PMI publishes several education paths. A bachelor’s path is one option; high school and associate paths require more years of project leadership experience as stated on PMI's page."]
+    ],
+    "sources": [
+      ["Project Management Professional (PMP) Certification (PMI)", "https://www.pmi.org/certifications/project-management-pmp"],
+      ["Archived PMI PMP page used when live fetch was blocked (Internet Archive)", "https://web.archive.org/web/2026/https://www.pmi.org/certifications/project-management-pmp"]
+    ],
+    "checked": "2026-12-31"
+  },
+  "cambridge-celta": {
+    "name": "Cambridge CELTA",
+    "short": "CELTA",
+    "body": "Cambridge English",
+    "category": "English language teaching",
+    "question_title": "Cambridge CELTA hours, audience, and focus",
+    "desc": "Cambridge CELTA teaching qualification from Cambridge English: study hours, who it is for, and course focus. TEFL is not one certifying body.",
+    "official_home": "https://www.cambridgeenglish.org/teaching-english/teaching-qualifications/celta/",
+    "intro": "TEFL (Teaching English as a Foreign Language) is a field name, not one global certifying body. This page covers Cambridge CELTA, a widely recognized initial teaching qualification from Cambridge English, as a concrete, citable pathway.",
+    "quick": [
+      ["Minimum course length", "At least 120 hours of study"],
+      ["Who it is for", "New teachers and teachers with some experience"],
+      ["Issuer", "Cambridge English"]
+    ],
+    "cost": "Not clearly published as a single global fee on the Cambridge CELTA page checked. Course fees are set by authorized centers; confirm with the center you choose.",
+    "exam_format": "Cambridge English states all CELTA courses include at least 120 hours of study, covering practical teaching skills and the theory behind them, with real-life teaching experience. The page describes course formats that can include options such as online study and combination pathways; center delivery details vary.",
+    "passing_score": "Not clearly published as a numeric passing score on the Cambridge CELTA page checked. Assessment is course-based as described by Cambridge English and the authorized center.",
+    "prerequisites": "Cambridge English describes CELTA as for new teachers with no experience starting their career, teachers with some experience who want to develop their skills, and both first-language English speakers and non-first-language English speakers. Specific entry checks are handled by authorized centers.",
+    "renewal": "Not clearly published as a CEU-style renewal cycle on the Cambridge CELTA page checked. Confirm with Cambridge English or your center whether any refresher or further qualification is expected for your teaching context.",
+    "notes": [
+      "Generic “TEFL certificate” products online are not the same as Cambridge CELTA.",
+      "If you need a different pathway (for example another Cambridge teaching qualification), start from Cambridge English's teaching qualifications pages."
+    ],
+    "faq": [
+      ["Is TEFL one official exam?", "No. TEFL is a field label. This page covers Cambridge CELTA because it has a single official publisher page we could cite."],
+      ["How long is CELTA?", "Cambridge English states all CELTA courses include at least 120 hours of study."],
+      ["How much does CELTA cost?", "A single global fee was not clearly published on the Cambridge page checked. Ask authorized centers for current prices."]
+    ],
+    "sources": [
+      ["CELTA (Cambridge English)", "https://www.cambridgeenglish.org/teaching-english/teaching-qualifications/celta/"]
+    ],
+    "checked": "2026-12-31"
+  },
+  "aws-cloud-practitioner": {
+    "name": "AWS Certified Cloud Practitioner",
+    "short": "Cloud Practitioner",
+    "body": "Amazon Web Services",
+    "category": "Cloud",
+    "question_title": "AWS Cloud Practitioner cost, format, renewal",
+    "desc": "AWS Certified Cloud Practitioner exam cost, duration, question format and recertification options from AWS Certification pages.",
+    "official_home": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "intro": "AWS Certified Cloud Practitioner is Amazon Web Services' foundational certification exam for overall understanding of the AWS Cloud.",
+    "quick": [
+      ["Cost", "100 USD"],
+      ["Format", "65 questions; multiple choice or multiple response; 90 minutes"],
+      ["Renewal window", "3 years of validity with published recertification options"]
+    ],
+    "cost": "100 USD on the AWS Certified Cloud Practitioner page. AWS tells readers to visit exam pricing for additional cost information, including foreign exchange rates.",
+    "exam_format": "Foundational level. Exam duration 90 minutes. Exam format 65 questions; either multiple choice or multiple response.",
+    "passing_score": "AWS states you must earn a passing score via a proctored exam. The numeric cut score was not clearly published on the Cloud Practitioner and FAQ pages checked.",
+    "prerequisites": "AWS Certification FAQs state training is recommended as part of preparation but is not mandatory. No mandatory prior AWS certification is stated on the Cloud Practitioner page checked.",
+    "renewal": "AWS Recertification pages state certifications are renewed for 3 more years of validity by options that include taking a full exam or, for Cloud Practitioner, completing AWS Cloud Quest: Recertify Cloud Practitioner. Certification must be active to renew. AWS also describes a 50% discount voucher in the AWS Certification Account for certain renewal exam options.",
+    "notes": [
+      "AWS retake policy on the FAQ page checked: if you fail an exam, wait 14 calendar days before retaking; pay the full registration fee for each attempt.",
+      "Once you pass an exam, AWS states you cannot retake the same exam for two years unless the exam has been updated with a new exam guide and course code."
+    ],
+    "faq": [
+      ["How much is the AWS Cloud Practitioner exam?", "AWS publishes 100 USD on the Cloud Practitioner certification page."],
+      ["How many questions are on the exam?", "AWS publishes 65 questions, multiple choice or multiple response, in 90 minutes."],
+      ["How do I renew Cloud Practitioner?", "AWS publishes multi-year validity with renewal options that include Cloud Quest: Recertify Cloud Practitioner and passing other listed exams. Read the current AWS Recertification tables before you renew."]
+    ],
+    "sources": [
+      ["AWS Certified Cloud Practitioner", "https://aws.amazon.com/certification/certified-cloud-practitioner/"],
+      ["AWS Certification FAQs", "https://aws.amazon.com/certification/faqs/"],
+      ["AWS Recertification", "https://aws.amazon.com/certification/recertification/"]
+    ],
+    "checked": "2026-12-31"
+  },
+  "aws-solutions-architect-associate": {
+    "name": "AWS Certified Solutions Architect – Associate",
+    "short": "SAA",
+    "body": "Amazon Web Services",
+    "category": "Cloud",
+    "question_title": "AWS Solutions Architect Associate cost & format",
+    "desc": "AWS Solutions Architect – Associate exam cost, duration, question format, recommended experience and renewal options from AWS.",
+    "official_home": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "intro": "AWS Certified Solutions Architect – Associate is Amazon Web Services' associate-level exam for designing cloud solutions on AWS.",
+    "quick": [
+      ["Cost", "150 USD"],
+      ["Format", "65 questions; multiple choice or multiple response; 130 minutes"],
+      ["Recommended experience", "At least 1 year of hands-on experience designing AWS solutions"]
+    ],
+    "cost": "150 USD on the AWS Certified Solutions Architect – Associate page. AWS tells readers to visit exam pricing for additional cost information, including foreign exchange rates.",
+    "exam_format": "Associate level. Exam duration 130 minutes. Exam format 65 questions; either multiple choice or multiple response.",
+    "passing_score": "AWS states you must earn a passing score via a proctored exam. The numeric cut score was not clearly published on the Solutions Architect Associate and FAQ pages checked.",
+    "prerequisites": "Per the exam guide language quoted on the AWS page, recommended experience is at least 1 year of hands-on experience designing cloud solutions that use AWS services. Training is recommended in AWS FAQs but not mandatory.",
+    "renewal": "AWS Recertification tables list associate-level options that include renewing by passing the latest version of this exam and other listed pathways, with multi-year validity extensions described on the recertification page. Use the current AWS Recertification table for Solutions Architect – Associate before you renew.",
+    "notes": [
+      "AWS short names for some services appear on this exam; AWS points candidates to the exam guide.",
+      "Confirm renewal options on the live AWS Recertification page; pathways differ by certification."
+    ],
+    "faq": [
+      ["How much is the Solutions Architect Associate exam?", "AWS publishes 150 USD on the certification page."],
+      ["How long is the exam?", "AWS publishes 130 minutes and 65 questions (multiple choice or multiple response)."],
+      ["Is Cloud Practitioner required first?", "The Solutions Architect Associate page checked states recommended hands-on experience; it does not state Cloud Practitioner as a mandatory prerequisite on that page."]
+    ],
+    "sources": [
+      ["AWS Certified Solutions Architect – Associate", "https://aws.amazon.com/certification/certified-solutions-architect-associate/"],
+      ["AWS Certification FAQs", "https://aws.amazon.com/certification/faqs/"],
+      ["AWS Recertification", "https://aws.amazon.com/certification/recertification/"]
+    ],
+    "checked": "2026-12-31"
+  },
+  "cpa-exam": {
+    "name": "Uniform CPA Examination",
+    "short": "CPA Exam",
+    "body": "AICPA / NASBA (state boards license CPAs)",
+    "category": "Accounting",
+    "question_title": "CPA exam sections, timing, and cost rules",
+    "desc": "Uniform CPA Examination sections, four-hour timing, and cost rules from NASBA's CPA Exam FAQ. Licensure and fees vary by jurisdiction.",
+    "official_home": "https://nasba.org/exams/cpaexam/",
+    "intro": "The Uniform CPA Examination is required for U.S. CPA licensure paths. NASBA administers exam processes for many jurisdictions; the AICPA develops exam content; state boards set eligibility, credit windows, and licensing rules.",
+    "quick": [
+      ["Structure", "Three Core sections plus one Discipline section"],
+      ["Timing", "Each section is four hours; 16 hours total testing time"],
+      ["Cost", "Varies by jurisdiction (application, administration, and exam fees)"]
+    ],
+    "cost": "NASBA's CPA Exam FAQ states the total cost includes application and administration fees in addition to examination fees, with additional administration fees for candidates who test in Guam or at international testing centers, and that cost varies for each jurisdiction. Refer to your jurisdiction’s application materials.",
+    "exam_format": "NASBA's FAQ states the Exam includes four sections: Auditing and Attestation (AUD-Core); Financial Accounting and Reporting (FAR-Core); Regulation (REG-Core); and Discipline options Business Analysis and Reporting (BAR-Discipline), Information Systems and Controls (ISC-Discipline), and Tax Compliance Planning (TCP-Discipline). Each section is four hours in length with a total testing time of 16 hours. Candidates are automatically offered a standardized 15-minute break approximately midway through each section. Continuous testing is available year-round as described in the FAQ.",
+    "passing_score": "Not clearly published as a numeric cut score on the NASBA CPA Exam FAQ page checked. Boards of Accountancy release scores on schedules tied to the AICPA; confirm scoring details on AICPA/NASBA score resources for your jurisdiction.",
+    "prerequisites": "NASBA states that before you can apply to take a section, you must be declared eligible, and that educational and licensing requirements are set by jurisdictions. Use your state board and NASBA's eligibility tools rather than assuming a single national prerequisite.",
+    "renewal": "Passing the CPA Exam is not itself a renewable “certificate cycle” like many IT certs. NASBA notes that how long you have to pass all four sections varies by jurisdiction, and that some states require candidates to complete licensure eligibility requirements after passing. Ongoing CPA licensure and CPE are set by state boards of accountancy.",
+    "notes": [
+      "NASBA states it does not develop CPA Exam content and is not responsible for scoring the Exam.",
+      "Discipline section choice (BAR, ISC, or TCP) is part of the current exam model described in the NASBA FAQ."
+    ],
+    "faq": [
+      ["How many CPA Exam sections are there?", "NASBA's FAQ lists three Core sections (AUD, FAR, REG) and Discipline options (BAR, ISC, TCP). Candidates complete four sections in total under that model."],
+      ["How long is each CPA Exam section?", "NASBA states each section is four hours, with 16 hours total testing time."],
+      ["How much does the CPA Exam cost?", "NASBA states cost varies by jurisdiction and includes application, administration, and examination fees. Check your board's materials."]
+    ],
+    "sources": [
+      ["Uniform CPA Examination (NASBA)", "https://nasba.org/exams/cpaexam/"],
+      ["CPA Exam FAQ (NASBA)", "https://nasba.org/exams/cpaexam/examfaq/"],
+      ["Learn what is tested on the CPA Exam (AICPA link cited by NASBA)", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"]
+    ],
+    "checked": "2026-12-31"
+  }
+}
