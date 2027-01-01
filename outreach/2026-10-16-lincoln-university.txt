@@ -8,7 +8,7 @@ I came across the Free Learning Opportunities guide for Lincoln University stude
 I run CourseGauge, a small independent site that compares online learning platforms. We put together a plain English guide to the best free platforms. It sets out what is actually free on Khan Academy, Alison, edX, Duolingo and Coursera, including what the Coursera and edX audit tracks include and where certificates cost money, with every fact linked to the platform's own help pages:
 https://coursegauge.com/compare/best-free-online-course-platforms.html
 
-It could be a handy companion to the Learning & Education Platforms section for students who want a certificate for their resume and need to know upfront which options charge for one. If it fits, you're welcome to add it. Either way, thanks for maintaining such a useful guide. (For transparency, some of our review pages carry affiliate links, disclosed on every page; this guide is about the free options.)
+It could be a handy companion to the Learning & Education Platforms section for students who want a certificate for their resume and need to know upfront which options charge for one. If it fits, you're welcome to add it. Either way, thanks for maintaining such a useful guide. (For transparency: CourseGauge currently has no affiliate relationships and earns no commission from links; this guide is about the free options. See https://coursegauge.com/disclosure.html.)
 
 Best wishes,
 Joshua Israel

@@ -1,0 +1,473 @@
+{
+  "generated": "2027-01-01T02:40:20.180Z",
+  "scenarios": [
+    {
+      "base": "https://coursegauge.com",
+      "locale": "US",
+      "mode": "default",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {}
+        },
+        {
+          "label": "2_after_reject",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        },
+        {
+          "label": "4_after_accept",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "granted"
+          }
+        },
+        {
+          "label": "3_after_withdraw",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": true
+      }
+    },
+    {
+      "base": "https://coursegauge.com",
+      "locale": "US",
+      "mode": "gpc",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {}
+        },
+        {
+          "label": "2_after_gpc_no_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {}
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": true
+      }
+    },
+    {
+      "base": "https://coursegauge.com",
+      "locale": "EEA-like",
+      "mode": "default",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {}
+        },
+        {
+          "label": "2_after_reject",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        },
+        {
+          "label": "4_after_accept",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "granted"
+          }
+        },
+        {
+          "label": "3_after_withdraw",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": true
+      }
+    },
+    {
+      "base": "https://coursegauge.com",
+      "locale": "EEA-like",
+      "mode": "gpc",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {}
+        },
+        {
+          "label": "2_after_gpc_no_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": ".coursegauge.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".coursegauge.com"
+            }
+          ],
+          "localStorage": {}
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": true
+      }
+    },
+    {
+      "base": "http://127.0.0.1:8765",
+      "locale": "US",
+      "mode": "default",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {}
+        },
+        {
+          "label": "2_after_reject",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        },
+        {
+          "label": "4_after_accept",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "granted"
+          }
+        },
+        {
+          "label": "3_after_withdraw",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": true
+      }
+    },
+    {
+      "base": "http://127.0.0.1:8765",
+      "locale": "US",
+      "mode": "gpc",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        },
+        {
+          "label": "2_after_gpc_no_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": false
+      }
+    },
+    {
+      "base": "http://127.0.0.1:8765",
+      "locale": "EEA-like",
+      "mode": "default",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {}
+        },
+        {
+          "label": "2_after_reject",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        },
+        {
+          "label": "4_after_accept",
+          "third_party_tracking_or_ad_requests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "granted"
+          }
+        },
+        {
+          "label": "3_after_withdraw",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga_H2V3Q60MXM",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": true
+      }
+    },
+    {
+      "base": "http://127.0.0.1:8765",
+      "locale": "EEA-like",
+      "mode": "gpc",
+      "note": "Real geo-IP cannot be simulated; locale/timezone (+ optional Sec-GPC / navigator.globalPrivacyControl) only.",
+      "results": [
+        {
+          "label": "1_first_load_before_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        },
+        {
+          "label": "2_after_gpc_no_interaction",
+          "third_party_tracking_or_ad_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "cg_consent": "denied"
+          }
+        }
+      ],
+      "ui": {
+        "accept": 1,
+        "reject": 1,
+        "cookie_settings": 1,
+        "banner_visible": false
+      }
+    }
+  ]
+}

@@ -23,7 +23,7 @@
       ],
       [
         "Certificates",
-        "Main membership: not credential-focused. MasterClass Certificates are a separate paid product: 15\u201320-hour courses with a capstone project and shareable certificate, from $299 per course or a Certificates Annual Pass"
+        "Main membership: not credential-focused. MasterClass Certificates are a separate paid product: 15–20-hour courses with a capstone project and shareable certificate, from $299 per course or a Certificates Annual Pass"
       ],
       [
         "Renewal",
@@ -75,13 +75,13 @@
   },
   "coursera": {
     "name": "Coursera",
-    "tagline": "university and industry certificates",
+    "tagline": "partner and university course certificates",
     "url": "https://www.coursera.org/",
     "verdict": "Coursera is the strongest pick here if you want certificates from universities and companies. Coursera Plus bundles most of the catalog for one price.",
     "facts": [
       [
         "Pricing model",
-        "Coursera Plus $59/month or $399/year; single courses and programs $49\u2013$79/month"
+        "Coursera Plus $59/month or $399/year; single courses and programs $49–$79/month"
       ],
       [
         "Monthly option",
@@ -97,7 +97,7 @@
       ],
       [
         "Certificates",
-        "Yes, certificates for completed courses"
+        "Yes, certificates for completed courses and programs, issued with the university or industry partner named on that Coursera course page (per Coursera). Not a CourseGauge verification, not a guarantee of employer acceptance, jobs or other outcomes."
       ],
       [
         "Catalog",
@@ -112,7 +112,7 @@
         "Free preview of the first module of most courses (this replaced free auditing in August 2025); some Community Impact courses are free in full; financial aid for eligible learners"
       ]
     ],
-    "good": "Career changers and upskillers who want structured programs, graded assignments and recognisable certificates.",
+    "good": "Career changers and upskillers who want structured programs, graded assignments and certificates issued with university or company partners (per Coursera). Confirm with any employer how they treat the certificate; this is not a job or outcome guarantee.",
     "bad": "Hobbyists who want short creative classes, and anyone who will study for only a few weeks at a time and forget to cancel.",
     "take": "At list prices, seven months of monthly Plus ($413) cost more than one year of annual Plus ($399), so choose annual only if you'll study most of the year. Annual Plus has a 14-day money-back guarantee.",
     "sources": [
@@ -131,6 +131,10 @@
       [
         "Coursera Blog: what the Udemy combination means for Coursera learners",
         "https://blog.coursera.org/how-the-coursera-and-udemy-combination-will-impact-coursera-learners/"
+      ],
+      [
+        "Coursera Professional Certificates (partner programs overview)",
+        "https://www.coursera.org/professional-certificates"
       ]
     ],
     "updated": {
@@ -750,7 +754,7 @@
       ]
     ],
     "good": "A student, a parent, or an adult rebuilding school maths or science who wants the lessons without a checkout. The article's claim is broad: the library is free for anyone. That is the fact to use when a paid platform's free tier is only a first chapter. The comparison is <a href=\"../compare/khan-academy-vs-coursera.html\">Khan Academy vs Coursera</a>.",
-    "bad": "Someone who needs a certificate an employer will recognise. The help article we read does not offer one. For that, look at <a href=\"coursera.html\">Coursera</a> or the free-audit-then-pay model on <a href=\"edx.html\">edX</a>, both in <a href=\"../compare/best-free-online-course-platforms.html\">best free online course platforms</a>. Khanmigo may be the right extra for a household, but only after the live page shows the price. It did not show one to us.",
+    "bad": "Someone who needs a partner or university certificate and has confirmed that a specific employer or school accepts it. The help article we read does not offer one. For that, look at <a href=\"coursera.html\">Coursera</a> or the free-audit-then-pay model on <a href=\"edx.html\">edX</a>, both in <a href=\"../compare/best-free-online-course-platforms.html\">best free online course platforms</a>. Khanmigo may be the right extra for a household, but only after the live page shows the price. It did not show one to us.",
     "take": "Start on the free library. Do not pay another site for school maths until you have seen whether Khan Academy already teaches it. If a page is selling Khanmigo, read the number on that page. The homepage we opened did not provide one, and a review should not invent it. Paid problem-solving of a different kind is <a href=\"brilliant.html\">Brilliant</a>, which meters a free account at two lessons a day.",
     "sources": [
       [
@@ -1175,7 +1179,7 @@
     "name": "Kajabi",
     "tagline": "Basic is $179 a month, 0% revenue share",
     "url": "https://www.kajabi.com/pricing",
-    "verdict": "Kajabi is a creator platform, not a course catalog. On 21 Nov 2026 its pricing page listed Basic at $179 a month, Growth at $249 and Pro at $499, each with a 14-day trial and a 30-day money-back guarantee. The page says Kajabi takes no revenue share. US card rates on the same page are 2.9% + 30\u00a2 on Basic, 2.8% + 30\u00a2 on Growth and 2.7% + 30\u00a2 on Pro.",
+    "verdict": "Kajabi is a creator platform, not a course catalog. On 21 Nov 2026 its pricing page listed Basic at $179 a month, Growth at $249 and Pro at $499, each with a 14-day trial and a 30-day money-back guarantee. The page says Kajabi takes no revenue share. US card rates on the same page are 2.9% + 30¢ on Basic, 2.8% + 30¢ on Growth and 2.7% + 30¢ on Pro.",
     "facts": [
       [
         "Who it is for",
@@ -1195,7 +1199,7 @@
       ],
       [
         "US card rate",
-        "On the pricing comparison, labelled for US entities: Basic 2.9% + 30\u00a2, Growth 2.8% + 30\u00a2, Pro 2.7% + 30\u00a2. A separate fee if you use an outside processor, excluding PayPal and Kajabi Payments: Basic 2%, Growth 1%, Pro 0.5%."
+        "On the pricing comparison, labelled for US entities: Basic 2.9% + 30¢, Growth 2.8% + 30¢, Pro 2.7% + 30¢. A separate fee if you use an outside processor, excluding PayPal and Kajabi Payments: Basic 2%, Growth 1%, Pro 0.5%."
       ],
       [
         "Limits",
@@ -1206,10 +1210,10 @@
         "Kajabi's US payments article, dated 20 Oct 2026, adds 0.7% on subscriptions and payment plans, on top of the card rate, including the first charge. Refunding a charge does not return the original processing fee. A dispute is $15."
       ]
     ],
-    "good": "A creator who will use the site, the email and the checkout, and who would rather pay a card rate than a percentage of every sale. On a one-time $1,000 charge, Basic's US card line is $29.30 (2.9% plus 30\u00a2). Growth is $28.30. Pro is $27.30. Those are the pricing-page rates, before the 0.7% the US article adds when the charge is a subscription. <a href=\"teachable.html\">Teachable</a>, re-read the same day, still lists Starter at $39 a month with a 7.5% transaction fee, which is $75 on that same $1,000. The two fees are not the same kind of charge: Teachable's 7.5% sits on top of a processor, and Kajabi's percentage is the card rate itself.",
+    "good": "A creator who will use the site, the email and the checkout, and who would rather pay a card rate than a percentage of every sale. On a one-time $1,000 charge, Basic's US card line is $29.30 (2.9% plus 30¢). Growth is $28.30. Pro is $27.30. Those are the pricing-page rates, before the 0.7% the US article adds when the charge is a subscription. <a href=\"teachable.html\">Teachable</a>, re-read the same day, still lists Starter at $39 a month with a 7.5% transaction fee, which is $75 on that same $1,000. The two fees are not the same kind of charge: Teachable's 7.5% sits on top of a processor, and Kajabi's percentage is the card rate itself.",
     "bad": "A learner looking for a catalog, and a creator with one small product. Basic is $140 a month more than Teachable Starter before anyone buys anything. Until sales are large enough that a 7.5% platform fee hurts more than a $179 subscription, the cheaper plan can be the one with the percentage. Kajabi's own page did not show Kickstarter ($89 on the help article) among the three cards, so do not budget a plan you cannot see at checkout.",
     "take": "Count products first. Basic stops at 5, Growth at 50, Pro says unlimited. Then read the card rate for the plan, not the 0% headline alone. A banner on the pricing page said \"6 MONTH DISCOUNT\" for a Black Friday offer and did not print a lower price on the plan cards, so the figures above are the prices that were printed. The creator comparison on this site is the <a href=\"teachable.html\">Teachable review</a>. Prices for both sit in the <a href=\"../pricing-tracker/\">price tracker</a>.",
-    "extra": "\n<h2>Three cards, and two more plans in the help centre</h2>\n<p>Kajabi's <a href=\"https://www.kajabi.com/pricing\" rel=\"nofollow noopener\">pricing page</a>, read 21 Nov 2026, shows Basic, Growth and Pro. Annual billing is labelled save 20%. The arithmetic holds. Basic: 179 times 12 is $2,148, the annual total is $1,716, and the difference is $432. Growth: 249 times 12 is $2,988, against $2,388, a $600 gap. Pro: 499 times 12 is $5,988, against $4,788, a $1,200 gap. Each annual price divided by 12 is the monthly figure on the card ($143, $199 and $399).</p>\n<p>The <a href=\"https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing\" rel=\"nofollow noopener\">plans article</a> in the help centre, marked updated the day before we read it, adds Kickstarter at $89 a month or $852 a year, and a Parked plan at $29 a month with no annual option. It also lists a 5% Stripe fee on Kickstarter when Kajabi Payments is available in your country. None of that was a card on the marketing page. If the checkout does not offer Kickstarter, the $89 figure is a help-centre price, not a button you can press.</p>\n<h2>What 0% revenue share leaves out</h2>\n<p>The page says Kajabi takes no cut of a sale. The comparison table then prints the card rate, and it limits that table to US entities. A $1,000 one-time charge at those rates:</p>\n<div class=\"tw\"><table>\n<caption>US card line on a one-time $1,000 sale, Kajabi pricing page, 21 Nov 2026</caption>\n<thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Card rate</th><th scope=\"col\">On $1,000</th><th scope=\"col\">Outside processor, if you do not use Kajabi Payments</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Basic</th><td>2.9% + 30\u00a2</td><td>$29.30</td><td>2% more, and the processor's own fee</td></tr>\n<tr><th scope=\"row\">Growth</th><td>2.8% + 30\u00a2</td><td>$28.30</td><td>1% more</td></tr>\n<tr><th scope=\"row\">Pro</th><td>2.7% + 30\u00a2</td><td>$27.30</td><td>0.5% more</td></tr>\n</tbody></table></div>\n<p>The outside-processor column excludes PayPal and Kajabi Payments, which is what the pricing page says. The <a href=\"https://help.kajabi.com/en/articles/17174624-kajabi-payments-fees-united-states\" rel=\"nofollow noopener\">US payments article</a>, dated 20 Oct 2026, adds 0.7% when the charge is a subscription or a payment plan, including the first one. On a $1,000 subscription charge that is another $7, so Basic would be $36.30 before any international or invoicing extra. The same article says a refund does not give the processing fee back, and a dispute is $15. International cards add 1.5%.</p>\n<p>Set that next to Teachable, whose pricing page we also opened on 21 Nov. Starter was still $39 a month, or $29 billed annually, with a 7.5% transaction fee on the card. Builder was $89 and Growth $189, with annual equivalents of $69 and $139. A Black Friday layer was on that page too. The useful difference is the shape of the fee, not a single winner. Kajabi Basic costs $140 more per month than Teachable Starter before a sale, and then takes a card rate instead of 7.5% on top of a processor. A creator with a few sales a month should do the sum on their own numbers. The write-up of Teachable's plans is the <a href=\"teachable.html\">Teachable review</a>.</p>\n<h2>The limits that actually stop you</h2>\n<p>Products you can sell, and the page names courses, coaching, memberships, downloads and podcasts: 5 on Basic, 50 on Growth, unlimited on Pro. Contacts: 2,500, 25,000 and 100,000. The FAQ says you can add contacts in blocks of 25,000 for $125 a month without changing plan. Websites: one on Basic and Growth, three on Pro. The branded app is a Pro row, and the page calls it a $199 a month value. AI credits are 0, 500 and 1,000, with 500 more for $15 a month. A banner over the prices said \"6 MONTH DISCOUNT\" and did not replace the numbers on the cards. Until a lower figure is printed on the plan itself, these are the prices.</p>\n",
+    "extra": "\n<h2>Three cards, and two more plans in the help centre</h2>\n<p>Kajabi's <a href=\"https://www.kajabi.com/pricing\" rel=\"nofollow noopener\">pricing page</a>, read 21 Nov 2026, shows Basic, Growth and Pro. Annual billing is labelled save 20%. The arithmetic holds. Basic: 179 times 12 is $2,148, the annual total is $1,716, and the difference is $432. Growth: 249 times 12 is $2,988, against $2,388, a $600 gap. Pro: 499 times 12 is $5,988, against $4,788, a $1,200 gap. Each annual price divided by 12 is the monthly figure on the card ($143, $199 and $399).</p>\n<p>The <a href=\"https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing\" rel=\"nofollow noopener\">plans article</a> in the help centre, marked updated the day before we read it, adds Kickstarter at $89 a month or $852 a year, and a Parked plan at $29 a month with no annual option. It also lists a 5% Stripe fee on Kickstarter when Kajabi Payments is available in your country. None of that was a card on the marketing page. If the checkout does not offer Kickstarter, the $89 figure is a help-centre price, not a button you can press.</p>\n<h2>What 0% revenue share leaves out</h2>\n<p>The page says Kajabi takes no cut of a sale. The comparison table then prints the card rate, and it limits that table to US entities. A $1,000 one-time charge at those rates:</p>\n<div class=\"tw\"><table>\n<caption>US card line on a one-time $1,000 sale, Kajabi pricing page, 21 Nov 2026</caption>\n<thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Card rate</th><th scope=\"col\">On $1,000</th><th scope=\"col\">Outside processor, if you do not use Kajabi Payments</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Basic</th><td>2.9% + 30¢</td><td>$29.30</td><td>2% more, and the processor's own fee</td></tr>\n<tr><th scope=\"row\">Growth</th><td>2.8% + 30¢</td><td>$28.30</td><td>1% more</td></tr>\n<tr><th scope=\"row\">Pro</th><td>2.7% + 30¢</td><td>$27.30</td><td>0.5% more</td></tr>\n</tbody></table></div>\n<p>The outside-processor column excludes PayPal and Kajabi Payments, which is what the pricing page says. The <a href=\"https://help.kajabi.com/en/articles/17174624-kajabi-payments-fees-united-states\" rel=\"nofollow noopener\">US payments article</a>, dated 20 Oct 2026, adds 0.7% when the charge is a subscription or a payment plan, including the first one. On a $1,000 subscription charge that is another $7, so Basic would be $36.30 before any international or invoicing extra. The same article says a refund does not give the processing fee back, and a dispute is $15. International cards add 1.5%.</p>\n<p>Set that next to Teachable, whose pricing page we also opened on 21 Nov. Starter was still $39 a month, or $29 billed annually, with a 7.5% transaction fee on the card. Builder was $89 and Growth $189, with annual equivalents of $69 and $139. A Black Friday layer was on that page too. The useful difference is the shape of the fee, not a single winner. Kajabi Basic costs $140 more per month than Teachable Starter before a sale, and then takes a card rate instead of 7.5% on top of a processor. A creator with a few sales a month should do the sum on their own numbers. The write-up of Teachable's plans is the <a href=\"teachable.html\">Teachable review</a>.</p>\n<h2>The limits that actually stop you</h2>\n<p>Products you can sell, and the page names courses, coaching, memberships, downloads and podcasts: 5 on Basic, 50 on Growth, unlimited on Pro. Contacts: 2,500, 25,000 and 100,000. The FAQ says you can add contacts in blocks of 25,000 for $125 a month without changing plan. Websites: one on Basic and Growth, three on Pro. The branded app is a Pro row, and the page calls it a $199 a month value. AI credits are 0, 500 and 1,000, with 500 more for $15 a month. A banner over the prices said \"6 MONTH DISCOUNT\" and did not replace the numbers on the cards. Until a lower figure is printed on the plan itself, these are the prices.</p>\n",
     "sources": [
       [
         "Kajabi pricing (plans, limits and US card rates, read 21 Nov 2026)",

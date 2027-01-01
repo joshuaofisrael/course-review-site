@@ -127,7 +127,7 @@ def main():
         if rel not in LEGAL and ("All rights reserved" in raw or "©" in raw): bad("copyright line outside legal pages")
         if rel not in LEGAL and ("Joshua" in raw or "Israel Ventures" in raw): bad("owner name outside legal pages")
         if "Farmington" in raw or "Horton" in raw: bad("FORBIDDEN home address present")
-        if "static.cloudflareinsights.com/beacon.min.js" not in raw: bad("Cloudflare beacon missing")
+        if ("static.cloudflareinsights.com/beacon.min.js" not in raw) and ("loadBeacon" not in raw): bad("Cloudflare beacon missing (ungated or consent-gated loader)")
         ctx_targets = set(); any_targets = set()
         for href, in_main, cls in p.links:
             if href.startswith(("mailto:", "tel:", "javascript:", "#")): continue

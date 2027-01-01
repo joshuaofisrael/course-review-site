@@ -32,14 +32,14 @@ page("pricing-tracker/index.html","Online Course Price and Free-Trial Tracker 20
 Q=[("goal","What's your main goal?",[("career","Change or grow my career"),("hobby","Creative hobby or personal interest"),("school","School subjects or fundamentals"),("language","Learn a language"),("curious","Be inspired and learn broadly")]),
 ("budget","What's your budget?",[("free","Free only"),("low","Low, a few dollars a month"),("any","I'll pay for the right fit")]),
 ("format","How do you like to learn?",[("video","Watching video lessons"),("hands","Hands-on practice and projects"),("structured","Structured courses with graded work")]),
-("cert","Do you need a certificate?",[("yes","Yes, one employers recognise"),("nice","Nice to have"),("no","No")]),
+("cert","Do you need a certificate?",[("yes","Yes, a partner or university certificate (still not a job guarantee)"),("nice","Nice to have"),("no","No")]),
 ("subject","Which subject?",[("tech","Coding, data or IT"),("business","Business and soft skills"),("creative","Art, design or crafts"),("academic","Maths, science or humanities"),("lang","Languages")])]
 qs="".join(f'<fieldset><legend>{i+1}. {t}</legend>'+"".join(f'<label><input type="radio" name="{k}" value="{v}" required> {l}</label><br>' for v,l in o)+'</fieldset>' for i,(k,t,o) in enumerate(Q))
 names={k:v["name"] for k,v in R.items()}
 quizjs="""<script>
 const N=%s;
 const S={
-coursera:{goal:{career:3},cert:{yes:4,nice:1},format:{structured:3},subject:{business:2,tech:1,academic:1},budget:{any:1,low:1},why:"university and industry certificates with graded work"},
+coursera:{goal:{career:3},cert:{yes:4,nice:1},format:{structured:3},subject:{business:2,tech:1,academic:1},budget:{any:1,low:1},why:"partner and university course certificates with graded work (verify acceptance; not a job guarantee)"},
 edx:{goal:{career:1,school:1},budget:{free:2,low:1},cert:{yes:2},format:{structured:2},subject:{academic:2},why:"free audit track with an optional paid verified certificate"},
 udemy:{goal:{career:2},budget:{low:2},format:{video:2},cert:{no:1,nice:1},subject:{tech:2,business:1},why:"buy a single practical course and keep it"},
 skillshare:{goal:{hobby:3},format:{hands:2,video:1},subject:{creative:3},cert:{no:1},why:"short project-based creative classes"},
