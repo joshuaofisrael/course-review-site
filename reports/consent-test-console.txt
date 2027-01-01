@@ -1,0 +1,150 @@
+[
+  {
+    "base": "https://coursegauge.com",
+    "locale": "US",
+    "mode": "default",
+    "error": null,
+    "before_nonessential_count": 4,
+    "before_urls": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google-analytics.com/g/collect"
+    ],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": 1,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": true
+    }
+  },
+  {
+    "base": "https://coursegauge.com",
+    "locale": "US",
+    "mode": "gpc",
+    "error": null,
+    "before_nonessential_count": 4,
+    "before_urls": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google-analytics.com/g/collect"
+    ],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": null,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": true
+    }
+  },
+  {
+    "base": "https://coursegauge.com",
+    "locale": "EEA-like",
+    "mode": "default",
+    "error": null,
+    "before_nonessential_count": 4,
+    "before_urls": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google-analytics.com/g/collect"
+    ],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": 1,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": true
+    }
+  },
+  {
+    "base": "https://coursegauge.com",
+    "locale": "EEA-like",
+    "mode": "gpc",
+    "error": null,
+    "before_nonessential_count": 4,
+    "before_urls": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google-analytics.com/g/collect"
+    ],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": null,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": true
+    }
+  },
+  {
+    "base": "http://127.0.0.1:8765",
+    "locale": "US",
+    "mode": "default",
+    "error": null,
+    "before_nonessential_count": 0,
+    "before_urls": [],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": 3,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": true
+    }
+  },
+  {
+    "base": "http://127.0.0.1:8765",
+    "locale": "US",
+    "mode": "gpc",
+    "error": null,
+    "before_nonessential_count": 0,
+    "before_urls": [],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": null,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": false
+    }
+  },
+  {
+    "base": "http://127.0.0.1:8765",
+    "locale": "EEA-like",
+    "mode": "default",
+    "error": null,
+    "before_nonessential_count": 0,
+    "before_urls": [],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": 3,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": true
+    }
+  },
+  {
+    "base": "http://127.0.0.1:8765",
+    "locale": "EEA-like",
+    "mode": "gpc",
+    "error": null,
+    "before_nonessential_count": 0,
+    "before_urls": [],
+    "after_reject_or_gpc_count": 0,
+    "after_accept_count": null,
+    "ui": {
+      "accept": 1,
+      "reject": 1,
+      "cookie_settings": 1,
+      "banner_visible": false
+    }
+  }
+]

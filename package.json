@@ -1,0 +1,20 @@
+{
+  "name": "course-review-site",
+  "version": "1.0.0",
+  "description": "Static online course review site for Joshua Israel Ventures LLC. Plain HTML/CSS, no JS, no build dependencies.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joshuaofisrael/course-review-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joshuaofisrael/course-review-site/issues"
+  },
+  "homepage": "https://github.com/joshuaofisrael/course-review-site#readme"
+}

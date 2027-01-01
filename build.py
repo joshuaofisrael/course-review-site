@@ -1,18 +1,34 @@
 import os, json
 BASE="https://coursegauge.com"
 BRAND="CourseGauge"
+# Legal-gate feature holds (reversible; see _legal_hold/README.md). Do not remove IDs.
+LEGAL_HOLD_ADS=True  # AdSense detached; keep ads.txt empty
+LEGAL_HOLD_IMAGES_WITH_PEOPLE=True  # do not attach held image sets as primary page art
 CF_BEACON_TOKEN = "73c6bccca4c14c9e95d33f88b6da2b76"
 GA_ID="G-H2V3Q60MXM"
-GA_TEXT=('</p><h3>Google Analytics 4</h3><p>With your consent, we also use Google Analytics 4, a service provided by Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA), to understand how visitors use the Site. It collects information such as pages viewed, time on page, referring site, approximate location (derived from IP address; Google Analytics 4 does not log or store full IP addresses), device, browser and operating system, and interactions such as clicks and scrolls. It sets first-party cookies named <code>_ga</code> and <code>_ga_&lt;ID&gt;</code> (expiring after up to 2 years) to distinguish visitors and sessions. Google may process this data in the United States. We do not use it for advertising or to identify you personally.</p>'
- '<h3>Consent and withdrawal</h3><p>Google Analytics does not load until you click “Accept” in our cookie banner; by default all Google consent signals are set to denied (Google Consent Mode v2). Your choice is stored in your browser\'s local storage. You can change or withdraw consent at any time with the “Cookie settings” link in the footer of every page, and you can delete cookies in your browser settings. You can also opt out of Google Analytics on all sites with Google\'s browser add-on: <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">tools.google.com/dlpage/gaoptout</a>. See how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.')
-CONSENT=('<div id="cc" role="region" aria-label="Cookie consent" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;border-top:2px solid #1b4d3e;padding:12px 18px;box-shadow:0 -2px 8px rgba(0,0,0,.15)"><p style="margin:0 0 8px">We use Google Analytics cookies to understand how the site is used, only if you accept. <a href="/privacy.html">Privacy policy</a>.</p><button type="button" id="cc-a">Accept</button> <button type="button" id="cc-r" style="background:#555">Reject</button></div>'
- '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});'
- '(function(){var K="cg_consent",d=document,b=d.getElementById("cc"),L=0;function load(){if(L)return;L=1;gtag("consent","update",{analytics_storage:"granted"});gtag("js",new Date());gtag("config","'+GA_ID+'");var s=d.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id='+GA_ID+'";d.head.appendChild(s)}'
- 'function set(v){try{localStorage.setItem(K,v)}catch(e){}b.hidden=true;if(v=="granted")load();else if(L){gtag("consent","update",{analytics_storage:"denied"});location.reload()}}'
- 'var v=null;try{v=localStorage.getItem(K)}catch(e){}if(v=="granted")load();else if(v!="denied")b.hidden=false;'
- 'd.getElementById("cc-a").onclick=function(){set("granted")};d.getElementById("cc-r").onclick=function(){set("denied")};'
- 'var c=d.getElementById("cc-open");if(c)c.onclick=function(e){e.preventDefault();b.hidden=false;d.getElementById("cc-a").focus()}})();</script>')
-BEACON=(f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{CF_BEACON_TOKEN}"}}\'></script>' if CF_BEACON_TOKEN else "")
+GA_TEXT=('</p><h3>Google Analytics 4</h3><p>With your consent, we also use Google Analytics 4, a service provided by Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA), to understand how visitors use the Site. It collects information such as pages viewed, time on page, referring site, approximate location (derived from IP address; Google Analytics 4 does not log or store full IP addresses), device, browser and operating system, and interactions such as clicks and scrolls. It sets first-party cookies named <code>_ga</code> and <code>_ga_&lt;ID&gt;</code> (expiring after up to 2 years) to distinguish visitors and sessions. When GA loads, we configure <code>page_location</code> as the page origin and path only (no query string or fragment), to reduce accidental capture of personal fields in URLs. Google may process this data in the United States. We do not use it for advertising or to identify you personally.</p>'
+ '<h3>Cloudflare Web Analytics</h3><p>With the same Accept choice, we may load Cloudflare Web Analytics (token kept in site config) to count page views. It is described by Cloudflare as a privacy-oriented measurement tool; on this site it is still treated as nonessential analytics and does not load before Accept, after Reject, after withdrawal, or when a Global Privacy Control (GPC) signal is present.</p>'
+ '<h3>Consent and withdrawal</h3><p>Google Analytics and Cloudflare Web Analytics do not load until you click “Accept” in our cookie banner; by default all Google consent signals are set to denied (Google Consent Mode v2: ad_storage, analytics_storage, ad_user_data and ad_personalization). Your choice is stored in your browser\'s local storage. You can change or withdraw consent at any time with the “Cookie settings” link in the footer of every page, and you can delete cookies in your browser settings. A GPC signal in a supporting browser is treated as Reject. You can also opt out of Google Analytics on all sites with Google\'s browser add-on: <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">tools.google.com/dlpage/gaoptout</a>. See how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.')
+_BEACON_JS=(f'function loadBeacon(){{if(B||!("{CF_BEACON_TOKEN}"))return;B=1;var s=d.createElement("script");s.defer=1;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",\'{{"token": "{CF_BEACON_TOKEN}"}}\');d.head.appendChild(s)}}' if CF_BEACON_TOKEN else 'function loadBeacon(){}')
+_CONSENT_PARTS=[
+'<div id="cc" role="region" aria-label="Cookie consent" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;border-top:2px solid #1b4d3e;padding:12px 18px;box-shadow:0 -2px 8px rgba(0,0,0,.15)"><p style="margin:0 0 8px">We use Google Analytics and Cloudflare Web Analytics only if you accept. Reject is equally available. <a href="/privacy.html">Privacy policy</a>.</p><p style="margin:0 0 8px;display:flex;gap:10px;flex-wrap:wrap"><button type="button" id="cc-a">Accept</button> <button type="button" id="cc-r" style="background:#555">Reject</button></p></div>',
+'<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});',
+'(function(){var K="cg_consent",d=document,b=d.getElementById("cc"),L=0,B=0;',
+None,
+'function pageLoc(){try{return location.origin+location.pathname}catch(e){return location.href.split("?")[0].split("#")[0]}}',
+'function load(){if(L)return;L=1;gtag("consent","update",{analytics_storage:"granted"});gtag("js",new Date());gtag("config","'+GA_ID+'",{page_location:pageLoc(),send_page_view:true});var s=d.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id='+GA_ID+'";d.head.appendChild(s);loadBeacon()}',
+'function set(v){try{localStorage.setItem(K,v)}catch(e){}b.hidden=true;if(v=="granted")load();else{gtag("consent","update",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});if(L)location.reload()}}',
+'function gpcOn(){try{if(navigator.globalPrivacyControl===true)return true}catch(e){}return false}',
+'var v=null;try{v=localStorage.getItem(K)}catch(e){}',
+'if(gpcOn()){try{localStorage.setItem(K,"denied")}catch(e){}b.hidden=true}',
+'else if(v=="granted")load();else if(v!="denied")b.hidden=false;',
+'d.getElementById("cc-a").onclick=function(){if(gpcOn()){set("denied");return}set("granted")};d.getElementById("cc-r").onclick=function(){set("denied")};',
+'var c=d.getElementById("cc-open");if(c)c.onclick=function(e){e.preventDefault();b.hidden=false;d.getElementById("cc-a").focus()}})();</script>',
+]
+_CONSENT_PARTS[3]=_BEACON_JS
+CONSENT=''.join(_CONSENT_PARTS)
+# Beacon is injected only after Accept via CONSENT script (token preserved).
+BEACON=""
 Y=2026; CHECKED="October 15, 2026"
 ADDR="5640 W Maple Rd, Ste 101, West Bloomfield, MI 48322"
 LOGO='<svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1b4d3e"/><path d="M6 20 A10 10 0 0 1 26 20" stroke="#f2c14e" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M16 20 L22 12" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="20" r="2.5" fill="#fff"/></svg>'
@@ -22,7 +38,7 @@ header .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12p
 nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}main{padding:24px 0 40px}.disc{background:#fff6dc;border:1px solid #e6cf8a;padding:10px 14px;border-radius:6px;font-size:.92rem}
 table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th,td{border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top}th{background:#eef3f1}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px}
-footer{font-size:.9rem;padding:22px 0}footer p{margin:.4em 0}.src{font-size:.9rem}.crumbs{font-size:.9rem;margin:0 0 10px}fieldset{border:1px solid #ccc;border-radius:6px;margin:0 0 14px;background:#fff}legend{font-weight:700}label{display:inline-block;padding:4px 0}button{font:inherit;padding:10px 18px;background:#1b4d3e;color:#fff;border:0;border-radius:6px;cursor:pointer}button:focus,input:focus{outline:3px solid #f2c14e}caption{text-align:left;font-weight:600;padding:6px 0}.cform input[type=text],.cform input[type=email],.cform textarea{width:100%;max-width:560px;font:inherit;padding:8px;border:1px solid #999;border-radius:6px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}img,svg{max-width:100%}@media(max-width:600px){body{font-size:16px}nav{margin-left:0;width:100%}th,td{padding:6px}}a:focus{outline:3px solid #f2c14e}
+footer{font-size:.9rem;padding:22px 0}footer p{margin:.4em 0}.src{font-size:.9rem}.src li{padding:.2em 0}.src a{display:inline-block;min-height:24px;padding:.15em 0;line-height:1.4}.crumbs{font-size:.9rem;margin:0 0 10px}fieldset{border:1px solid #ccc;border-radius:6px;margin:0 0 14px;background:#fff}legend{font-weight:700}label{display:inline-block;padding:4px 0}button{font:inherit;padding:10px 18px;background:#1b4d3e;color:#fff;border:0;border-radius:6px;cursor:pointer}button:focus,input:focus{outline:3px solid #f2c14e}caption{text-align:left;font-weight:600;padding:6px 0}.cform input[type=text],.cform input[type=email],.cform textarea{width:100%;max-width:560px;font:inherit;padding:8px;border:1px solid #999;border-radius:6px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}img,svg{max-width:100%}@media(max-width:600px){body{font-size:16px}nav{margin-left:0;width:100%}th,td{padding:6px}}a:focus{outline:3px solid #f2c14e}
 h1{color:#1b4d3e;line-height:1.2;margin:.4em 0 .5em}h2{color:#1b4d3e;margin:1.6em 0 .5em;padding-bottom:.2em;border-bottom:2px solid #f2c14e;display:inline-block}
 header{background:linear-gradient(135deg,#1b4d3e,#256a55);box-shadow:0 2px 8px rgba(0,0,0,.15)}main{padding-top:28px}
 .card{box-shadow:0 1px 4px rgba(0,0,0,.08);transition:box-shadow .2s,transform .2s}.card:hover{box-shadow:0 6px 16px rgba(0,0,0,.14);transform:translateY(-2px)}
@@ -87,14 +103,13 @@ def inject_img(body,path,r):
 PAGEINFO=[]  # (url, title, desc) for llms.txt
 def _clean(h): return _re.sub(r"\s+"," ",_H.unescape(_re.sub(r"<[^>]+>","",h))).strip()
 def _legal_foot(path):
-    legal_names=("terms.html","privacy.html","disclaimer.html","disclosure.html","contact.html","image-policy.html")
-    if os.path.basename(path) in legal_names or path.startswith("image-policy/"):
-        return f"<p>© {Y} Joshua Israel Ventures LLC. All rights reserved. {BRAND} is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>\n<p>Joshua Israel Ventures LLC, {ADDR}</p>"
-    return f"<p>{ADDR}</p>"
+    return (f"<p>© {Y} Joshua Israel Ventures LLC. All rights reserved. {BRAND} is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>\n"
+            f"<p>Joshua Israel Ventures LLC, {ADDR}</p>")
 def imgcap(r):
     return f'<figcaption>AI-generated image. <a href="{r}image-policy/">Image policy</a></figcaption>'
 def byline():
-    return f'<p class="byline"><small>By the {BRAND} editorial team</small></p>'
+    return (f'<p class="byline"><small>By the {BRAND} editorial team</small></p>'
+            f'<p class="src"><small>Method: we read public pricing, help and policy pages and cite them. We have not personally enrolled or hands-on tested a paid feature unless a page expressly says so. No invented named reviewers or testimonials.</small></p>')
 def page(path,title,desc,body,schema=None,crumbs=None,ogtype="website",faq=None,modified=None):
     """crumbs: [(name, root-relative href or None for the current page), ...] after Home.
     faq: [(question, answer_html), ...] rendered visibly AND as FAQPage JSON-LD (only real, visible Q&A)."""
@@ -150,9 +165,12 @@ def upd(u):
 def topupd(u): return f'<p class="src">Last updated {u["nice"]}</p>' if u else ''
 def srcs(l,u=None):
     seen=[];[seen.append(x) for x in l if x not in seen]
-    # Pages re-checked on this run say so. Older pages keep the standing check date plus their own update note.
-    checked = u["nice"] if u and str(u.get("date",""))>="2026-11-20" else CHECKED
-    return '<h2>Sources</h2><ul class="src">'+"".join(f'<li><a href="{u}" rel="nofollow noopener">{t}</a></li>' for t,u in seen)+f'</ul><p class="src">Facts checked {checked}. Prices are US list prices, change often and vary by region; confirm on the provider\'s site before buying. <a href="../about.html">How we research and check facts</a>.</p>'+upd(u)
+    # Prefer the page's own update/check date when present so "Facts checked" is not older than "Last updated".
+    checked = u["nice"] if u and u.get("nice") else CHECKED
+    return ('<h2>Sources</h2><ul class="src">'+"".join(f'<li><a href="{u}" rel="nofollow noopener">{t}</a></li>' for t,u in seen)
+            +f'</ul><p class="src">Facts checked {checked}. Prices are US list prices, change often and vary by region; confirm on the provider\'s site before buying. '
+            'Certificate, accreditation or recognition claims are taken from the linked issuing-body or platform page on that date; they are not a guarantee of employer acceptance, jobs or other outcomes. '
+            f'<a href="../about.html">How we research and check facts</a>.</p>'+upd(u))
 R=json.load(open("data/reviews.json"))
 C=json.load(open("data/compare.json"))
 def rel_items(k):
@@ -238,18 +256,18 @@ for f in sorted(os.listdir("data/legal")):
         "contact":f"Contact {BRAND} with questions, corrections or outdated prices on our online course reviews.",
         "disclaimer":f"Disclaimer for {BRAND}: our online course reviews are general information; prices and terms change, so confirm with each provider.",
         "disclosure":f"Disclosure for {BRAND}: no current affiliate deals, how links will be labelled, editorial standards, and AI-generated image credit.",
-        "privacy":f"Privacy policy for {BRAND}: data we collect, analytics cookies, Google AdSense, third-party ad vendors, and how to opt out.",
+        "privacy":f"Privacy policy for {BRAND}: data we collect, consent-gated analytics, current advertising status (none served), and how to withdraw consent.",
         "terms":f"Terms of use for {BRAND}, the independent online course review site, covering content, links, liability and governing law.",
         "thanks":f"Thanks for contacting {BRAND}. Your message reached our team; meanwhile, try our price tracker or platform quiz.",
         "image-policy":f"Image policy for {BRAND}: how we use AI-generated photographs, what captions mean, and how to ask about an image."}
     START='<p><strong>Start here:</strong> <a href="reviews/">platform reviews</a> · <a href="compare/">comparisons</a> · <a href="pricing-tracker/">price and free-trial tracker</a> · <a href="subscription-calculator/">monthly vs annual calculator</a> · <a href="quiz/">platform quiz</a> · <a href="news/">news</a></p>'
     slug=f.replace(".html.txt","")
-    filled=(body+START).replace("{ANALYTICS}",(("We use Cloudflare Web Analytics, a cookie-free, privacy-first service that counts page views without tracking individuals. " if CF_BEACON_TOKEN else "")+GA_TEXT)).replace("{BRAND}",BRAND).replace("{ADDR}",ADDR)
+    filled=(body+START).replace("{ANALYTICS}",GA_TEXT).replace("{BRAND}",BRAND).replace("{ADDR}",ADDR)
     if slug=="image-policy":
         # Directory URL /image-policy/ matches sitewide caption and footer links.
-        filled=(body+START.replace('href="','href="../')).replace("{ANALYTICS}",(("We use Cloudflare Web Analytics, a cookie-free, privacy-first service that counts page views without tracking individuals. " if CF_BEACON_TOKEN else "")+GA_TEXT)).replace("{BRAND}",BRAND).replace("{ADDR}",ADDR)
-        page("image-policy/index.html",t,LD[slug],crumbs=[(t,None)],body=filled,modified="2026-11-19")
-        LASTMOD[f"{BASE}/image-policy/"]="2026-11-19"
+        filled=(body+START.replace('href="','href="../')).replace("{ANALYTICS}",GA_TEXT).replace("{BRAND}",BRAND).replace("{ADDR}",ADDR)
+        page("image-policy/index.html",t,LD[slug],crumbs=[(t,None)],body=filled,modified="2027-01-01")
+        LASTMOD[f"{BASE}/image-policy/"]="2027-01-01"
     else:
         page(slug+".html",t,LD.get(slug,f"{t} for {BRAND}."),crumbs=[(t,None)],body=filled)
 exec(open("extras.py").read())
@@ -270,14 +288,17 @@ home=f"""<div class="hero">{pic("hero-home","","",eager=True)}<div class="ht"><h
 page("index.html","Online Course Platform Reviews and Comparisons","Independent, sourced reviews of 20 online course platforms, with price and free-trial tracking, side-by-side comparisons and a quiz to find the right fit.",home,faq=[("How do I choose an online course platform?","Start with your goal: certificates for a career (Coursera, edX), practical skills from individual courses (Udemy), creative classes (Skillshare, MasterClass) or languages (Duolingo). Then compare price, free trial and refund terms. Our <a href='quiz/'>5-question quiz</a> narrows it down."),
 ("Is a subscription or a one-off course purchase better value?","It depends on how much you will use it. Subscriptions suit regular learners, while buying single courses suits a specific skill. Our <a href='subscription-calculator/'>monthly vs annual calculator</a> shows how many months of use make an annual plan cheaper."),
 ("Which platforms offer a free trial?","Trial terms vary by platform and change often. Our <a href='pricing-tracker/'>price and free-trial tracker</a> lists current trials and prices for 20 platforms, each linked to the platform's own pages."),
-("Do online course certificates count for anything?","Certificates of completion show you finished a course but are not accredited degrees. Some university-backed certificates on platforms such as Coursera and edX carry more weight with employers. Each <a href='reviews/'>review</a> notes what certificate a platform offers."),
+("Do online course certificates count for anything?","Certificates of completion show you finished a course; they are usually not accredited degrees or professional licences. Some platforms sell partner or university certificates—see each <a href='reviews/'>review</a> for the issuing-body or platform source and check date. We do not guarantee employer acceptance, jobs or other outcomes; ask the employer or school that matters to you before you pay."),
 ("How does CourseGauge research its reviews?","Every price, trial and refund fact is linked to the platform's own pages or a named source, and pages show when they were last checked. CourseGauge has no affiliate relationships and earns no commission. See <a href='about.html'>how we research</a>.")])
-LASTMOD[f"{BASE}/privacy.html"]="2026-11-05"
+LASTMOD[f"{BASE}/privacy.html"]="2027-01-01"
+LASTMOD[f"{BASE}/disclaimer.html"]="2027-01-01"
 LASTMOD[f"{BASE}/disclosure.html"]="2026-11-19"  # Nov 19: editorial label + image-policy link
+LASTMOD[f"{BASE}/image-policy/"]="2027-01-01"
+LASTMOD[f"{BASE}/about.html"]="2027-01-01"
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f"<url><loc>{u}</loc><lastmod>{LASTMOD.get(u,'2026-10-15')}</lastmod></url>\n" for u in PAGES if not u.endswith("/thanks.html"))+"</urlset>\n")
 bots=["Googlebot","Mediapartners-Google","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthropic-ai","CCBot","Google-Extended","Applebot","Applebot-Extended","PerplexityBot","Bytespider","Amazonbot","meta-externalagent","cohere-ai","DuckDuckBot","YandexBot"]
 open("robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)+f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
-open("ads.txt","w").write("")  # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
+open("ads.txt","w").write("")  # LEGAL_HOLD_ADS: AdSense detached; keep empty until owner re-enables with matching privacy text.
 def _llms():
     I={u:(t,d) for u,t,d in PAGEINFO}
     def item(u,label=None,extra=""):
