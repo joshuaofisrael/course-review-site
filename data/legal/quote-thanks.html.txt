@@ -1,0 +1,4 @@
+Quote request received
+<h1>Thanks — we got your quote request</h1>
+<p>We will reply by email with a price quote. No payment was taken on this site. If we agree terms, payment is handled manually by invoice off-site.</p>
+<p>Meanwhile, you can browse the <a href="pricing-tracker/index.html">price tracker</a> or take the <a href="quiz/index.html">platform quiz</a>.</p>

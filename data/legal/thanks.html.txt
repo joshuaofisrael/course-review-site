@@ -1,3 +1,4 @@
 Message sent
 <h1>Thanks, your message was sent</h1>
-<p>We usually reply by email within a few business days. Meanwhile, compare prices in our <a href="pricing-tracker/index.html">price tracker</a> or take the <a href="quiz/index.html">platform quiz</a>.</p>
+<p>We usually reply by email within a few business days. If you sent a commercial quote request, use the confirmation on the <a href="quote-thanks.html">quote thank-you page</a> wording: we reply with a price quote and never take payment on this site.</p>
+<p>Meanwhile, compare prices in our <a href="pricing-tracker/index.html">price tracker</a> or take the <a href="quiz/index.html">platform quiz</a>.</p>

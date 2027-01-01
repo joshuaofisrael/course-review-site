@@ -1,6 +1,6 @@
 # course-review-site (working brand: CourseGauge)
 
-Static online course review site for Joshua Israel Ventures LLC. Plain HTML/CSS, no JS, no build dependencies.
+Static online course review site for Joshua Israel Ventures LLC. Plain HTML/CSS, no build dependencies. Commercial inquiries use a FormSubmit quote-request form (`quote.html`); the site does not process payments (quote requests only).
 
 - Edit content in `data/reviews.json`, `data/compare.json`, `data/legal/*.html.txt`
 - Regenerate: `python3 build.py` (stdlib only, runs in under a second)
