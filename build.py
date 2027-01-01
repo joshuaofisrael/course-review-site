@@ -22,7 +22,7 @@ header .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12p
 nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}main{padding:24px 0 40px}.disc{background:#fff6dc;border:1px solid #e6cf8a;padding:10px 14px;border-radius:6px;font-size:.92rem}
 table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th,td{border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top}th{background:#eef3f1}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px}
-footer{font-size:.9rem;padding:22px 0}footer p{margin:.4em 0}.src{font-size:.9rem}.crumbs{font-size:.9rem;margin:0 0 10px}fieldset{border:1px solid #ccc;border-radius:6px;margin:0 0 14px;background:#fff}legend{font-weight:700}label{display:inline-block;padding:4px 0}button{font:inherit;padding:10px 18px;background:#1b4d3e;color:#fff;border:0;border-radius:6px;cursor:pointer}button:focus,input:focus{outline:3px solid #f2c14e}caption{text-align:left;font-weight:600;padding:6px 0}.cform input[type=text],.cform input[type=email],.cform textarea{width:100%;max-width:560px;font:inherit;padding:8px;border:1px solid #999;border-radius:6px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}img,svg{max-width:100%}@media(max-width:600px){body{font-size:16px}nav{margin-left:0;width:100%}th,td{padding:6px}}a:focus{outline:3px solid #f2c14e}
+footer{font-size:.9rem;padding:22px 0}footer p{margin:.4em 0}.src{font-size:.9rem}.crumbs{font-size:.9rem;margin:0 0 10px}fieldset{border:1px solid #ccc;border-radius:6px;margin:0 0 14px;background:#fff}legend{font-weight:700}label{display:inline-block;padding:4px 0}button{font:inherit;padding:10px 18px;background:#1b4d3e;color:#fff;border:0;border-radius:6px;cursor:pointer}button:focus,input:focus{outline:3px solid #f2c14e}caption{text-align:left;font-weight:600;padding:6px 0}.cform input[type=text],.cform input[type=email],.cform select,.cform textarea{width:100%;max-width:560px;font:inherit;padding:8px;border:1px solid #999;border-radius:6px}.cform label{display:block;margin:.4em 0}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}img,svg{max-width:100%}@media(max-width:600px){body{font-size:16px}nav{margin-left:0;width:100%}th,td{padding:6px}}a:focus{outline:3px solid #f2c14e}
 h1{color:#1b4d3e;line-height:1.2;margin:.4em 0 .5em}h2{color:#1b4d3e;margin:1.6em 0 .5em;padding-bottom:.2em;border-bottom:2px solid #f2c14e;display:inline-block}
 header{background:linear-gradient(135deg,#1b4d3e,#256a55);box-shadow:0 2px 8px rgba(0,0,0,.15)}main{padding-top:28px}
 .card{box-shadow:0 1px 4px rgba(0,0,0,.08);transition:box-shadow .2s,transform .2s}.card:hover{box-shadow:0 6px 16px rgba(0,0,0,.14);transform:translateY(-2px)}
@@ -126,7 +126,7 @@ def page(path,title,desc,body,schema=None,crumbs=None,ogtype="website",faq=None,
         f'<meta property="og:title" content="{_H.escape(title)}"><meta property="og:description" content="{ed}"><meta property="og:url" content="{url}">'
         f'<meta property="og:image" content="{OG_IMG}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{_H.escape(_oa)}">'
         f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{_H.escape(title)}"><meta name="twitter:description" content="{ed}"><meta name="twitter:image" content="{OG_IMG}">')
-    rb="noindex,follow" if url.endswith("/thanks.html") else "index,follow,max-snippet:-1,max-image-preview:large"
+    rb="noindex,follow" if url.endswith("thanks.html") else "index,follow,max-snippet:-1,max-image-preview:large"
     html=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="DCgsX3z63BjvDcQOFDkDgY4Mh44YQBuzn1vVoMX8nYs"><meta name="msvalidate.01" content="942EB99DB458637348E2ADBDEBDAA7AE"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{et}</title><meta name="description" content="{ed}"><meta name="robots" content="{rb}">
 <link rel="canonical" href="{url}"><link rel="icon" href="{r}logo.svg">{og}<style>{CSS}</style>
@@ -136,7 +136,7 @@ def page(path,title,desc,body,schema=None,crumbs=None,ogtype="website",faq=None,
 <p class="disc"><strong>Disclosure:</strong> {BRAND} currently has no affiliate relationships with the platforms we review and earns no commission from links on this page. If that changes, affiliate links will be labelled next to the link and on our disclosure page. <a href="{r}disclosure.html">Full disclosure</a>.</p>
 {body}</main>
 <footer><div class="wrap">{_legal_foot(path)}
-<p><a href="{r}about.html">About</a> · <a href="{r}contact.html">Contact</a> · <a href="{r}privacy.html">Privacy</a> · <a href="{r}terms.html">Terms</a> · <a href="{r}disclosure.html#editorial">Editorial &amp; sourcing policy</a> · <a href="{r}image-policy/">Image policy</a> · <a href="{r}disclaimer.html">Disclaimer</a> · <a href="{r}disclosure.html">Affiliate Disclosure</a> · <a href="#" id="cc-open">Cookie settings</a></p>
+<p><a href="{r}about.html">About</a> · <a href="{r}contact.html">Contact</a> · <a href="{r}quote.html">Request a quote</a> · <a href="{r}privacy.html">Privacy</a> · <a href="{r}terms.html">Terms</a> · <a href="{r}disclosure.html#editorial">Editorial &amp; sourcing policy</a> · <a href="{r}image-policy/">Image policy</a> · <a href="{r}disclaimer.html">Disclaimer</a> · <a href="{r}disclosure.html">Affiliate Disclosure</a> · <a href="#" id="cc-open">Cookie settings</a></p>
 <p>Decorative photos are original AI-generated images. See our <a href="{r}image-policy/">image policy</a>.</p>
 <p>Platform names and trademarks belong to their respective owners and are used only to identify the services reviewed. {BRAND} is not affiliated with or endorsed by them.</p></div></footer>{CONSENT}{BEACON}</body></html>"""
     # Internal links always point at the canonical directory URL, never .../index.html
@@ -238,9 +238,11 @@ for f in sorted(os.listdir("data/legal")):
         "contact":f"Contact {BRAND} with questions, corrections or outdated prices on our online course reviews.",
         "disclaimer":f"Disclaimer for {BRAND}: our online course reviews are general information; prices and terms change, so confirm with each provider.",
         "disclosure":f"Disclosure for {BRAND}: no current affiliate deals, how links will be labelled, editorial standards, and AI-generated image credit.",
-        "privacy":f"Privacy policy for {BRAND}: data we collect, analytics cookies, Google AdSense, third-party ad vendors, and how to opt out.",
-        "terms":f"Terms of use for {BRAND}, the independent online course review site, covering content, links, liability and governing law.",
+        "privacy":f"Privacy policy for {BRAND}: data we collect, analytics cookies, FormSubmit quote requests, and how to opt out. No on-site payment processing.",
+        "terms":f"Terms of use for {BRAND}: information-only content, no on-site purchases, quote requests handled by email invoice.",
         "thanks":f"Thanks for contacting {BRAND}. Your message reached our team; meanwhile, try our price tracker or platform quiz.",
+        "quote":f"Request a quote from {BRAND} for advertising, sponsorship, partnership or custom research. No payment is taken on this site.",
+        "quote-thanks":f"Thanks for your {BRAND} quote request. We will reply by email with a price quote; no payment was taken on this site.",
         "image-policy":f"Image policy for {BRAND}: how we use AI-generated photographs, what captions mean, and how to ask about an image."}
     START='<p><strong>Start here:</strong> <a href="reviews/">platform reviews</a> · <a href="compare/">comparisons</a> · <a href="pricing-tracker/">price and free-trial tracker</a> · <a href="subscription-calculator/">monthly vs annual calculator</a> · <a href="quiz/">platform quiz</a> · <a href="news/">news</a></p>'
     slug=f.replace(".html.txt","")
@@ -272,9 +274,36 @@ page("index.html","Online Course Platform Reviews and Comparisons","Independent,
 ("Which platforms offer a free trial?","Trial terms vary by platform and change often. Our <a href='pricing-tracker/'>price and free-trial tracker</a> lists current trials and prices for 20 platforms, each linked to the platform's own pages."),
 ("Do online course certificates count for anything?","Certificates of completion show you finished a course but are not accredited degrees. Some university-backed certificates on platforms such as Coursera and edX carry more weight with employers. Each <a href='reviews/'>review</a> notes what certificate a platform offers."),
 ("How does CourseGauge research its reviews?","Every price, trial and refund fact is linked to the platform's own pages or a named source, and pages show when they were last checked. CourseGauge has no affiliate relationships and earns no commission. See <a href='about.html'>how we research</a>.")])
-LASTMOD[f"{BASE}/privacy.html"]="2026-11-05"
+LASTMOD[f"{BASE}/privacy.html"]="2027-01-01"
+LASTMOD[f"{BASE}/terms.html"]="2027-01-01"
+LASTMOD[f"{BASE}/quote.html"]="2027-01-01"
+LASTMOD[f"{BASE}/contact.html"]="2027-01-01"
 LASTMOD[f"{BASE}/disclosure.html"]="2026-11-19"  # Nov 19: editorial label + image-policy link
-open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f"<url><loc>{u}</loc><lastmod>{LASTMOD.get(u,'2026-10-15')}</lastmod></url>\n" for u in PAGES if not u.endswith("/thanks.html"))+"</urlset>\n")
+# Live-ahead static pages ported into the repo so a Pages deploy does not drop them.
+PORTED=[
+ ("reviews/podia.html","2026-11-29"),
+ ("compare/kajabi-vs-teachable.html","2026-11-26"),
+ ("compare/kajabi-vs-thinkific.html","2026-11-27"),
+ ("compare/babbel-vs-rosetta-stone.html","2026-11-27"),
+ ("compare/kajabi-vs-podia.html","2026-11-30"),
+ ("guides/how-to-choose-an-online-course-platform.html","2026-12-21"),
+ ("guides/what-online-course-certificates-mean.html","2026-12-21"),
+ ("guides/annual-or-monthly-course-subscription.html","2026-12-21"),
+ ("guides/coursera-plus-cost.html","2026-12-28"),
+ ("guides/free-trial-and-refund-rules.html","2026-12-28"),
+ ("editorial-policy.html","2026-12-21"),
+]
+for rel,mod in PORTED:
+    if os.path.exists(rel):
+        u=f"{BASE}/{rel[:-5]}" if rel.endswith(".html") and not rel.endswith("index.html") else f"{BASE}/{rel}"
+        # Match live extensionless canonicals for non-index HTML.
+        if rel.endswith(".html") and "/index.html" not in rel:
+            u=f"{BASE}/{rel[:-5]}"
+        if u not in PAGES:
+            PAGES.append(u)
+            PAGEINFO.append((u,os.path.basename(rel)[:-5].replace("-"," ").title(),f"Ported live page for {BRAND}."))
+        LASTMOD[u]=mod
+open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f"<url><loc>{u}</loc><lastmod>{LASTMOD.get(u,'2026-10-15')}</lastmod></url>\n" for u in PAGES if not u.endswith("thanks.html"))+"</urlset>\n")
 bots=["Googlebot","Mediapartners-Google","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthropic-ai","CCBot","Google-Extended","Applebot","Applebot-Extended","PerplexityBot","Bytespider","Amazonbot","meta-externalagent","cohere-ai","DuckDuckBot","YandexBot"]
 open("robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)+f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 open("ads.txt","w").write("")  # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
@@ -284,7 +313,7 @@ def _llms():
         t,d=I[u]; return f"- [{label or t}]({u}): {d}{extra}"
     sec=lambda pre:[u for u,_,_ in PAGEINFO if u.startswith(f"{BASE}/{pre}") and not u.endswith("/")]
     L=[f"# {BRAND}","",f"> {BRAND} publishes independent, sourced reviews, comparisons and free price tools for online course and learning platforms (Coursera, Udemy, MasterClass, Skillshare, edX, Codecademy, DataCamp, Duolingo and more). Legal operator details are on its Terms and Privacy pages.","",
-       "Every price, free-trial length and refund term links to the platform's own official page and carries a check date. Figures we could not confirm are shown as \"see official pricing\" rather than estimated. Prices are US list prices unless stated. Our data tables are free to reuse with a link (CC BY 4.0). We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link.","",
+       "Every price, free-trial length and refund term links to the platform's own official page and carries a check date. Figures we could not confirm are shown as \"see official pricing\" rather than estimated. Prices are US list prices unless stated. Our data tables are free to reuse with a link (CC BY 4.0). We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link. The Site does not take payments; advertising, sponsorship and similar commercial requests use a FormSubmit quote form, and the owner replies by email with a quoted price.","",
        "## Recent fact updates (checked against official sources)",
        f"- October 19, 2026: Coursera completed its combination with Udemy on May 11, 2026; Udemy is a wholly owned Coursera subsidiary, but the platforms, accounts and subscriptions still run separately. See {BASE}/compare/coursera-vs-udemy.html",
        f"- October 19, 2026: Coursera replaced free course auditing with a free preview of the first module of most courses in August 2025; edX still offers a free audit track. See {BASE}/compare/best-free-online-course-platforms.html",
@@ -299,7 +328,7 @@ def _llms():
        "## Comparisons and best-of guides",item(f"{BASE}/compare/","All comparisons")]+[item(u) for u in sec("compare/")]+["",
        "## Platform reviews",item(f"{BASE}/reviews/","All reviews")]+[item(u) for u in sec("reviews/")]+["",
        "## News",item(f"{BASE}/news/","News index")]+[item(u,extra=f" (published {n['nice']})") for n in NEWS for u in [f"{BASE}/news/{n['slug']}.html"]]+["",
-       "## About and policies",item(f"{BASE}/about.html","About CourseGauge and our method"),item(f"{BASE}/image-policy/","Image policy")]+[item(f"{BASE}/{p}.html") for p in ("contact","disclosure","privacy","terms","disclaimer")]+["",
+       "## About and policies",item(f"{BASE}/about.html","About CourseGauge and our method"),item(f"{BASE}/image-policy/","Image policy"),item(f"{BASE}/quote.html","Request a quote (no on-site payment)")]+[item(f"{BASE}/{p}.html") for p in ("contact","disclosure","privacy","terms","disclaimer")]+["",
        "## Optional",f"- [Sitemap]({BASE}/sitemap.xml): every indexable URL with its last substantive change date",f"- [Home]({BASE}/): overview, latest news and links to every review and comparison",""]
     open("llms.txt","w").write("\n".join(L))
 _llms()

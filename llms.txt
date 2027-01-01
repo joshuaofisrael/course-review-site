@@ -2,7 +2,7 @@
 
 > CourseGauge publishes independent, sourced reviews, comparisons and free price tools for online course and learning platforms (Coursera, Udemy, MasterClass, Skillshare, edX, Codecademy, DataCamp, Duolingo and more). Legal operator details are on its Terms and Privacy pages.
 
-Every price, free-trial length and refund term links to the platform's own official page and carries a check date. Figures we could not confirm are shown as "see official pricing" rather than estimated. Prices are US list prices unless stated. Our data tables are free to reuse with a link (CC BY 4.0). We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link.
+Every price, free-trial length and refund term links to the platform's own official page and carries a check date. Figures we could not confirm are shown as "see official pricing" rather than estimated. Prices are US list prices unless stated. Our data tables are free to reuse with a link (CC BY 4.0). We have no paid placements and currently no affiliate relationships; if that changes, affiliate links will be labelled next to the link. The Site does not take payments; advertising, sponsorship and similar commercial requests use a FormSubmit quote form, and the owner replies by email with a quoted price.
 
 ## Recent fact updates (checked against official sources)
 - October 19, 2026: Coursera completed its combination with Udemy on May 11, 2026; Udemy is a wholly owned Coursera subsidiary, but the platforms, accounts and subscriptions still run separately. See https://coursegauge.com/compare/coursera-vs-udemy.html
@@ -38,6 +38,11 @@ Every price, free-trial length and refund term links to the platform's own offic
 - [Brilliant vs Codecademy](https://coursegauge.com/compare/brilliant-vs-codecademy.html): Brilliant focuses on interactive math, science and CS puzzles; Codecademy focuses on writing code in the browser with free and paid coding plans.
 - [LinkedIn Learning vs Coursera](https://coursegauge.com/compare/linkedin-learning-vs-coursera.html): LinkedIn Learning vs Coursera compared: Premium bundling, Coursera Plus pricing, certificates, free trials and who each platform suits.
 - [Skillshare vs Udemy](https://coursegauge.com/compare/skillshare-vs-udemy.html): Skillshare vs Udemy: subscription creative classes versus pay-per-course marketplace pricing, trials, refunds and certificates.
+- [Teachable vs Thinkific: the $1,000 fee test](https://coursegauge.com/compare/teachable-vs-thinkific.html): Teachable Starter is $39 plus 7.5%. Thinkific Start is $109 plus 2.9% on Thinkific Payments. A $1,000 example.
+- [Kajabi Vs Teachable](https://coursegauge.com/compare/kajabi-vs-teachable): Ported live page for CourseGauge.
+- [Kajabi Vs Thinkific](https://coursegauge.com/compare/kajabi-vs-thinkific): Ported live page for CourseGauge.
+- [Babbel Vs Rosetta Stone](https://coursegauge.com/compare/babbel-vs-rosetta-stone): Ported live page for CourseGauge.
+- [Kajabi Vs Podia](https://coursegauge.com/compare/kajabi-vs-podia): Ported live page for CourseGauge.
 
 ## Platform reviews
 - [All reviews](https://coursegauge.com/reviews/): Independent reviews of 20 online course platforms, from MasterClass and Coursera to Duolingo, with prices, trials, refunds and sources.
@@ -61,6 +66,9 @@ Every price, free-trial length and refund term links to the platform's own offic
 - [Alison Review 2026](https://coursegauge.com/reviews/alison.html): Alison review 2026: free to finish, pay only for the certificate. Pricing, free trial, refunds and who it suits, with official sources.
 - [Teachable Review 2026](https://coursegauge.com/reviews/teachable.html): Teachable review 2026: creator school platform, not a curated catalog. Pricing, free trial, refunds and who it suits, with official sources.
 - [Rosetta Stone Review 2026](https://coursegauge.com/reviews/rosetta-stone.html): Rosetta Stone review 2026: 25 languages, $159 a year. Pricing, free trial, refunds and who it suits, with official sources.
+- [Thinkific Review 2026](https://coursegauge.com/reviews/thinkific.html): Thinkific review 2026: Start is $109 a month, no free plan. Pricing, free trial, refunds and who it suits, with official sources.
+- [Kajabi Review 2026](https://coursegauge.com/reviews/kajabi.html): Kajabi review 2026: Basic is $179 a month, 0% revenue share. Pricing, free trial, refunds and who it suits, with official sources.
+- [Podia](https://coursegauge.com/reviews/podia): Ported live page for CourseGauge.
 
 ## News
 - [News index](https://coursegauge.com/news/): Short, sourced news on online course platforms: launches, price changes and what they mean for learners.
@@ -70,15 +78,13 @@ Every price, free-trial length and refund term links to the platform's own offic
 ## About and policies
 - [About CourseGauge and our method](https://coursegauge.com/about.html): About CourseGauge: how we research course platforms, cite official sources and date-check every price.
 - [Image policy](https://coursegauge.com/image-policy/): Image policy for CourseGauge: how we use AI-generated photographs, what captions mean, and how to ask about an image.
+- [Request a quote (no on-site payment)](https://coursegauge.com/quote.html): Request a quote from CourseGauge for advertising, sponsorship, partnership or custom research. No payment is taken on this site.
 - [Contact](https://coursegauge.com/contact.html): Contact CourseGauge with questions, corrections or outdated prices on our online course reviews.
 - [Affiliate Disclosure](https://coursegauge.com/disclosure.html): Disclosure for CourseGauge: no current affiliate deals, how links will be labelled, editorial standards, and AI-generated image credit.
-- [Privacy Policy](https://coursegauge.com/privacy.html): Privacy policy for CourseGauge: data we collect, analytics cookies, Google AdSense, third-party ad vendors, and how to opt out.
-- [Terms of Use](https://coursegauge.com/terms.html): Terms of use for CourseGauge, the independent online course review site, covering content, links, liability and governing law.
+- [Privacy Policy](https://coursegauge.com/privacy.html): Privacy policy for CourseGauge: data we collect, analytics cookies, FormSubmit quote requests, and how to opt out. No on-site payment processing.
+- [Terms of Use](https://coursegauge.com/terms.html): Terms of use for CourseGauge: information-only content, no on-site purchases, quote requests handled by email invoice.
 - [Disclaimer](https://coursegauge.com/disclaimer.html): Disclaimer for CourseGauge: our online course reviews are general information; prices and terms change, so confirm with each provider.
 
 ## Optional
 - [Sitemap](https://coursegauge.com/sitemap.xml): every indexable URL with its last substantive change date
 - [Home](https://coursegauge.com/): overview, latest news and links to every review and comparison
-- [Thinkific Review 2026](https://coursegauge.com/reviews/thinkific.html): Thinkific review 2026: Start is $109 a month, no free plan. Pricing, trial and who it suits, with official sources.
-- [Teachable vs Thinkific](https://coursegauge.com/compare/teachable-vs-thinkific.html): Teachable vs Thinkific: the $1,000 fee test, from each company's pricing pages on 20 Nov 2026.
-- [Kajabi Review 2026](https://coursegauge.com/reviews/kajabi.html): Kajabi review: plans, fees, and who it suits, with official sources.

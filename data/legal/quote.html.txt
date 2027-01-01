@@ -1,0 +1,41 @@
+Request a quote
+<h1>Request a quote</h1>
+<p>CourseGauge does not take payments on this site. Tell us what you need; we will reply by email with a price quote and, if you accept, handle payment manually by invoice. Prices are quoted on request.</p>
+<p><strong>Guide pricing:</strong> advertising, sponsorship, partnership and custom research are quoted after we review your request. There is no buy-now checkout.</p>
+<form action="https://formsubmit.co/4497ee41a1200e746e967998473d21da" method="POST" class="cform" id="quote-form">
+<input type="hidden" name="_subject" value="CourseGauge quote request">
+<input type="hidden" name="_next" value="https://coursegauge.com/quote-thanks.html">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p><label for="q-name">Name</label><br><input id="q-name" name="name" type="text" autocomplete="name"></p>
+<p><label for="q-email">Email</label><br><input id="q-email" name="email" type="email" autocomplete="email" required></p>
+<p><label for="q-want">What they want</label><br>
+<select id="q-want" name="what_they_want" required>
+<option value="">Select one</option>
+<option value="Advertising / sponsorship">Advertising / sponsorship</option>
+<option value="Partnership">Partnership</option>
+<option value="Custom research or data licensing">Custom research or data licensing</option>
+<option value="Other">Other</option>
+</select></p>
+<p><label for="q-details">Details / notes</label><br><textarea id="q-details" name="details" rows="6" placeholder="Audience, timing, budget range if any, links, or anything else we should know"></textarea></p>
+<p><label><input type="checkbox" name="quote_ack" value="yes" required> This is a quote request, not a purchase. No payment is taken on this site.</label></p>
+<p><small>Your request is sent through FormSubmit to Joshua Israel Ventures LLC. We reply by email with a quoted price. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>.</small></p>
+<p><button type="submit">Request a quote</button></p>
+</form>
+<script>
+(function(){
+  var p=new URLSearchParams(location.search).get("want");
+  if(!p) return;
+  var el=document.getElementById("q-want");
+  if(!el) return;
+  for(var i=0;i<el.options.length;i++){
+    if(el.options[i].value===p){ el.value=p; break; }
+  }
+  if(el.value!==p){
+    var o=document.createElement("option");
+    o.value=p; o.textContent=p; o.selected=true; el.appendChild(o);
+  }
+})();
+</script>
+<p>Questions that are not commercial quotes can use the <a href="contact.html">contact form</a>. Post: Joshua Israel Ventures LLC, {ADDR}.</p>
