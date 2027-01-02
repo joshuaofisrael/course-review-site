@@ -1,3 +1,20 @@
+## 2027-01-02 (upgrade existing pages from live HTML)
+
+**Base:** repo `main` was behind the live site. Edited pages were copied from the live HTML on 2 Jan 2027, then upgraded. No deploy.
+
+**Changed URLs:**
+- https://coursegauge.com/compare/best-free-online-course-platforms
+- https://coursegauge.com/compare/linkedin-learning-vs-coursera
+- https://coursegauge.com/guides/what-online-course-certificates-mean
+- https://coursegauge.com/guides/free-trial-and-refund-rules
+- https://coursegauge.com/reviews/coursera
+- https://coursegauge.com/reviews/linkedin-learning
+- https://coursegauge.com/
+
+**Sources read 2 Jan 2027:** Coursera Help enrollment options, financial aid (17 Dec 2026), financial aid troubleshooting (10 Dec 2026), Coursera Plus help and Plus page, Course Certificates, Professional Certificates; edX audit vs verified (updated 31 Dec 2026), free course help, financial assistance form, verified certificate, Professional Certificate program; LinkedIn Learning subscription overview, Learning overview, Premium access, Learning Premium benefits; Khan Academy Help; Alison Help; Duolingo Super help; Codecademy pricing; Skillshare pricing and refund help; Pluralsight trial and renewal help; DataCamp pricing; Great Courses Plus plans data, FAQ and Terms of Use; Udacity subscription FAQ, refund article and Terms of Use.
+
+**Not added:** no Clief Notes price. CourseGauge has no Clief Notes review, and the official plans page did not yield a complete price table that could be quoted without guessing.
+
 ## 2026-11-21 (high-RPM day: upgrade, refreshes, compliance)
 
 **Priority:** two substantive pages (Great Courses Plus upgrade, plus the Kajabi review on a separate unmerged PR because its assigned photo is missing), two named refreshes (Codecademy, DataCamp), and a doubled quality pass on the next-thinnest pages (Khan Academy, Duolingo, Domestika, Skillshare vs Domestika).
