@@ -34,6 +34,13 @@ figure.ban{margin:0 0 18px}figure.ban img{display:block;width:100%;height:auto;b
 table{box-shadow:0 1px 4px rgba(0,0,0,.06)}@media(max-width:600px){.hero img{aspect-ratio:4/3}.hero .ht{padding:40px 14px 12px}.hero p{font-size:.9rem}}"""
 PAGES=[]
 LASTMOD={}  # url -> real last substantive change date (only set when a page truly changes)
+# 2 Jan 2027: material upgrades. Live sitemap uses extensionless URLs; these dates match that file.
+LASTMOD["https://coursegauge.com/compare/best-free-online-course-platforms"]="2027-01-02"
+LASTMOD["https://coursegauge.com/compare/linkedin-learning-vs-coursera"]="2027-01-02"
+LASTMOD["https://coursegauge.com/guides/what-online-course-certificates-mean"]="2027-01-02"
+LASTMOD["https://coursegauge.com/guides/free-trial-and-refund-rules"]="2027-01-02"
+LASTMOD["https://coursegauge.com/reviews/coursera"]="2027-01-02"
+LASTMOD["https://coursegauge.com/"]="2027-01-02"
 import re as _re, html as _H
 ORG_ID=f"{BASE}/#org"; SITE_ID=f"{BASE}/#website"; OG_IMG=f"{BASE}/og-image.png"
 ORG={"@type":"Organization","@id":ORG_ID,"name":BRAND,"url":f"{BASE}/","logo":{"@type":"ImageObject","url":f"{BASE}/logo.svg"},
